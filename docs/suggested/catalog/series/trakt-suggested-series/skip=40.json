@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt37063558",
+      "type": "series",
+      "name": "R.J. Decker",
+      "poster": "https://image.tmdb.org/t/p/w500/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
+      "posterShape": "poster",
+      "description": "Ex-con photographer RJ Decker becomes a PI in South Florida, solving strange cases with help from his journalist ex, her cop wife, and an enigmatic woman from his past who may help or destroy him.",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt37063558"
+    },
+    {
       "id": "tt5164196",
       "type": "series",
       "name": "Lethal Weapon",
@@ -15,21 +29,6 @@
       ],
       "releaseInfo": "2016",
       "imdb_id": "tt5164196"
-    },
-    {
-      "id": "tt8550800",
-      "type": "series",
-      "name": "The Outsider",
-      "poster": "https://image.tmdb.org/t/p/w500/aMiPwPQjQI1EZN3xP2V0sSU37dc.jpg",
-      "posterShape": "poster",
-      "description": "When an insidious supernatural force edges its way into a seemingly straightforward investigation into the gruesome murder of a young boy, it leads a seasoned cop and an unorthodox investigator to question everything they believe in.",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Crime"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt8550800"
     },
     {
       "id": "tt2017109",
@@ -173,6 +172,21 @@
       "imdb_id": "tt5348176"
     },
     {
+      "id": "tt31512256",
+      "type": "series",
+      "name": "NCIS: Tony & Ziva",
+      "poster": "https://image.tmdb.org/t/p/w500/zNIANQsAs2kbxbzbTTe5dTBzhKe.jpg",
+      "posterShape": "poster",
+      "description": "When his security company is attacked, Tony and Ziva must go on the run across Europe, try to figure out who is after them and maybe even learn to trust each other again so that they can finally have their unconventional happily ever after.",
+      "genres": [
+        "Action & Adventure",
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt31512256"
+    },
+    {
       "id": "tt9698480",
       "type": "series",
       "name": "The Stranger",
@@ -187,19 +201,18 @@
       "imdb_id": "tt9698480"
     },
     {
-      "id": "tt31512256",
+      "id": "tt35707374",
       "type": "series",
-      "name": "NCIS: Tony & Ziva",
-      "poster": "https://image.tmdb.org/t/p/w500/zNIANQsAs2kbxbzbTTe5dTBzhKe.jpg",
+      "name": "Memory of a Killer",
+      "poster": "https://image.tmdb.org/t/p/w500/3kpXrWW6gmlngwgSa52IhBpjPuz.jpg",
       "posterShape": "poster",
-      "description": "When his security company is attacked, Tony and Ziva must go on the run across Europe, try to figure out who is after them and maybe even learn to trust each other again so that they can finally have their unconventional happily ever after.",
+      "description": "Angelo Doyle lives two totally separate lives — fearsome NYC hitman and sleepy upstate Cooperstown photocopier salesman and father. Both of them are threatened when he is diagnosed with Alzheimer's, a disease he already lost his older brother to.",
       "genres": [
-        "Action & Adventure",
-        "Drama",
-        "Crime"
+        "Crime",
+        "Drama"
       ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt31512256"
+      "releaseInfo": "2026",
+      "imdb_id": "tt35707374"
     },
     {
       "id": "tt7335184",
@@ -232,18 +245,19 @@
       "imdb_id": "tt6794990"
     },
     {
-      "id": "tt35707374",
+      "id": "tt10405370",
       "type": "series",
-      "name": "Memory of a Killer",
-      "poster": "https://image.tmdb.org/t/p/w500/3kpXrWW6gmlngwgSa52IhBpjPuz.jpg",
+      "name": "SAS Rogue Heroes",
+      "poster": "https://image.tmdb.org/t/p/w500/Tc1mRuP5QrGaetGKcitZkhTU9g.jpg",
       "posterShape": "poster",
-      "description": "Angelo Doyle lives two totally separate lives — fearsome NYC hitman and sleepy upstate Cooperstown photocopier salesman and father. Both of them are threatened when he is diagnosed with Alzheimer's, a disease he already lost his older brother to.",
+      "description": "The dramatised account of how the world’s greatest Special Forces unit, the SAS, was formed under extraordinary circumstances in the darkest days of World War Two.",
       "genres": [
-        "Crime",
-        "Drama"
+        "Drama",
+        "War & Politics",
+        "Action & Adventure"
       ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt35707374"
+      "releaseInfo": "2022",
+      "imdb_id": "tt10405370"
     },
     {
       "id": "tt0364845",
@@ -261,34 +275,18 @@
       "imdb_id": "tt0364845"
     },
     {
-      "id": "tt10405370",
+      "id": "tt32267726",
       "type": "series",
-      "name": "SAS Rogue Heroes",
-      "poster": "https://image.tmdb.org/t/p/w500/Tc1mRuP5QrGaetGKcitZkhTU9g.jpg",
+      "name": "The Girlfriend",
+      "poster": "https://image.tmdb.org/t/p/w500/ktrp3tdZ5IQpFux4nLy8z70bt3n.jpg",
       "posterShape": "poster",
-      "description": "The dramatised account of how the world’s greatest Special Forces unit, the SAS, was formed under extraordinary circumstances in the darkest days of World War Two.",
+      "description": "Laura has it all: a glittering career, a loving husband, and her precious son, Daniel. But her perfect life unravels when Daniel brings home Cherry, a girlfriend who changes everything. After a tense introduction, Laura becomes convinced Cherry is hiding something. Is she a manipulative social climber, or is Laura just paranoid? The truth is a matter of perspective.",
       "genres": [
-        "Drama",
-        "War & Politics",
-        "Action & Adventure"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt10405370"
-    },
-    {
-      "id": "tt0773262",
-      "type": "series",
-      "name": "Dexter",
-      "poster": "https://image.tmdb.org/t/p/w500/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
-      "posterShape": "poster",
-      "description": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice.",
-      "genres": [
-        "Crime",
         "Drama",
         "Mystery"
       ],
-      "releaseInfo": "2006",
-      "imdb_id": "tt0773262"
+      "releaseInfo": "2025",
+      "imdb_id": "tt32267726"
     }
   ]
 }
