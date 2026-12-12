@@ -1,18 +1,20 @@
 {
   "metas": [
     {
-      "id": "tt7526136",
+      "id": "tt1156466",
       "type": "movie",
-      "name": "Heart of the Beast",
-      "poster": "https://image.tmdb.org/t/p/w500/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+      "name": "Undisputed III: Redemption",
+      "poster": "https://image.tmdb.org/t/p/w500/g8KB77SPA7SyU8eid6TAEpt9skU.jpg",
       "posterShape": "poster",
-      "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+      "description": "Russian inmate Boyka, now severely hobbled by the knee injury suffered at the end of Undisputed 2. No longer the feared prison fighter he was, he has declined so far that he is now good only for cleaning toilets. But when a new prison fight tournament begins - an international affair, matching the best fighters from prisons around the globe, enticing them with the promise of freedom for the winner - Boyka must reclaim his dignity and fight for his position in the tournament.",
       "genres": [
-        "Adventure",
-        "Thriller"
+        "Action",
+        "Thriller",
+        "Crime",
+        "Drama"
       ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt7526136"
+      "releaseInfo": "2010",
+      "imdb_id": "tt1156466"
     },
     {
       "id": "tt2119532",
