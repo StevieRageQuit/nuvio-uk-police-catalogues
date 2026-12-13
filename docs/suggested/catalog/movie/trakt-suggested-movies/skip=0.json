@@ -161,6 +161,19 @@
       "imdb_id": "tt0209144"
     },
     {
+      "id": "tt0338751",
+      "type": "movie",
+      "name": "The Aviator",
+      "poster": "https://image.tmdb.org/t/p/w500/lx4kWcZc3o9PaNxlQpEJZM17XUI.jpg",
+      "posterShape": "poster",
+      "description": "A biopic depicting the life of filmmaker and aviation pioneer Howard Hughes from 1927 to 1947, during which time he became a successful film producer and an aviation magnate, while simultaneously growing more unstable due to severe obsessive-compulsive disorder.",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2004",
+      "imdb_id": "tt0338751"
+    },
+    {
       "id": "tt36413910",
       "type": "movie",
       "name": "The Mosquito Bowl",
@@ -173,19 +186,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt36413910"
-    },
-    {
-      "id": "tt0338751",
-      "type": "movie",
-      "name": "The Aviator",
-      "poster": "https://image.tmdb.org/t/p/w500/lx4kWcZc3o9PaNxlQpEJZM17XUI.jpg",
-      "posterShape": "poster",
-      "description": "A biopic depicting the life of filmmaker and aviation pioneer Howard Hughes from 1927 to 1947, during which time he became a successful film producer and an aviation magnate, while simultaneously growing more unstable due to severe obsessive-compulsive disorder.",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2004",
-      "imdb_id": "tt0338751"
     },
     {
       "id": "tt5013056",
