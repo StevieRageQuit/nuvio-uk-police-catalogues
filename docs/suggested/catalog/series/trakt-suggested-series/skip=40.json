@@ -1,20 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt37063558",
-      "type": "series",
-      "name": "R.J. Decker",
-      "poster": "https://image.tmdb.org/t/p/w500/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
-      "posterShape": "poster",
-      "description": "Ex-con photographer RJ Decker becomes a PI in South Florida, solving strange cases with help from his journalist ex, her cop wife, and an enigmatic woman from his past who may help or destroy him.",
-      "genres": [
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt37063558"
-    },
-    {
       "id": "tt5164196",
       "type": "series",
       "name": "Lethal Weapon",
@@ -288,6 +274,20 @@
       ],
       "releaseInfo": "2006",
       "imdb_id": "tt0773262"
+    },
+    {
+      "id": "tt27331527",
+      "type": "series",
+      "name": "Man on Fire",
+      "poster": "https://image.tmdb.org/t/p/w500/9cZzmT8rhBXbZ1QFBPs3ggABYB3.jpg",
+      "posterShape": "poster",
+      "description": "Haunted by his past and hunted by his enemies, a Special Forces veteran fights to keep a teenage girl alive on the deadly streets of Rio de Janeiro.",
+      "genres": [
+        "Action & Adventure",
+        "Crime"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt27331527"
     }
   ]
 }
