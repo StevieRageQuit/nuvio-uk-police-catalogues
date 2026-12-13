@@ -143,20 +143,6 @@
       "imdb_id": "tt3340712"
     },
     {
-      "id": "tt14269590",
-      "type": "series",
-      "name": "Poker Face",
-      "poster": "https://image.tmdb.org/t/p/w500/8Xm5dyMQC9whMJKnGdFugUAW73C.jpg",
-      "posterShape": "poster",
-      "description": "Follow Charlie Cale, a woman with an extraordinary ability to tell when someone is lying, as she hits the road and, at every stop, encounters a new cast of characters and crimes she can't help but solve.",
-      "genres": [
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt14269590"
-    },
-    {
       "id": "tt5348176",
       "type": "series",
       "name": "Barry",
@@ -170,6 +156,20 @@
       ],
       "releaseInfo": "2018",
       "imdb_id": "tt5348176"
+    },
+    {
+      "id": "tt14269590",
+      "type": "series",
+      "name": "Poker Face",
+      "poster": "https://image.tmdb.org/t/p/w500/8Xm5dyMQC9whMJKnGdFugUAW73C.jpg",
+      "posterShape": "poster",
+      "description": "Follow Charlie Cale, a woman with an extraordinary ability to tell when someone is lying, as she hits the road and, at every stop, encounters a new cast of characters and crimes she can't help but solve.",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2023",
+      "imdb_id": "tt14269590"
     },
     {
       "id": "tt31512256",
