@@ -249,6 +249,20 @@
       "imdb_id": "tt7491982"
     },
     {
+      "id": "tt21906554",
+      "type": "series",
+      "name": "The Hunting Party",
+      "poster": "https://image.tmdb.org/t/p/w500/mjJMOLr966Q78YUPu0pVA0ydBIP.jpg",
+      "posterShape": "poster",
+      "description": "A small team of investigators are assembled to track down and capture the most dangerous killers our country has ever seen, all of whom have just escaped from a top-secret prison that's not supposed to exist.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt21906554"
+    },
+    {
       "id": "tt4258440",
       "type": "series",
       "name": "River",
@@ -277,20 +291,6 @@
       ],
       "releaseInfo": "2020",
       "imdb_id": "tt8550800"
-    },
-    {
-      "id": "tt37063558",
-      "type": "series",
-      "name": "R.J. Decker",
-      "poster": "https://image.tmdb.org/t/p/w500/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
-      "posterShape": "poster",
-      "description": "Ex-con photographer RJ Decker becomes a PI in South Florida, solving strange cases with help from his journalist ex, her cop wife, and an enigmatic woman from his past who may help or destroy him.",
-      "genres": [
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt37063558"
     }
   ]
 }
