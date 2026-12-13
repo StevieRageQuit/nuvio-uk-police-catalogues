@@ -228,6 +228,21 @@
       "imdb_id": "tt9603208"
     },
     {
+      "id": "tt2005151",
+      "type": "movie",
+      "name": "War Dogs",
+      "poster": "https://image.tmdb.org/t/p/w500/mDcPRjZC1bb6LavFU3gwsWdVfCM.jpg",
+      "posterShape": "poster",
+      "description": "Based on the true story of two young men, David Packouz and Efraim Diveroli, who won a $300 million contract from the Pentagon to arm America's allies in Afghanistan.",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2016",
+      "imdb_id": "tt2005151"
+    },
+    {
       "id": "tt0434409",
       "type": "movie",
       "name": "V for Vendetta",
@@ -286,21 +301,6 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt5950044"
-    },
-    {
-      "id": "tt22084616",
-      "type": "movie",
-      "name": "Spider-Man: Brand New Day",
-      "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "posterShape": "poster",
-      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt22084616"
     }
   ]
 }
