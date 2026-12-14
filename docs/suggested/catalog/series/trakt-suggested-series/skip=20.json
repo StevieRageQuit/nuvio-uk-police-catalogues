@@ -278,19 +278,20 @@
       "imdb_id": "tt4258440"
     },
     {
-      "id": "tt8550800",
+      "id": "tt5164196",
       "type": "series",
-      "name": "The Outsider",
-      "poster": "https://image.tmdb.org/t/p/w500/aMiPwPQjQI1EZN3xP2V0sSU37dc.jpg",
+      "name": "Lethal Weapon",
+      "poster": "https://image.tmdb.org/t/p/w500/grGOtTZ0OfNQoWnNtdJOiY1LB8e.jpg",
       "posterShape": "poster",
-      "description": "When an insidious supernatural force edges its way into a seemingly straightforward investigation into the gruesome murder of a young boy, it leads a seasoned cop and an unorthodox investigator to question everything they believe in.",
+      "description": "A slightly unhinged former Navy SEAL lands a job as a police officer in Los Angeles where he's partnered with a veteran detective trying to keep maintain a low stress level in his life.",
       "genres": [
+        "Action & Adventure",
+        "Crime",
         "Drama",
-        "Mystery",
-        "Crime"
+        "Comedy"
       ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt8550800"
+      "releaseInfo": "2016",
+      "imdb_id": "tt5164196"
     }
   ]
 }

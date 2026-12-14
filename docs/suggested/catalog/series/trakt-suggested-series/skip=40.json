@@ -1,20 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt5164196",
+      "id": "tt8550800",
       "type": "series",
-      "name": "Lethal Weapon",
-      "poster": "https://image.tmdb.org/t/p/w500/grGOtTZ0OfNQoWnNtdJOiY1LB8e.jpg",
+      "name": "The Outsider",
+      "poster": "https://image.tmdb.org/t/p/w500/aMiPwPQjQI1EZN3xP2V0sSU37dc.jpg",
       "posterShape": "poster",
-      "description": "A slightly unhinged former Navy SEAL lands a job as a police officer in Los Angeles where he's partnered with a veteran detective trying to keep maintain a low stress level in his life.",
+      "description": "When an insidious supernatural force edges its way into a seemingly straightforward investigation into the gruesome murder of a young boy, it leads a seasoned cop and an unorthodox investigator to question everything they believe in.",
       "genres": [
-        "Action & Adventure",
-        "Crime",
         "Drama",
-        "Comedy"
+        "Mystery",
+        "Crime"
       ],
-      "releaseInfo": "2016",
-      "imdb_id": "tt5164196"
+      "releaseInfo": "2020",
+      "imdb_id": "tt8550800"
     },
     {
       "id": "tt2017109",
@@ -244,6 +243,21 @@
       "imdb_id": "tt7335184"
     },
     {
+      "id": "tt6794990",
+      "type": "series",
+      "name": "Absentia",
+      "poster": "https://image.tmdb.org/t/p/w500/t3yVaAlmCLBwbqTrKGcWHwuCmkh.jpg",
+      "posterShape": "poster",
+      "description": "A missing FBI agent reappears six years after being declared dead.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2017",
+      "imdb_id": "tt6794990"
+    },
+    {
       "id": "tt27846061",
       "type": "series",
       "name": "Ludwig",
@@ -258,21 +272,6 @@
       ],
       "releaseInfo": "2024",
       "imdb_id": "tt27846061"
-    },
-    {
-      "id": "tt6794990",
-      "type": "series",
-      "name": "Absentia",
-      "poster": "https://image.tmdb.org/t/p/w500/t3yVaAlmCLBwbqTrKGcWHwuCmkh.jpg",
-      "posterShape": "poster",
-      "description": "A missing FBI agent reappears six years after being declared dead.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt6794990"
     },
     {
       "id": "tt10405370",
