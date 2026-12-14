@@ -209,6 +209,21 @@
       "imdb_id": "tt38058097"
     },
     {
+      "id": "tt9114286",
+      "type": "movie",
+      "name": "Black Panther: Wakanda Forever",
+      "poster": "https://image.tmdb.org/t/p/w500/sv1xJUazXeYqALzczSZ3O6nkH75.jpg",
+      "posterShape": "poster",
+      "description": "Queen Ramonda, Shuri, M’Baku, Okoye and the Dora Milaje fight to protect their nation from intervening world powers in the wake of King T’Challa’s death.  As the Wakandans strive to embrace their next chapter, the heroes must band together with the help of War Dog Nakia and Everett Ross and forge a new path for the kingdom of Wakanda.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt9114286"
+    },
+    {
       "id": "tt0945513",
       "type": "movie",
       "name": "Source Code",
@@ -282,20 +297,6 @@
       ],
       "releaseInfo": "2019",
       "imdb_id": "tt6924650"
-    },
-    {
-      "id": "tt5726616",
-      "type": "movie",
-      "name": "Call Me by Your Name",
-      "poster": "https://image.tmdb.org/t/p/w500/gXiE0WveDnT0n5J4sW9TMxXF4oT.jpg",
-      "posterShape": "poster",
-      "description": "In the summer of 1983, a 17-year-old Elio spends his days in his family's villa in Italy. One day Oliver, a graduate student, arrives to assist Elio's father, a professor of Greco-Roman culture. Soon, Elio and Oliver discover a summer that will alter their lives forever.",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt5726616"
     }
   ]
 }

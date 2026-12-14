@@ -172,20 +172,6 @@
       "imdb_id": "tt5193358"
     },
     {
-      "id": "tt31806037",
-      "type": "series",
-      "name": "Adolescence",
-      "poster": "https://image.tmdb.org/t/p/w500/20i4nShZZg1g1VFHSB8xpaYM4r7.jpg",
-      "posterShape": "poster",
-      "description": "When a 13-year-old is accused of the murder of a classmate, his family, the psychological expert and the detective in charge are all left asking: what really happened?",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt31806037"
-    },
-    {
       "id": "tt3340712",
       "type": "series",
       "name": "19-2",
@@ -285,6 +271,21 @@
       ],
       "releaseInfo": "2018",
       "imdb_id": "tt7335184"
+    },
+    {
+      "id": "tt6794990",
+      "type": "series",
+      "name": "Absentia",
+      "poster": "https://image.tmdb.org/t/p/w500/t3yVaAlmCLBwbqTrKGcWHwuCmkh.jpg",
+      "posterShape": "poster",
+      "description": "A missing FBI agent reappears six years after being declared dead.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2017",
+      "imdb_id": "tt6794990"
     }
   ]
 }
