@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt5164196",
+      "type": "series",
+      "name": "Lethal Weapon",
+      "poster": "https://image.tmdb.org/t/p/w500/grGOtTZ0OfNQoWnNtdJOiY1LB8e.jpg",
+      "posterShape": "poster",
+      "description": "A slightly unhinged former Navy SEAL lands a job as a police officer in Los Angeles where he's partnered with a veteran detective trying to keep maintain a low stress level in his life.",
+      "genres": [
+        "Action & Adventure",
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "releaseInfo": "2016",
+      "imdb_id": "tt5164196"
+    },
+    {
       "id": "tt2017109",
       "type": "series",
       "name": "Banshee",
@@ -156,20 +172,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt8014982"
-    },
-    {
-      "id": "tt5193358",
-      "type": "series",
-      "name": "Wanted",
-      "poster": "https://image.tmdb.org/t/p/w500/fPQehJH5k3hKHbWSe11ulmaUW3V.jpg",
-      "posterShape": "poster",
-      "description": "Two complete strangers, Lola and Chelsea, intervene in a fatal carjacking while waiting at a suburban bus stop, and are subsequently thrust into a chase from authorities across Australia with a vehicle filled with cash. The strangers must rely solely on each other while on the run.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2016",
-      "imdb_id": "tt5193358"
     },
     {
       "id": "tt3340712",
