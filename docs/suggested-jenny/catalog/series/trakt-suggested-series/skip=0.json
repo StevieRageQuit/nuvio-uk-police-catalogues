@@ -128,6 +128,20 @@
       "imdb_id": "tt4301160"
     },
     {
+      "id": "tt8045494",
+      "type": "series",
+      "name": "The Murders at Starved Rock",
+      "poster": "https://image.tmdb.org/t/p/w500/xjCTvdaI9U6isyHUZybGtzLgE0Y.jpg",
+      "posterShape": "poster",
+      "description": "This documentary series explores the 1960 brutal murders of three women in Starved Rock State Park in LaSalle County, Illinois, and the decades of questions and doubts that have haunted the son of the prosecutor in the case, as the man found guilty seeks to clear his name after sixty years in prison.",
+      "genres": [
+        "Crime",
+        "Documentary"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt8045494"
+    },
+    {
       "id": "tt22646714",
       "type": "series",
       "name": "Killer Sally",
@@ -269,21 +283,6 @@
       ],
       "releaseInfo": "2024",
       "imdb_id": "tt31458276"
-    },
-    {
-      "id": "tt34771210",
-      "type": "series",
-      "name": "I Will Find You",
-      "poster": "https://image.tmdb.org/t/p/w500/pb9oYHHNzauiCQZT03MpDAg46GI.jpg",
-      "posterShape": "poster",
-      "description": "Wrongfully imprisoned for murdering his own son, a father sets out on a desperate rescue mission after learning the boy may still be alive.",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Crime"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt34771210"
     }
   ]
 }
