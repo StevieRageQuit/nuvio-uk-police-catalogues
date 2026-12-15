@@ -209,6 +209,20 @@
       "imdb_id": "tt11145118"
     },
     {
+      "id": "tt1798684",
+      "type": "movie",
+      "name": "Southpaw",
+      "poster": "https://image.tmdb.org/t/p/w500/kSQ49Fi3NVTqGGXILmxV2T2pdkG.jpg",
+      "posterShape": "poster",
+      "description": "Billy \"The Great\" Hope, the reigning junior middleweight boxing champion, has an impressive career, a loving wife and daughter, and a lavish lifestyle. However, when tragedy strikes, Billy hits rock bottom, losing his family, his house and his manager. He soon finds an unlikely savior in Tick Willis, a former fighter who trains the city's toughest amateur boxers. With his future on the line, Hope fights to reclaim the trust of those he loves the most.",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "releaseInfo": "2015",
+      "imdb_id": "tt1798684"
+    },
+    {
       "id": "tt1130884",
       "type": "movie",
       "name": "Shutter Island",
@@ -281,21 +295,6 @@
       ],
       "releaseInfo": "2023",
       "imdb_id": "tt15398776"
-    },
-    {
-      "id": "tt36042156",
-      "type": "movie",
-      "name": "The Punisher: One Last Kill",
-      "poster": "https://image.tmdb.org/t/p/w500/qQclTgLMDvGBuUBFGHRipxkEwWR.jpg",
-      "posterShape": "poster",
-      "description": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
-      "genres": [
-        "Action",
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt36042156"
     }
   ]
 }

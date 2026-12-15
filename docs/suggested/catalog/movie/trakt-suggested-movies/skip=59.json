@@ -1,18 +1,18 @@
 {
   "metas": [
     {
-      "id": "tt0241527",
+      "id": "tt13609648",
       "type": "movie",
-      "name": "Harry Potter and the Philosopher's Stone",
-      "poster": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
+      "name": "Sense and Sensibility",
+      "poster": "https://image.tmdb.org/t/p/w500/ySkfsMQxSVokn5zYavQByFDrzsy.jpg",
       "posterShape": "poster",
-      "description": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
+      "description": "A charming, witty, and deeply relatable story of love and sisterhood.",
       "genres": [
-        "Adventure",
-        "Fantasy"
+        "Drama",
+        "Romance"
       ],
-      "releaseInfo": "2001",
-      "imdb_id": "tt0241527"
+      "releaseInfo": "2026",
+      "imdb_id": "tt13609648"
     }
   ]
 }
