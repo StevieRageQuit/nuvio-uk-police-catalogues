@@ -83,20 +83,6 @@
       "imdb_id": "tt18970124"
     },
     {
-      "id": "tt43476716",
-      "type": "series",
-      "name": "Worst Neighbor Ever",
-      "poster": "https://image.tmdb.org/t/p/w500/1WarGMl1xR0l7ut72putZcgrCJS.jpg",
-      "posterShape": "poster",
-      "description": "This intense documentary series details true stories of neighbors gone bad, from heinous fraud schemes to senseless acts of violent retribution.",
-      "genres": [
-        "Crime",
-        "Documentary"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt43476716"
-    },
-    {
       "id": "tt9859436",
       "type": "series",
       "name": "The Walking Dead: The Ones Who Live",
@@ -109,6 +95,20 @@
       ],
       "releaseInfo": "2024",
       "imdb_id": "tt9859436"
+    },
+    {
+      "id": "tt43476716",
+      "type": "series",
+      "name": "Worst Neighbor Ever",
+      "poster": "https://image.tmdb.org/t/p/w500/1WarGMl1xR0l7ut72putZcgrCJS.jpg",
+      "posterShape": "poster",
+      "description": "This intense documentary series details true stories of neighbors gone bad, from heinous fraud schemes to senseless acts of violent retribution.",
+      "genres": [
+        "Crime",
+        "Documentary"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt43476716"
     },
     {
       "id": "tt27031263",
@@ -124,19 +124,6 @@
       ],
       "releaseInfo": "2024",
       "imdb_id": "tt27031263"
-    },
-    {
-      "id": "tt3581920",
-      "type": "series",
-      "name": "The Last of Us",
-      "poster": "https://image.tmdb.org/t/p/w500/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg",
-      "posterShape": "poster",
-      "description": "Twenty years after modern civilization has been destroyed, Joel, a hardened survivor, is hired to smuggle Ellie, a 14-year-old girl, out of an oppressive quarantine zone. What starts as a small job soon becomes a brutal, heartbreaking journey, as they both must traverse the United States and depend on each other for survival.",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt3581920"
     },
     {
       "id": "tt1831804",
@@ -278,6 +265,20 @@
       ],
       "releaseInfo": "2021",
       "imdb_id": "tt11041332"
+    },
+    {
+      "id": "tt13444912",
+      "type": "series",
+      "name": "The Midnight Club",
+      "poster": "https://image.tmdb.org/t/p/w500/2Y4F9BHkacKIMnDBZI3GGKpG1If.jpg",
+      "posterShape": "poster",
+      "description": "Inside a hospice for terminally ill teens, members of an exclusive club make a chilling pact: The first to die must send a sign from beyond the grave.",
+      "genres": [
+        "Mystery",
+        "Drama"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt13444912"
     }
   ]
 }
