@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt6293468",
+      "type": "series",
+      "name": "Traffic Cops",
+      "poster": "https://image.tmdb.org/t/p/w500/fq2A6r8s8VFdTQlDCfxGRgCqx46.jpg",
+      "posterShape": "poster",
+      "description": "An action-packed documentary series following Yorkshire-based law enforcers. Originally shown by the BBC (2003-2016), this is the new reboot format of the show and was titled \"All New Traffic Cops\" for two series. It was renamed again in 2018 as \"Traffic Cops: On the Edge\" and then as \"Traffic Cops\".",
+      "releaseInfo": "2016",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tQFEHpLYuGgMFXiiI46AhnhPnrs.jpg"
+    },
+    {
       "id": "tmdb:44561",
       "type": "series",
       "name": "Brit Cops",
@@ -123,20 +137,6 @@
         "Documentary"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/p14AXhAFasCuThxLp54JtGPkh32.jpg"
-    },
-    {
-      "id": "tt6293468",
-      "type": "series",
-      "name": "Traffic Cops",
-      "poster": "https://image.tmdb.org/t/p/w500/fq2A6r8s8VFdTQlDCfxGRgCqx46.jpg",
-      "posterShape": "poster",
-      "description": "An action-packed documentary series following Yorkshire-based law enforcers. Originally shown by the BBC (2003-2016), this is the new reboot format of the show and was titled \"All New Traffic Cops\" for two series. It was renamed again in 2018 as \"Traffic Cops: On the Edge\" and then as \"Traffic Cops\".",
-      "releaseInfo": "2016",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/tQFEHpLYuGgMFXiiI46AhnhPnrs.jpg"
     },
     {
       "id": "tt42421353",
