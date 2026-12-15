@@ -1,6 +1,35 @@
 {
   "metas": [
     {
+      "id": "tt1663202",
+      "type": "movie",
+      "name": "The Revenant",
+      "poster": "https://image.tmdb.org/t/p/w500/ji3ecJphATlVgWNY0B0RVXZizdf.jpg",
+      "posterShape": "poster",
+      "description": "In the 1820s, a frontiersman, Hugh Glass, sets out on a path of vengeance against those who left him for dead after a bear mauling.",
+      "genres": [
+        "Western",
+        "Drama",
+        "Adventure"
+      ],
+      "releaseInfo": "2015",
+      "imdb_id": "tt1663202"
+    },
+    {
+      "id": "tt15239678",
+      "type": "movie",
+      "name": "Dune: Part Two",
+      "poster": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "posterShape": "poster",
+      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt15239678"
+    },
+    {
       "id": "tt31349844",
       "type": "movie",
       "name": "Runner",
@@ -114,34 +143,6 @@
       ],
       "releaseInfo": "2021",
       "imdb_id": "tt1160419"
-    },
-    {
-      "id": "tt13609648",
-      "type": "movie",
-      "name": "Sense and Sensibility",
-      "poster": "https://image.tmdb.org/t/p/w500/ySkfsMQxSVokn5zYavQByFDrzsy.jpg",
-      "posterShape": "poster",
-      "description": "A charming, witty, and deeply relatable story of love and sisterhood.",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt13609648"
-    },
-    {
-      "id": "tt0241527",
-      "type": "movie",
-      "name": "Harry Potter and the Philosopher's Stone",
-      "poster": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
-      "posterShape": "poster",
-      "description": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
-      "genres": [
-        "Adventure",
-        "Fantasy"
-      ],
-      "releaseInfo": "2001",
-      "imdb_id": "tt0241527"
     }
   ]
 }

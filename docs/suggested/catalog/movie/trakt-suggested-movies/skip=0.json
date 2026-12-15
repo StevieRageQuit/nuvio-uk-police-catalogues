@@ -195,6 +195,21 @@
       "imdb_id": "tt1631867"
     },
     {
+      "id": "tt6320628",
+      "type": "movie",
+      "name": "Spider-Man: Far From Home",
+      "poster": "https://image.tmdb.org/t/p/w500/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
+      "posterShape": "poster",
+      "description": "Peter Parker and his friends go on a summer trip to Europe. However, they will hardly be able to rest - Peter will have to agree to help Nick Fury uncover the mystery of creatures that cause natural disasters and destruction throughout the continent.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2019",
+      "imdb_id": "tt6320628"
+    },
+    {
       "id": "tt1798684",
       "type": "movie",
       "name": "Southpaw",
@@ -254,20 +269,6 @@
       "imdb_id": "tt5950044"
     },
     {
-      "id": "tt3513548",
-      "type": "movie",
-      "name": "Richard Jewell",
-      "poster": "https://image.tmdb.org/t/p/w500/5Lgkm8jt4roAFPZQ52fKMhVmDaZ.jpg",
-      "posterShape": "poster",
-      "description": "Richard Jewell thinks quick, works fast, and saves hundreds, perhaps thousands, of lives after a domestic terrorist plants several pipe bombs and they explode during a concert, only to be falsely suspected of the crime by sloppy FBI work and sensational media coverage.",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt3513548"
-    },
-    {
       "id": "tt15398776",
       "type": "movie",
       "name": "Oppenheimer",
@@ -283,19 +284,18 @@
       "imdb_id": "tt15398776"
     },
     {
-      "id": "tt36042156",
+      "id": "tt3513548",
       "type": "movie",
-      "name": "The Punisher: One Last Kill",
-      "poster": "https://image.tmdb.org/t/p/w500/qQclTgLMDvGBuUBFGHRipxkEwWR.jpg",
+      "name": "Richard Jewell",
+      "poster": "https://image.tmdb.org/t/p/w500/5Lgkm8jt4roAFPZQ52fKMhVmDaZ.jpg",
       "posterShape": "poster",
-      "description": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
+      "description": "Richard Jewell thinks quick, works fast, and saves hundreds, perhaps thousands, of lives after a domestic terrorist plants several pipe bombs and they explode during a concert, only to be falsely suspected of the crime by sloppy FBI work and sensational media coverage.",
       "genres": [
-        "Action",
         "Drama",
-        "Crime"
+        "History"
       ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt36042156"
+      "releaseInfo": "2019",
+      "imdb_id": "tt3513548"
     }
   ]
 }
