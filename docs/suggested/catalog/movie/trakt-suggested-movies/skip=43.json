@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt6924650",
-      "type": "movie",
-      "name": "Midway",
-      "poster": "https://image.tmdb.org/t/p/w500/hj8pyoNnynGeJTAbl7jcLZO8Uhx.jpg",
-      "posterShape": "poster",
-      "description": "The story of the Battle of Midway, and the leaders and soldiers who used their instincts, fortitude and bravery to overcome massive odds.",
-      "genres": [
-        "War",
-        "History",
-        "Action"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt6924650"
-    },
-    {
       "id": "tt0945513",
       "type": "movie",
       "name": "Source Code",
@@ -245,6 +230,20 @@
       ],
       "releaseInfo": "2001",
       "imdb_id": "tt0241527"
+    },
+    {
+      "id": "tt0295297",
+      "type": "movie",
+      "name": "Harry Potter and the Chamber of Secrets",
+      "poster": "https://image.tmdb.org/t/p/w500/sdEOH0992YZ0QSxgXNIGLq1ToUi.jpg",
+      "posterShape": "poster",
+      "description": "Cars fly, trees fight back, and a mysterious house-elf comes to warn Harry Potter at the start of his second year at Hogwarts. Adventure and danger await when bloody writing on a wall announces: The Chamber Of Secrets Has Been Opened. To save Hogwarts will require all of Harry, Ron and Hermione's magical abilities and courage.",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "releaseInfo": "2002",
+      "imdb_id": "tt0295297"
     }
   ]
 }
