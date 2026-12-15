@@ -56,7 +56,7 @@ jobs:
         # Trakt's public reads stop at the newest 25 items; the Home Assistant
         # tablet exports the full history here hourly at :45. A failed clone or a
         # stale export fails the run and keeps the last good catalogue.
-        run: git clone --depth 1 https://github.com/stegalloway/trakt-snapshot "$RUNNER_TEMP/trakt-snapshot"
+        run: git clone --depth 1 https://github.com/StevieRageQuit/trakt-snapshot "$RUNNER_TEMP/trakt-snapshot"
       - name: Generate both rows from fresh Trakt history
         env:
           TRAKT_USERNAME: ${{ secrets.TRAKT_USERNAME || vars.TRAKT_USERNAME }}

@@ -17,7 +17,7 @@ True Crime holds UK documentary series about real cases where the police are not
 
 Once GitHub Pages is active, add this Stremio-compatible manifest URL to Nuvio:
 
-`https://stegalloway.github.io/nuvio-uk-police-catalogues/manifest.json`
+`https://stevieragequit.github.io/nuvio-uk-police-catalogues/manifest.json`
 
 In **British TV → Police on Duty**, set the source tabs to the catalogues `On Duty`, `Police Investigations` and `True Crime`. Your existing AIOStreams addon remains responsible for playback and other content; this addon only supplies catalogue posters and IDs.
 
@@ -84,7 +84,7 @@ can dispatch it hourly. The watchdog decides whether anything is due, so extra c
 1. Create a **fine-grained personal access token** for this repository only, with
    **Actions: Read and write**. Note its expiry date.
 2. In the outside scheduler (for example cron-job.org), add an hourly `POST` to
-   `https://api.github.com/repos/stegalloway/nuvio-uk-police-catalogues/actions/workflows/catalogue-watchdog.yml/dispatches`
+   `https://api.github.com/repos/StevieRageQuit/nuvio-uk-police-catalogues/actions/workflows/catalogue-watchdog.yml/dispatches`
    with the headers `Authorization: Bearer <token>`, `Accept: application/vnd.github+json` and the
    body `{"ref":"main"}`. A successful call returns HTTP 204.
 

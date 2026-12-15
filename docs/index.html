@@ -22,7 +22,7 @@
   <article><h2>Police Investigations</h2><div class="count" id="police-investigations">28</div><p>Detectives, major crime, forensics, undercover and cold cases.</p><a href="catalog/series/police-investigations.json">Browse catalogue JSON →</a></article>
 </div>
 <p>Add <a href="manifest.json">the Stremio manifest</a> to Nuvio. The addon supplies catalogues, not streams.</p>
-<small>Last refreshed: <span id="updated">initial publication</span>. Programmes are selected from TMDB and may not all be streamable. <a href="https://github.com/stegalloway/nuvio-uk-police-catalogues">Repository and updater</a>.</small>
+<small>Last refreshed: <span id="updated">initial publication</span>. Programmes are selected from TMDB and may not all be streamable. <a href="https://github.com/StevieRageQuit/nuvio-uk-police-catalogues">Repository and updater</a>.</small>
 </main>
 <script>
 fetch('status.json').then(r=>r.json()).then(s=>{for(const [key,count] of Object.entries(s.counts||{})){let el=document.getElementById(key);if(el)el.textContent=count;}

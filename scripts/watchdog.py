@@ -382,7 +382,7 @@ def run():
     parser.add_argument("--now", help="ISO time to evaluate instead of the current time")
     args = parser.parse_args()
     now = utc(args.now) if args.now else dt.datetime.now(dt.timezone.utc)
-    api = GitHub(os.environ.get("GITHUB_REPOSITORY", "stegalloway/nuvio-uk-police-catalogues"),
+    api = GitHub(os.environ.get("GITHUB_REPOSITORY", "StevieRageQuit/nuvio-uk-police-catalogues"),
                  os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_API_URL", "https://api.github.com"))
     owner = os.environ.get("GITHUB_REPOSITORY_OWNER", "")
     lines, errors = [], 0

@@ -305,24 +305,24 @@ class IssueTests(unittest.TestCase):
     def test_one_issue_per_problem_then_closed_on_recovery(self):
         api = FakeAPI()
         result = self.failing()
-        self.assertEqual(sync_issue(api, [], WORKFLOW, result, "stegalloway"), "opened alert")
+        self.assertEqual(sync_issue(api, [], WORKFLOW, result, "StevieRageQuit"), "opened alert")
         method, path, payload = api.calls[0]
         self.assertEqual((method, path), ("POST", "/issues"))
         self.assertEqual(payload["title"], watchdog.ISSUE_PREFIX + WORKFLOW["name"])
-        self.assertTrue(payload["body"].startswith("@stegalloway "))
+        self.assertTrue(payload["body"].startswith("@StevieRageQuit "))
 
         issue = {"number": 5, "title": payload["title"], "body": payload["body"]}
         api.calls.clear()
-        self.assertIsNone(sync_issue(api, [issue], WORKFLOW, result, "stegalloway"))
+        self.assertIsNone(sync_issue(api, [issue], WORKFLOW, result, "StevieRageQuit"))
         self.assertEqual(api.calls, [])
 
         result.alert = ("failing:2026-10-19T06:23", "Next day also failed.")
-        self.assertEqual(sync_issue(api, [issue], WORKFLOW, result, "stegalloway"), "updated alert")
+        self.assertEqual(sync_issue(api, [issue], WORKFLOW, result, "StevieRageQuit"), "updated alert")
         self.assertEqual([c[:2] for c in api.calls], [("POST", "/issues/5/comments"), ("PATCH", "/issues/5")])
 
         api.calls.clear()
         ok = decide(at("2026-10-19T07:52"), POLICE, [run("2026-10-19T06:30:00")])
-        self.assertEqual(sync_issue(api, [issue], WORKFLOW, ok, "stegalloway"), "closed alert")
+        self.assertEqual(sync_issue(api, [issue], WORKFLOW, ok, "StevieRageQuit"), "closed alert")
         # One edit, no comment: the recovery note goes in the body as the issue closes.
         self.assertEqual(len(api.calls), 1)
         method, path, payload = api.calls[0]
@@ -333,9 +333,9 @@ class IssueTests(unittest.TestCase):
     def test_quiet_when_nothing_is_wrong(self):
         api = FakeAPI()
         ok = decide(at("2026-10-18T08:52"), SIX_HOURLY, [run("2026-10-18T07:44:00")])
-        self.assertIsNone(sync_issue(api, [], WORKFLOW, ok, "stegalloway"))
+        self.assertIsNone(sync_issue(api, [], WORKFLOW, ok, "StevieRageQuit"))
         missed = decide(at("2026-10-18T08:52"), SIX_HOURLY, [run("2026-10-18T06:13:53")])
-        self.assertIsNone(sync_issue(api, [], WORKFLOW, missed, "stegalloway"))
+        self.assertIsNone(sync_issue(api, [], WORKFLOW, missed, "StevieRageQuit"))
         self.assertEqual(api.calls, [])
 
 

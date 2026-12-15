@@ -659,7 +659,7 @@ def load_history_snapshots(folder: Path) -> dict[str, list[dict]]:
 
 
 # Full Trakt data exported by the Home Assistant tablet with its own login
-# (stegalloway/trakt-snapshot, snapshot/). Trakt caps public reads at the newest
+# (StevieRageQuit/trakt-snapshot, snapshot/). Trakt caps public reads at the newest
 # 25 items, so without it the engine saw only a fraction of the history (found
 # 11 Dec 2026). Each file is {"generated_at", "endpoint", "count", "items"}.
 SNAPSHOT_FILES = {
