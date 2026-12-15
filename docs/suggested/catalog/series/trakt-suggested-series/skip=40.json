@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt2017109",
+      "type": "series",
+      "name": "Banshee",
+      "poster": "https://image.tmdb.org/t/p/w500/5nXFiz8Rn8eezVjSTZBd7HmnF1G.jpg",
+      "posterShape": "poster",
+      "description": "Banshee is an American drama television series set in a small town in Pennsylvania Amish country and features an enigmatic ex-con posing as a murdered sheriff who imposes his own brand of justice while also cooking up plans that serve his own interests.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2013",
+      "imdb_id": "tt2017109"
+    },
+    {
       "id": "tt8550800",
       "type": "series",
       "name": "The Outsider",
@@ -14,20 +28,6 @@
       ],
       "releaseInfo": "2020",
       "imdb_id": "tt8550800"
-    },
-    {
-      "id": "tt2017109",
-      "type": "series",
-      "name": "Banshee",
-      "poster": "https://image.tmdb.org/t/p/w500/5nXFiz8Rn8eezVjSTZBd7HmnF1G.jpg",
-      "posterShape": "poster",
-      "description": "Banshee is an American drama television series set in a small town in Pennsylvania Amish country and features an enigmatic ex-con posing as a murdered sheriff who imposes his own brand of justice while also cooking up plans that serve his own interests.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2013",
-      "imdb_id": "tt2017109"
     },
     {
       "id": "tt37063558",
@@ -244,20 +244,6 @@
       "imdb_id": "tt9698480"
     },
     {
-      "id": "tt35707374",
-      "type": "series",
-      "name": "Memory of a Killer",
-      "poster": "https://image.tmdb.org/t/p/w500/3kpXrWW6gmlngwgSa52IhBpjPuz.jpg",
-      "posterShape": "poster",
-      "description": "Angelo Doyle lives two totally separate lives — fearsome NYC hitman and sleepy upstate Cooperstown photocopier salesman and father. Both of them are threatened when he is diagnosed with Alzheimer's, a disease he already lost his older brother to.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt35707374"
-    },
-    {
       "id": "tt7335184",
       "type": "series",
       "name": "You",
@@ -271,6 +257,20 @@
       ],
       "releaseInfo": "2018",
       "imdb_id": "tt7335184"
+    },
+    {
+      "id": "tt35707374",
+      "type": "series",
+      "name": "Memory of a Killer",
+      "poster": "https://image.tmdb.org/t/p/w500/3kpXrWW6gmlngwgSa52IhBpjPuz.jpg",
+      "posterShape": "poster",
+      "description": "Angelo Doyle lives two totally separate lives — fearsome NYC hitman and sleepy upstate Cooperstown photocopier salesman and father. Both of them are threatened when he is diagnosed with Alzheimer's, a disease he already lost his older brother to.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt35707374"
     },
     {
       "id": "tt6794990",
