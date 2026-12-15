@@ -166,21 +166,6 @@
       "imdb_id": "tt5013056"
     },
     {
-      "id": "tt11539996",
-      "type": "movie",
-      "name": "Relay",
-      "poster": "https://image.tmdb.org/t/p/w500/mpwccO2L8LUVtVTJTdgUVgoQqAo.jpg",
-      "posterShape": "poster",
-      "description": "A broker of lucrative payoffs between corrupt corporations and the individuals who threaten them breaks his own rules when a new client seeks his protection to stay alive.",
-      "genres": [
-        "Action",
-        "Drama",
-        "Thriller"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt11539996"
-    },
-    {
       "id": "tt1631867",
       "type": "movie",
       "name": "Edge of Tomorrow",
@@ -296,6 +281,21 @@
       ],
       "releaseInfo": "2019",
       "imdb_id": "tt3513548"
+    },
+    {
+      "id": "tt36042156",
+      "type": "movie",
+      "name": "The Punisher: One Last Kill",
+      "poster": "https://image.tmdb.org/t/p/w500/qQclTgLMDvGBuUBFGHRipxkEwWR.jpg",
+      "posterShape": "poster",
+      "description": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt36042156"
     }
   ]
 }
