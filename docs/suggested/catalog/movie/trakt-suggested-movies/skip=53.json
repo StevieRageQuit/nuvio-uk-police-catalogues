@@ -1,35 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt32558705",
-      "type": "movie",
-      "name": "The Hunger Games: Sunrise on the Reaping",
-      "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "posterShape": "poster",
-      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt32558705"
-    },
-    {
-      "id": "tt0304141",
-      "type": "movie",
-      "name": "Harry Potter and the Prisoner of Azkaban",
-      "poster": "https://image.tmdb.org/t/p/w500/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
-      "posterShape": "poster",
-      "description": "Year three at Hogwarts means new fun and new challenges as Harry learns the delicate art of approaching a Hippogriff, transforming shape-shifting Boggarts into hilarity and even turning back time. But the term also brings danger: soul-sucking Dementors hover over the school, an ally of the accursed He-Who-Cannot-Be-Named lurks within the castle walls, and fearsome wizard Sirius Black escapes Azkaban. And Harry will confront them all.",
-      "genres": [
-        "Adventure",
-        "Fantasy"
-      ],
-      "releaseInfo": "2004",
-      "imdb_id": "tt0304141"
-    },
-    {
       "id": "tt1119646",
       "type": "movie",
       "name": "The Hangover",
@@ -57,6 +28,20 @@
       "imdb_id": "tt0330373"
     },
     {
+      "id": "tt15239678",
+      "type": "movie",
+      "name": "Dune: Part Two",
+      "poster": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "posterShape": "poster",
+      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt15239678"
+    },
+    {
       "id": "tt14173636",
       "type": "movie",
       "name": "The Invite",
@@ -70,6 +55,20 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt14173636"
+    },
+    {
+      "id": "tt1160419",
+      "type": "movie",
+      "name": "Dune",
+      "poster": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+      "posterShape": "poster",
+      "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt1160419"
     },
     {
       "id": "tt12042730",
@@ -87,18 +86,18 @@
       "imdb_id": "tt12042730"
     },
     {
-      "id": "tt1160419",
+      "id": "tt13609648",
       "type": "movie",
-      "name": "Dune",
-      "poster": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+      "name": "Sense and Sensibility",
+      "poster": "https://image.tmdb.org/t/p/w500/ySkfsMQxSVokn5zYavQByFDrzsy.jpg",
       "posterShape": "poster",
-      "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+      "description": "A charming, witty, and deeply relatable story of love and sisterhood.",
       "genres": [
-        "Science Fiction",
-        "Adventure"
+        "Drama",
+        "Romance"
       ],
-      "releaseInfo": "2021",
-      "imdb_id": "tt1160419"
+      "releaseInfo": "2026",
+      "imdb_id": "tt13609648"
     }
   ]
 }
