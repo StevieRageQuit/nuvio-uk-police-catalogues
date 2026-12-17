@@ -231,21 +231,6 @@
       "imdb_id": "tt31512256"
     },
     {
-      "id": "tt7335184",
-      "type": "series",
-      "name": "You",
-      "poster": "https://image.tmdb.org/t/p/w500/oANi0vEE92nuijiZQgPZ88FSxqQ.jpg",
-      "posterShape": "poster",
-      "description": "A dangerously charming, obsessive man goes to extreme measures to insert himself into the lives of women who fascinate him.",
-      "genres": [
-        "Mystery",
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2018",
-      "imdb_id": "tt7335184"
-    },
-    {
       "id": "tt6794990",
       "type": "series",
       "name": "Absentia",
@@ -259,6 +244,21 @@
       ],
       "releaseInfo": "2017",
       "imdb_id": "tt6794990"
+    },
+    {
+      "id": "tt7335184",
+      "type": "series",
+      "name": "You",
+      "poster": "https://image.tmdb.org/t/p/w500/oANi0vEE92nuijiZQgPZ88FSxqQ.jpg",
+      "posterShape": "poster",
+      "description": "A dangerously charming, obsessive man goes to extreme measures to insert himself into the lives of women who fascinate him.",
+      "genres": [
+        "Mystery",
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2018",
+      "imdb_id": "tt7335184"
     },
     {
       "id": "tt27846061",
