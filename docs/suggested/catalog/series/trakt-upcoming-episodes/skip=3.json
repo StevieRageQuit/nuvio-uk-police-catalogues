@@ -30,6 +30,21 @@
       "imdb_id": "tt6473344"
     },
     {
+      "id": "tt37196475",
+      "type": "series",
+      "name": "Frisco King",
+      "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "posterShape": "poster",
+      "description": "On your watchlist · S1 E1 · Tomorrow\n\nNew Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "releaseInfo": "Tomorrow · S1 E1",
+      "imdb_id": "tt37196475"
+    },
+    {
       "id": "tt16358384",
       "type": "series",
       "name": "Tulsa King",
