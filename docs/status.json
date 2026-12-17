@@ -1,9 +1,9 @@
 {
-  "updatedAtUtc": "2026-12-16T17:26:01+00:00",
+  "updatedAtUtc": "2026-12-17T06:55:05+00:00",
   "counts": {
     "on-duty": 34,
     "police-investigations": 42,
-    "true-crime": 36
+    "true-crime": 35
   },
   "approvedSeedCount": 114,
   "newlyAutoAdded": {
@@ -11,11 +11,11 @@
     "police-investigations": [],
     "true-crime": []
   },
-  "reviewCandidates": 0,
+  "reviewCandidates": 1,
   "scanPages": 245,
-  "screenedCandidates": 298,
-  "firstAirCutoff": "2021-12-16",
-  "oldSeriesLastAirCutoff": "2024-12-16",
+  "screenedCandidates": 297,
+  "firstAirCutoff": "2021-12-17",
+  "oldSeriesLastAirCutoff": "2024-12-17",
   "discoveryPolicy": "Every new programme waits in the review queue for approval; nothing is added automatically.",
   "notPublished": [
     {
@@ -25,6 +25,14 @@
       "approved": true,
       "reason": "aged out of the 5-year / 24-month window",
       "lastAired": "2024-11-16"
+    },
+    {
+      "tmdbId": 153645,
+      "name": "The Lie Murder in Suburbia",
+      "category": "true-crime",
+      "approved": true,
+      "reason": "aged out of the 5-year / 24-month window",
+      "lastAired": "2021-12-17"
     },
     {
       "tmdbId": 138845,
