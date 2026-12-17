@@ -1,19 +1,18 @@
 {
   "metas": [
     {
-      "id": "tt33296751",
+      "id": "tt13609648",
       "type": "movie",
-      "name": "Tuner",
-      "poster": "https://image.tmdb.org/t/p/w500/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
+      "name": "Sense and Sensibility",
+      "poster": "https://image.tmdb.org/t/p/w500/ySkfsMQxSVokn5zYavQByFDrzsy.jpg",
       "posterShape": "poster",
-      "description": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down.",
+      "description": "A charming, witty, and deeply relatable story of love and sisterhood.",
       "genres": [
-        "Crime",
-        "Romance",
-        "Music"
+        "Drama",
+        "Romance"
       ],
       "releaseInfo": "2026",
-      "imdb_id": "tt33296751"
+      "imdb_id": "tt13609648"
     }
   ]
 }
