@@ -1,18 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt1160419",
+      "id": "tt33296751",
       "type": "movie",
-      "name": "Dune",
-      "poster": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+      "name": "Tuner",
+      "poster": "https://image.tmdb.org/t/p/w500/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
       "posterShape": "poster",
-      "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+      "description": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down.",
       "genres": [
-        "Science Fiction",
-        "Adventure"
+        "Crime",
+        "Romance",
+        "Music"
       ],
-      "releaseInfo": "2021",
-      "imdb_id": "tt1160419"
+      "releaseInfo": "2026",
+      "imdb_id": "tt33296751"
     }
   ]
 }
