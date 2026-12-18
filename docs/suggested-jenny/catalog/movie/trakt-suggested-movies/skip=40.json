@@ -194,20 +194,6 @@
       "imdb_id": "tt6483422"
     },
     {
-      "id": "tt9347730",
-      "type": "movie",
-      "name": "Candyman",
-      "poster": "https://image.tmdb.org/t/p/w500/dqoshZPLNsXlC1qtz5n34raUyrE.jpg",
-      "posterShape": "poster",
-      "description": "A Chicago artist's sanity starts to unravel, unleashing a terrifying wave of violence when he begins to explore the macabre history of the Candyman.",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "releaseInfo": "2021",
-      "imdb_id": "tt9347730"
-    },
-    {
       "id": "tt10377864",
       "type": "movie",
       "name": "Beware Boiúna",
@@ -277,6 +263,21 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt35672862"
+    },
+    {
+      "id": "tt27564844",
+      "type": "movie",
+      "name": "Iron Lung",
+      "poster": "https://image.tmdb.org/t/p/w500/sIwakdbMGS1krtgendTWpxTY9Hw.jpg",
+      "posterShape": "poster",
+      "description": "In a post-apocalyptic future where an event known as \"The Quiet Rapture\" caused all known stars and habitable planets in the universe to disappear, a convict is sent to search an ocean of blood discovered on a desolate moon, using a small submarine nicknamed the \"Iron Lung\".",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt27564844"
     }
   ]
 }
