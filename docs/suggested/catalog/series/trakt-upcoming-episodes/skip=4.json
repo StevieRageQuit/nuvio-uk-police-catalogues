@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt5645432",
+      "type": "series",
+      "name": "The Old Man",
+      "poster": "https://image.tmdb.org/t/p/w500/8Ec9zCZl2Go8WhDN1JWjjgQRlEi.jpg",
+      "posterShape": "poster",
+      "description": "S2 E1–8 · out Fri 25 Oct 2024\n\nDan Chase absconded from the CIA decades ago and now lives off the grid. When an assassin arrives and tries to take Chase out, the old operative learns that to ensure his future he now must reconcile his past.",
+      "genres": [
+        "Action & Adventure",
+        "Drama"
+      ],
+      "releaseInfo": "Out now · S2 E1–8",
+      "imdb_id": "tt5645432"
+    },
+    {
       "id": "tt6473344",
       "type": "series",
       "name": "SEAL Team",
@@ -14,36 +28,6 @@
       ],
       "releaseInfo": "Out now · S7 E5–10",
       "imdb_id": "tt6473344"
-    },
-    {
-      "id": "tt37196475",
-      "type": "series",
-      "name": "Frisco King",
-      "poster": "https://image.tmdb.org/t/p/w500/os92rN7yuta5okrQGldDIfWDJHk.jpg",
-      "posterShape": "poster",
-      "description": "On your watchlist · S1 E1 · Life's a Bitch. And That Bitch Has Teeth · Today\n\nNew Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "releaseInfo": "Today · S1 E1",
-      "imdb_id": "tt37196475"
-    },
-    {
-      "id": "tt16358384",
-      "type": "series",
-      "name": "Tulsa King",
-      "poster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-      "posterShape": "poster",
-      "description": "S4 E10 · Exit Interview · Today\n\nNew York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "releaseInfo": "Today · S4 E10",
-      "imdb_id": "tt16358384"
     },
     {
       "id": "tt7587890",
