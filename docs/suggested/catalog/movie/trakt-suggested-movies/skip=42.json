@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt31434639",
+      "type": "movie",
+      "name": "Warfare",
+      "poster": "https://image.tmdb.org/t/p/w500/l39TlELomwysfsr37vrvCV6rmaQ.jpg",
+      "posterShape": "poster",
+      "description": "A platoon of Navy SEALs embarks on a dangerous mission in Ramadi, Iraq, with the chaos and brotherhood of war retold through their memories of the event.",
+      "genres": [
+        "War",
+        "Action"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt31434639"
+    },
+    {
       "id": "tt1392190",
       "type": "movie",
       "name": "Mad Max: Fury Road",
@@ -246,20 +260,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt12042730"
-    },
-    {
-      "id": "tt13609648",
-      "type": "movie",
-      "name": "Sense and Sensibility",
-      "poster": "https://image.tmdb.org/t/p/w500/ySkfsMQxSVokn5zYavQByFDrzsy.jpg",
-      "posterShape": "poster",
-      "description": "A charming, witty, and deeply relatable story of love and sisterhood.",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt13609648"
     }
   ]
 }
