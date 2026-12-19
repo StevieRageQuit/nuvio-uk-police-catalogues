@@ -83,21 +83,6 @@
       "imdb_id": "tt12764628"
     },
     {
-      "id": "tt50389959",
-      "type": "movie",
-      "name": "A Story of Derry",
-      "poster": "https://image.tmdb.org/t/p/w500/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg",
-      "posterShape": "poster",
-      "description": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit.",
-      "genres": [
-        "Horror",
-        "Drama",
-        "Mystery"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt50389959"
-    },
-    {
       "id": "tt32141377",
       "type": "movie",
       "name": "28 Years Later: The Bone Temple",
@@ -111,6 +96,21 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt32141377"
+    },
+    {
+      "id": "tt50389959",
+      "type": "movie",
+      "name": "A Story of Derry",
+      "poster": "https://image.tmdb.org/t/p/w500/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg",
+      "posterShape": "poster",
+      "description": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit.",
+      "genres": [
+        "Horror",
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt50389959"
     },
     {
       "id": "tt31193180",
