@@ -283,19 +283,18 @@
       "imdb_id": "tt0985699"
     },
     {
-      "id": "tt15398776",
+      "id": "tt3513548",
       "type": "movie",
-      "name": "Oppenheimer",
-      "poster": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "name": "Richard Jewell",
+      "poster": "https://image.tmdb.org/t/p/w500/5Lgkm8jt4roAFPZQ52fKMhVmDaZ.jpg",
       "posterShape": "poster",
-      "description": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
+      "description": "Richard Jewell thinks quick, works fast, and saves hundreds, perhaps thousands, of lives after a domestic terrorist plants several pipe bombs and they explode during a concert, only to be falsely suspected of the crime by sloppy FBI work and sensational media coverage.",
       "genres": [
         "Drama",
-        "History",
-        "War"
+        "History"
       ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt15398776"
+      "releaseInfo": "2019",
+      "imdb_id": "tt3513548"
     }
   ]
 }
