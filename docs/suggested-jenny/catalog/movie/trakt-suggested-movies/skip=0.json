@@ -93,6 +93,20 @@
       "imdb_id": "tt14415204"
     },
     {
+      "id": "tt34374553",
+      "type": "movie",
+      "name": "Victorian Psycho",
+      "poster": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
+      "posterShape": "poster",
+      "description": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt34374553"
+    },
+    {
       "id": "tt32246771",
       "type": "movie",
       "name": "Bring Her Back",
@@ -256,19 +270,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt32315584"
-    },
-    {
-      "id": "tt10740584",
-      "type": "movie",
-      "name": "Abigail Haunting",
-      "poster": "https://image.tmdb.org/t/p/w500/ve3xYpDIUTLSvwcUErd82T4JSJq.jpg",
-      "posterShape": "poster",
-      "description": "After escaping the clutches of an abusive relationship, Katie reluctantly returns to the foster home she grew up in. Little does she know, her foster mother Marge is harboring a sinister secret dating back a decade. Now, Katie finds herself caught up in a horrifying family drama while confronting an angry spirit named Abigail.",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt10740584"
     }
   ]
 }
