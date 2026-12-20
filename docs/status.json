@@ -1,48 +1,23 @@
 {
-  "updatedAtUtc": "2026-12-20T06:55:40+00:00",
+  "updatedAtUtc": "2026-12-20T12:36:45+00:00",
   "counts": {
     "on-duty": 34,
     "police-investigations": 42,
     "true-crime": 35
   },
-  "approvedSeedCount": 114,
+  "approvedSeedCount": 111,
   "newlyAutoAdded": {
     "on-duty": [],
     "police-investigations": [],
     "true-crime": []
   },
-  "reviewCandidates": 1,
+  "reviewCandidates": 0,
   "scanPages": 245,
   "screenedCandidates": 297,
   "firstAirCutoff": "2021-12-20",
   "oldSeriesLastAirCutoff": "2024-12-20",
   "discoveryPolicy": "Every new programme waits in the review queue for approval; nothing is added automatically.",
-  "notPublished": [
-    {
-      "tmdbId": 205475,
-      "name": "When Missing Turns to Murder",
-      "category": "police-investigations",
-      "approved": true,
-      "reason": "aged out of the 5-year / 24-month window",
-      "lastAired": "2024-11-16"
-    },
-    {
-      "tmdbId": 153645,
-      "name": "The Lie Murder in Suburbia",
-      "category": "true-crime",
-      "approved": true,
-      "reason": "aged out of the 5-year / 24-month window",
-      "lastAired": "2021-12-17"
-    },
-    {
-      "tmdbId": 138845,
-      "name": "Social Media Murders",
-      "category": "true-crime",
-      "approved": true,
-      "reason": "aged out of the 5-year / 24-month window",
-      "lastAired": "2024-07-04"
-    }
-  ],
+  "notPublished": [],
   "usingLastPublished": [],
   "tvmaze": {
     "complete": true,
