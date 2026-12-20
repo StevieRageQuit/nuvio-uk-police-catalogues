@@ -15,6 +15,20 @@
       "imdb_id": "tt2017109"
     },
     {
+      "id": "tt37063558",
+      "type": "series",
+      "name": "R.J. Decker",
+      "poster": "https://image.tmdb.org/t/p/w500/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
+      "posterShape": "poster",
+      "description": "Ex-con photographer RJ Decker becomes a PI in South Florida, solving strange cases with help from his journalist ex, her cop wife, and an enigmatic woman from his past who may help or destroy him.",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt37063558"
+    },
+    {
       "id": "tt8550800",
       "type": "series",
       "name": "The Outsider",
@@ -28,20 +42,6 @@
       ],
       "releaseInfo": "2020",
       "imdb_id": "tt8550800"
-    },
-    {
-      "id": "tt37063558",
-      "type": "series",
-      "name": "R.J. Decker",
-      "poster": "https://image.tmdb.org/t/p/w500/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
-      "posterShape": "poster",
-      "description": "Ex-con photographer RJ Decker becomes a PI in South Florida, solving strange cases with help from his journalist ex, her cop wife, and an enigmatic woman from his past who may help or destroy him.",
-      "genres": [
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt37063558"
     },
     {
       "id": "tt6486762",
@@ -104,7 +104,7 @@
       "id": "tt32268630",
       "type": "series",
       "name": "Sheriff Country",
-      "poster": "https://image.tmdb.org/t/p/w500/hBrbAYp4SGMkNYZGPeFhEd0xW7Z.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg",
       "posterShape": "poster",
       "description": "Mickey Fox investigates criminal activity and patrols the streets of small-town Edgewater while contending with her ex-con father and a mysterious incident involving her wayward daughter.",
       "genres": [
