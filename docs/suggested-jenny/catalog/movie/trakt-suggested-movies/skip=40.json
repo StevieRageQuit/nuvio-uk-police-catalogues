@@ -212,6 +212,20 @@
       "imdb_id": "tt10515988"
     },
     {
+      "id": "tt39143902",
+      "type": "movie",
+      "name": "Leviticus",
+      "poster": "https://image.tmdb.org/t/p/w500/gnAsZvBygplNpp8PtjoTEYv3VPB.jpg",
+      "posterShape": "poster",
+      "description": "Two teenage boys must escape a violent entity that takes the form of the person they desire most:  each other.",
+      "genres": [
+        "Horror",
+        "Romance"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt39143902"
+    },
+    {
       "id": "tt6483422",
       "type": "movie",
       "name": "They Reach",
@@ -226,18 +240,17 @@
       "imdb_id": "tt6483422"
     },
     {
-      "id": "tt39143902",
+      "id": "tt0070047",
       "type": "movie",
-      "name": "Leviticus",
-      "poster": "https://image.tmdb.org/t/p/w500/gnAsZvBygplNpp8PtjoTEYv3VPB.jpg",
+      "name": "The Exorcist",
+      "poster": "https://image.tmdb.org/t/p/w500/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg",
       "posterShape": "poster",
-      "description": "Two teenage boys must escape a violent entity that takes the form of the person they desire most:  each other.",
+      "description": "When a demonic entity possesses a young girl, her mother seeks the help of two Catholic priests to save her life.",
       "genres": [
-        "Horror",
-        "Romance"
+        "Horror"
       ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt39143902"
+      "releaseInfo": "1973",
+      "imdb_id": "tt0070047"
     },
     {
       "id": "tt15474916",
@@ -267,19 +280,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt10377864"
-    },
-    {
-      "id": "tt0070047",
-      "type": "movie",
-      "name": "The Exorcist",
-      "poster": "https://image.tmdb.org/t/p/w500/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg",
-      "posterShape": "poster",
-      "description": "When a demonic entity possesses a young girl, her mother seeks the help of two Catholic priests to save her life.",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "1973",
-      "imdb_id": "tt0070047"
     }
   ]
 }

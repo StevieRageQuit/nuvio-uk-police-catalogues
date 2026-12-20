@@ -93,6 +93,19 @@
       "imdb_id": "tt14415204"
     },
     {
+      "id": "tt32246771",
+      "type": "movie",
+      "name": "Bring Her Back",
+      "poster": "https://image.tmdb.org/t/p/w500/1Q3GlCXGYWELifxANYZ5OVMRVZl.jpg",
+      "posterShape": "poster",
+      "description": "Following the death of their father, a brother and sister are sent to live with a foster mother, only to learn that she is hiding a terrifying secret.",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt32246771"
+    },
+    {
       "id": "tt34374553",
       "type": "movie",
       "name": "Victorian Psycho",
@@ -105,19 +118,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt34374553"
-    },
-    {
-      "id": "tt32246771",
-      "type": "movie",
-      "name": "Bring Her Back",
-      "poster": "https://image.tmdb.org/t/p/w500/1Q3GlCXGYWELifxANYZ5OVMRVZl.jpg",
-      "posterShape": "poster",
-      "description": "Following the death of their father, a brother and sister are sent to live with a foster mother, only to learn that she is hiding a terrifying secret.",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt32246771"
     },
     {
       "id": "tt11242218",
