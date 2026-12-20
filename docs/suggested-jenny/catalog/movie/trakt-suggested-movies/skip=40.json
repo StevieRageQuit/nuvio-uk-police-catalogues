@@ -266,17 +266,18 @@
       "imdb_id": "tt10377864"
     },
     {
-      "id": "tt0070047",
+      "id": "tt15474916",
       "type": "movie",
-      "name": "The Exorcist",
-      "poster": "https://image.tmdb.org/t/p/w500/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg",
+      "name": "Smile",
+      "poster": "https://image.tmdb.org/t/p/w500/aPqcQwu4VGEewPhagWNncDbJ9Xp.jpg",
       "posterShape": "poster",
-      "description": "When a demonic entity possesses a young girl, her mother seeks the help of two Catholic priests to save her life.",
+      "description": "After witnessing a bizarre, traumatic incident involving a patient, Dr. Rose Cotter starts experiencing frightening occurrences that she can't explain.",
       "genres": [
-        "Horror"
+        "Horror",
+        "Mystery"
       ],
-      "releaseInfo": "1973",
-      "imdb_id": "tt0070047"
+      "releaseInfo": "2022",
+      "imdb_id": "tt15474916"
     }
   ]
 }
