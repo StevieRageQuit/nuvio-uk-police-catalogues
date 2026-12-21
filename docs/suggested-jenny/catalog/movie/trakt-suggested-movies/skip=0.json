@@ -189,20 +189,6 @@
       "imdb_id": "tt8004664"
     },
     {
-      "id": "tt33253206",
-      "type": "movie",
-      "name": "The Last Kiss",
-      "poster": "https://image.tmdb.org/t/p/w500/cLZ7iFZc25vluSIKt3XtdSTait4.jpg",
-      "posterShape": "poster",
-      "description": "A young woman discovers she can foresee the death of anyone she kisses, and when a vision predicts her crush will die in a murder spree targeting her closest friends, she races to uncover the killer before more lives are lost.",
-      "genres": [
-        "Horror",
-        "Mystery"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt33253206"
-    },
-    {
       "id": "tt34890576",
       "type": "movie",
       "name": "Clayface",
@@ -216,6 +202,20 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt34890576"
+    },
+    {
+      "id": "tt33253206",
+      "type": "movie",
+      "name": "The Last Kiss",
+      "poster": "https://image.tmdb.org/t/p/w500/cLZ7iFZc25vluSIKt3XtdSTait4.jpg",
+      "posterShape": "poster",
+      "description": "A young woman discovers she can foresee the death of anyone she kisses, and when a vision predicts her crush will die in a murder spree targeting her closest friends, she races to uncover the killer before more lives are lost.",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt33253206"
     },
     {
       "id": "tt18412256",
