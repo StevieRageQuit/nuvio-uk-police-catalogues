@@ -1,19 +1,18 @@
 {
   "metas": [
     {
-      "id": "tt12042730",
+      "id": "tt15239678",
       "type": "movie",
-      "name": "Project Hail Mary",
-      "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+      "name": "Dune: Part Two",
+      "poster": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
       "posterShape": "poster",
-      "description": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
       "genres": [
         "Science Fiction",
-        "Adventure",
-        "Comedy"
+        "Adventure"
       ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt12042730"
+      "releaseInfo": "2024",
+      "imdb_id": "tt15239678"
     }
   ]
 }
