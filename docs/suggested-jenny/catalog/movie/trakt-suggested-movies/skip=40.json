@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tt14030816",
+      "type": "movie",
+      "name": "Baghead",
+      "poster": "https://image.tmdb.org/t/p/w500/lbOyeiiRYAE6Nm2e7xiNAAaRwZB.jpg",
+      "posterShape": "poster",
+      "description": "Following the death of her estranged father, Iris learns she has inherited a run-down, centuries-old pub. She travels to Berlin to identify her father’s body and meet with The Solicitor to discuss the estate. Little does she know, when the deed is signed she will become inextricably tied to an unspeakable entity that resides in the pub’s basement – Baghead – a shape-shifting creature that can transform into the dead.",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2023",
+      "imdb_id": "tt14030816"
+    },
+    {
       "id": "tt33978029",
       "type": "movie",
       "name": "Ready or Not: Here I Come",
@@ -72,18 +85,18 @@
       "imdb_id": "tt32362890"
     },
     {
-      "id": "tt10303430",
+      "id": "tt28498159",
       "type": "movie",
-      "name": "Sightless",
-      "poster": "https://image.tmdb.org/t/p/w500/rYCVKmkl1l9tbcCvrDSMERsRpmE.jpg",
+      "name": "The Other",
+      "poster": "https://image.tmdb.org/t/p/w500/kE6FV8Lc9Aqir6OlgaNgnbFcy9E.jpg",
       "posterShape": "poster",
-      "description": "After an attack renders her blind, Ellen withdraws from the world to recover. But soon she plunges into paranoia, unable to convince anyone that her assailant has returned to terrorize her by hiding in plain sight.",
+      "description": "Unable to conceive, a couple seeks to build a family with a young orphan, survivor of tragic childhood. But their act of love turns to horror when they realize the violence in their foster's past has returned to destroy the new family.",
       "genres": [
-        "Thriller",
-        "Horror"
+        "Horror",
+        "Thriller"
       ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt10303430"
+      "releaseInfo": "2025",
+      "imdb_id": "tt28498159"
     },
     {
       "id": "tt10665342",
@@ -112,21 +125,6 @@
       ],
       "releaseInfo": "2022",
       "imdb_id": "tt20198774"
-    },
-    {
-      "id": "tt4459134",
-      "type": "movie",
-      "name": "Frank and Penelope",
-      "poster": "https://image.tmdb.org/t/p/w500/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
-      "posterShape": "poster",
-      "description": "A tale of love and violence when a man on his emotional last legs finds a savior seductively dancing in a run-down strip club. And a life most certainly headed off a cliff suddenly becomes redirected - as everything is now worth dying for.",
-      "genres": [
-        "Thriller",
-        "Horror",
-        "Crime"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt4459134"
     },
     {
       "id": "tt24807110",
@@ -168,6 +166,20 @@
       ],
       "releaseInfo": "2023",
       "imdb_id": "tt13345606"
+    },
+    {
+      "id": "tt27444133",
+      "type": "movie",
+      "name": "Shades of Desire",
+      "poster": "https://image.tmdb.org/t/p/w500/3E3TAy3fSksFDJ4TS6maL9xNEgU.jpg",
+      "posterShape": "poster",
+      "description": "After her twin sister Aubrey goes missing, Jennifer uncovers the scandalous, secret double-life that Aubrey leads - and that has put both of them in danger.",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "releaseInfo": "2023",
+      "imdb_id": "tt27444133"
     },
     {
       "id": "tt34793095",
@@ -265,21 +277,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt10377864"
-    },
-    {
-      "id": "tt32358390",
-      "type": "movie",
-      "name": "The Cycle",
-      "poster": "https://image.tmdb.org/t/p/w500/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
-      "posterShape": "poster",
-      "description": "When police discover a corpse beside a crime scene, their only lead is the man's estranged daughter, who must unravel the secret her father thought he took to the grave.",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt32358390"
     }
   ]
 }
