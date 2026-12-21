@@ -209,20 +209,6 @@
       "imdb_id": "tt10515988"
     },
     {
-      "id": "tt6483422",
-      "type": "movie",
-      "name": "They Reach",
-      "poster": "https://image.tmdb.org/t/p/w500/wX1t2sPKN2JGzp0rcg4sVx8fyid.jpg",
-      "posterShape": "poster",
-      "description": "In 1979, a young girl stumbles upon a possessed tape player. She unknowingly unleashes a demonic entity that haunts her family while slowly dragging the small town of Clarkston to Hell.",
-      "genres": [
-        "Adventure",
-        "Horror"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt6483422"
-    },
-    {
       "id": "tt39143902",
       "type": "movie",
       "name": "Leviticus",
@@ -237,18 +223,18 @@
       "imdb_id": "tt39143902"
     },
     {
-      "id": "tt15474916",
+      "id": "tt6483422",
       "type": "movie",
-      "name": "Smile",
-      "poster": "https://image.tmdb.org/t/p/w500/aPqcQwu4VGEewPhagWNncDbJ9Xp.jpg",
+      "name": "They Reach",
+      "poster": "https://image.tmdb.org/t/p/w500/wX1t2sPKN2JGzp0rcg4sVx8fyid.jpg",
       "posterShape": "poster",
-      "description": "After witnessing a bizarre, traumatic incident involving a patient, Dr. Rose Cotter starts experiencing frightening occurrences that she can't explain.",
+      "description": "In 1979, a young girl stumbles upon a possessed tape player. She unknowingly unleashes a demonic entity that haunts her family while slowly dragging the small town of Clarkston to Hell.",
       "genres": [
-        "Horror",
-        "Mystery"
+        "Adventure",
+        "Horror"
       ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt15474916"
+      "releaseInfo": "2020",
+      "imdb_id": "tt6483422"
     },
     {
       "id": "tt0070047",
@@ -262,6 +248,20 @@
       ],
       "releaseInfo": "1973",
       "imdb_id": "tt0070047"
+    },
+    {
+      "id": "tt15474916",
+      "type": "movie",
+      "name": "Smile",
+      "poster": "https://image.tmdb.org/t/p/w500/aPqcQwu4VGEewPhagWNncDbJ9Xp.jpg",
+      "posterShape": "poster",
+      "description": "After witnessing a bizarre, traumatic incident involving a patient, Dr. Rose Cotter starts experiencing frightening occurrences that she can't explain.",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt15474916"
     },
     {
       "id": "tt10377864",
