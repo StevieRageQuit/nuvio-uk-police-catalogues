@@ -15,20 +15,6 @@
       "imdb_id": "tt2017109"
     },
     {
-      "id": "tt37063558",
-      "type": "series",
-      "name": "R.J. Decker",
-      "poster": "https://image.tmdb.org/t/p/w500/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
-      "posterShape": "poster",
-      "description": "Ex-con photographer RJ Decker becomes a PI in South Florida, solving strange cases with help from his journalist ex, her cop wife, and an enigmatic woman from his past who may help or destroy him.",
-      "genres": [
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt37063558"
-    },
-    {
       "id": "tt8550800",
       "type": "series",
       "name": "The Outsider",
@@ -42,6 +28,20 @@
       ],
       "releaseInfo": "2020",
       "imdb_id": "tt8550800"
+    },
+    {
+      "id": "tt37063558",
+      "type": "series",
+      "name": "R.J. Decker",
+      "poster": "https://image.tmdb.org/t/p/w500/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
+      "posterShape": "poster",
+      "description": "Ex-con photographer RJ Decker becomes a PI in South Florida, solving strange cases with help from his journalist ex, her cop wife, and an enigmatic woman from his past who may help or destroy him.",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt37063558"
     },
     {
       "id": "tt6486762",
@@ -59,6 +59,19 @@
       "imdb_id": "tt6486762"
     },
     {
+      "id": "tt5853176",
+      "type": "series",
+      "name": "The Good Fight",
+      "poster": "https://image.tmdb.org/t/p/w500/8qoOHOfbUbrCcHZnDVxGcwOWinV.jpg",
+      "posterShape": "poster",
+      "description": "Picking up one year after the events of the final broadcast episode of \"The Good Wife\", an enormous financial scam has destroyed the reputation of a young lawyer, Maia Rindell, while simultaneously wiping out her mentor and godmother Diane Lockhart's savings. Forced out of her law firm, now called \"Lockhart, Deckler, Gussman, Lee, Lyman, Gilbert, Lurie, Kagan, Tannebaum & Associates\", they join Lucca Quinn at one of Chicago's preeminent law firms.",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2017",
+      "imdb_id": "tt5853176"
+    },
+    {
       "id": "tt10405370",
       "type": "series",
       "name": "SAS Rogue Heroes",
@@ -72,19 +85,6 @@
       ],
       "releaseInfo": "2022",
       "imdb_id": "tt10405370"
-    },
-    {
-      "id": "tt5853176",
-      "type": "series",
-      "name": "The Good Fight",
-      "poster": "https://image.tmdb.org/t/p/w500/8qoOHOfbUbrCcHZnDVxGcwOWinV.jpg",
-      "posterShape": "poster",
-      "description": "Picking up one year after the events of the final broadcast episode of \"The Good Wife\", an enormous financial scam has destroyed the reputation of a young lawyer, Maia Rindell, while simultaneously wiping out her mentor and godmother Diane Lockhart's savings. Forced out of her law firm, now called \"Lockhart, Deckler, Gussman, Lee, Lyman, Gilbert, Lurie, Kagan, Tannebaum & Associates\", they join Lucca Quinn at one of Chicago's preeminent law firms.",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt5853176"
     },
     {
       "id": "tt10327830",
