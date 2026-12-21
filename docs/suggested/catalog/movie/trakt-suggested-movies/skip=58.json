@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt15239678",
+      "type": "movie",
+      "name": "Dune: Part Two",
+      "poster": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "posterShape": "poster",
+      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt15239678"
+    },
+    {
       "id": "tt12042730",
       "type": "movie",
       "name": "Project Hail Mary",
@@ -14,20 +28,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt12042730"
-    },
-    {
-      "id": "tt13609648",
-      "type": "movie",
-      "name": "Sense and Sensibility",
-      "poster": "https://image.tmdb.org/t/p/w500/ySkfsMQxSVokn5zYavQByFDrzsy.jpg",
-      "posterShape": "poster",
-      "description": "A charming, witty, and deeply relatable story of love and sisterhood.",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt13609648"
     }
   ]
 }

@@ -209,6 +209,22 @@
       "imdb_id": "tt11539996"
     },
     {
+      "id": "tt3501632",
+      "type": "movie",
+      "name": "Thor: Ragnarok",
+      "poster": "https://image.tmdb.org/t/p/w500/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg",
+      "posterShape": "poster",
+      "description": "Thor is imprisoned on the other side of the universe and finds himself in a race against time to get back to Asgard to stop Ragnarok, the destruction of his home-world and the end of Asgardian civilization, at the hands of a powerful new threat, the ruthless Hela.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2017",
+      "imdb_id": "tt3501632"
+    },
+    {
       "id": "tt1130884",
       "type": "movie",
       "name": "Shutter Island",
@@ -279,21 +295,6 @@
       ],
       "releaseInfo": "2023",
       "imdb_id": "tt15398776"
-    },
-    {
-      "id": "tt0264616",
-      "type": "movie",
-      "name": "Frailty",
-      "poster": "https://image.tmdb.org/t/p/w500/jGuobXsIJOV3FmM4gRlK4QQMIos.jpg",
-      "posterShape": "poster",
-      "description": "A mysterious man arrives at the offices of an FBI agent and recounts his childhood: how his religious fanatic father received visions telling him to kill people who were in fact \"demons.\"",
-      "genres": [
-        "Drama",
-        "Thriller",
-        "Crime"
-      ],
-      "releaseInfo": "2002",
-      "imdb_id": "tt0264616"
     }
   ]
 }
