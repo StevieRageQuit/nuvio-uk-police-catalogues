@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt32558705",
+      "type": "movie",
+      "name": "The Hunger Games: Sunrise on the Reaping",
+      "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "posterShape": "poster",
+      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt32558705"
+    },
+    {
       "id": "tt0304141",
       "type": "movie",
       "name": "Harry Potter and the Prisoner of Azkaban",
@@ -54,21 +69,6 @@
       ],
       "releaseInfo": "2024",
       "imdb_id": "tt15239678"
-    },
-    {
-      "id": "tt12042730",
-      "type": "movie",
-      "name": "Project Hail Mary",
-      "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-      "posterShape": "poster",
-      "description": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
-      "genres": [
-        "Science Fiction",
-        "Adventure",
-        "Comedy"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt12042730"
     }
   ]
 }

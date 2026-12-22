@@ -103,6 +103,20 @@
       "imdb_id": "tt31434639"
     },
     {
+      "id": "tt32432428",
+      "type": "movie",
+      "name": "Violent Night 2",
+      "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+      "posterShape": "poster",
+      "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt32432428"
+    },
+    {
       "id": "tt1392190",
       "type": "movie",
       "name": "Mad Max: Fury Road",
@@ -275,20 +289,6 @@
       ],
       "releaseInfo": "2005",
       "imdb_id": "tt0330373"
-    },
-    {
-      "id": "tt15239678",
-      "type": "movie",
-      "name": "Dune: Part Two",
-      "poster": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
-      "posterShape": "poster",
-      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
-      "genres": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt15239678"
     }
   ]
 }

@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt1630029",
+      "type": "movie",
+      "name": "Avatar: The Way of Water",
+      "poster": "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
+      "posterShape": "poster",
+      "description": "Set more than a decade after the events of the first film, learn the story of the Sully family (Jake, Neytiri, and their kids), the trouble that follows them, the lengths they go to keep each other safe, the battles they fight to stay alive, and the tragedies they endure.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt1630029"
+    },
+    {
       "id": "tt12731980",
       "type": "movie",
       "name": "Old Henry",
@@ -127,21 +142,6 @@
       ],
       "releaseInfo": "2024",
       "imdb_id": "tt15239678"
-    },
-    {
-      "id": "tt12042730",
-      "type": "movie",
-      "name": "Project Hail Mary",
-      "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-      "posterShape": "poster",
-      "description": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
-      "genres": [
-        "Science Fiction",
-        "Adventure",
-        "Comedy"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt12042730"
     }
   ]
 }
