@@ -145,21 +145,6 @@
       "imdb_id": "tt14582876"
     },
     {
-      "id": "tt10405370",
-      "type": "series",
-      "name": "SAS Rogue Heroes",
-      "poster": "https://image.tmdb.org/t/p/w500/Tc1mRuP5QrGaetGKcitZkhTU9g.jpg",
-      "posterShape": "poster",
-      "description": "The dramatised account of how the world’s greatest Special Forces unit, the SAS, was formed under extraordinary circumstances in the darkest days of World War Two.",
-      "genres": [
-        "Drama",
-        "War & Politics",
-        "Action & Adventure"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt10405370"
-    },
-    {
       "id": "tt35515227",
       "type": "series",
       "name": "CIA",
@@ -248,6 +233,21 @@
       "imdb_id": "tt3428912"
     },
     {
+      "id": "tt2953250",
+      "type": "series",
+      "name": "Shining Girls",
+      "poster": "https://image.tmdb.org/t/p/w500/qmN97JxhZHgCThRqgzaiSF7C2mj.jpg",
+      "posterShape": "poster",
+      "description": "Years after a brutal attack left her in a constantly shifting reality, Kirby Mazrachi learns that a recent murder is linked to her assault. She teams with veteran reporter Dan Velazquez to understand her ever-changing present—and confront her past.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Crime"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt2953250"
+    },
+    {
       "id": "tt7491982",
       "type": "series",
       "name": "FBI",
@@ -278,19 +278,20 @@
       "imdb_id": "tt4258440"
     },
     {
-      "id": "tt2953250",
+      "id": "tt5164196",
       "type": "series",
-      "name": "Shining Girls",
-      "poster": "https://image.tmdb.org/t/p/w500/qmN97JxhZHgCThRqgzaiSF7C2mj.jpg",
+      "name": "Lethal Weapon",
+      "poster": "https://image.tmdb.org/t/p/w500/grGOtTZ0OfNQoWnNtdJOiY1LB8e.jpg",
       "posterShape": "poster",
-      "description": "Years after a brutal attack left her in a constantly shifting reality, Kirby Mazrachi learns that a recent murder is linked to her assault. She teams with veteran reporter Dan Velazquez to understand her ever-changing present—and confront her past.",
+      "description": "A slightly unhinged former Navy SEAL lands a job as a police officer in Los Angeles where he's partnered with a veteran detective trying to keep maintain a low stress level in his life.",
       "genres": [
+        "Action & Adventure",
+        "Crime",
         "Drama",
-        "Mystery",
-        "Crime"
+        "Comedy"
       ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt2953250"
+      "releaseInfo": "2016",
+      "imdb_id": "tt5164196"
     }
   ]
 }
