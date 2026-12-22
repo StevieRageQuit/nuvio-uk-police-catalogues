@@ -1,6 +1,34 @@
 {
   "metas": [
     {
+      "id": "tt31434639",
+      "type": "movie",
+      "name": "Warfare",
+      "poster": "https://image.tmdb.org/t/p/w500/l39TlELomwysfsr37vrvCV6rmaQ.jpg",
+      "posterShape": "poster",
+      "description": "A platoon of Navy SEALs embarks on a dangerous mission in Ramadi, Iraq, with the chaos and brotherhood of war retold through their memories of the event.",
+      "genres": [
+        "War",
+        "Action"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt31434639"
+    },
+    {
+      "id": "tt32432428",
+      "type": "movie",
+      "name": "Violent Night 2",
+      "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+      "posterShape": "poster",
+      "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt32432428"
+    },
+    {
       "id": "tt1392190",
       "type": "movie",
       "name": "Mad Max: Fury Road",
@@ -159,34 +187,6 @@
       ],
       "releaseInfo": "2009",
       "imdb_id": "tt1119646"
-    },
-    {
-      "id": "tt0330373",
-      "type": "movie",
-      "name": "Harry Potter and the Goblet of Fire",
-      "poster": "https://image.tmdb.org/t/p/w500/fECBtHlr0RB3foNHDiCBXeg9Bv9.jpg",
-      "posterShape": "poster",
-      "description": "After his name emerges from the Goblet of Fire, Harry Potter becomes a competitor in a grueling battle for glory among three wizarding schools in the Triwizard Tournament. But if Harry never submitted his name for the Tournament, then who did? Nevertheless, Harry must confront a deadly dragon, fierce water monsters, and an enchanted maze—only to find himself in the cruel grasp of He Who Must Not Be Named.",
-      "genres": [
-        "Adventure",
-        "Fantasy"
-      ],
-      "releaseInfo": "2005",
-      "imdb_id": "tt0330373"
-    },
-    {
-      "id": "tt15239678",
-      "type": "movie",
-      "name": "Dune: Part Two",
-      "poster": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
-      "posterShape": "poster",
-      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
-      "genres": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt15239678"
     }
   ]
 }

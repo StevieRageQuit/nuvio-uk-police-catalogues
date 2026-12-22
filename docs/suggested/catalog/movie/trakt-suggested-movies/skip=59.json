@@ -1,18 +1,17 @@
 {
   "metas": [
     {
-      "id": "tt15239678",
+      "id": "tt1119646",
       "type": "movie",
-      "name": "Dune: Part Two",
-      "poster": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "name": "The Hangover",
+      "poster": "https://image.tmdb.org/t/p/w500/A0uS9rHR56FeBtpjVki16M5xxSW.jpg",
       "posterShape": "poster",
-      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+      "description": "When three friends finally come to after a raucous night of bachelor-party revelry, they find a baby in the closet and a tiger in the bathroom. But they can't seem to locate their best friend, Doug – who's supposed to be tying the knot. Launching a frantic search for Doug, the trio perseveres through a nasty hangover to try to make it to the church on time.",
       "genres": [
-        "Science Fiction",
-        "Adventure"
+        "Comedy"
       ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt15239678"
+      "releaseInfo": "2009",
+      "imdb_id": "tt1119646"
     }
   ]
 }
