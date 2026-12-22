@@ -170,20 +170,6 @@
       "imdb_id": "tt22646714"
     },
     {
-      "id": "tt23553310",
-      "type": "series",
-      "name": "Crime Scene: The Texas Killing Fields",
-      "poster": "https://image.tmdb.org/t/p/w500/lIQN4JWtO0opwEVdUOtMqU3Yaaz.jpg",
-      "posterShape": "poster",
-      "description": "An overgrown field and a stretch of highway connect a series of grisly murders spanning several decades as grieving families search for answers.",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt23553310"
-    },
-    {
       "id": "tt10970552",
       "type": "series",
       "name": "The Haunting of Bly Manor",
@@ -253,6 +239,19 @@
       ],
       "releaseInfo": "2024",
       "imdb_id": "tt32252772"
+    },
+    {
+      "id": "tt8773420",
+      "type": "series",
+      "name": "Expats",
+      "poster": "https://image.tmdb.org/t/p/w500/vKAkT96TIf3Mh8q2FXV6GqcuJab.jpg",
+      "posterShape": "poster",
+      "description": "Set against the complex tapestry of Hong Kong residents, a multifaceted group of women sets off a chain of life-altering events that leaves everyone navigating the intricate balance between blame and accountability.",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt8773420"
     },
     {
       "id": "tt31842126",
