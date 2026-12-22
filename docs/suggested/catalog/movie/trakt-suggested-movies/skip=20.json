@@ -30,21 +30,6 @@
       "imdb_id": "tt3513548"
     },
     {
-      "id": "tt0264616",
-      "type": "movie",
-      "name": "Frailty",
-      "poster": "https://image.tmdb.org/t/p/w500/jGuobXsIJOV3FmM4gRlK4QQMIos.jpg",
-      "posterShape": "poster",
-      "description": "A mysterious man arrives at the offices of an FBI agent and recounts his childhood: how his religious fanatic father received visions telling him to kill people who were in fact \"demons.\"",
-      "genres": [
-        "Drama",
-        "Thriller",
-        "Crime"
-      ],
-      "releaseInfo": "2002",
-      "imdb_id": "tt0264616"
-    },
-    {
       "id": "tt15398776",
       "type": "movie",
       "name": "Oppenheimer",
@@ -297,6 +282,21 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt29028515"
+    },
+    {
+      "id": "tt8579674",
+      "type": "movie",
+      "name": "1917",
+      "poster": "https://image.tmdb.org/t/p/w500/iZf0KyrE25z1sage4SYFLCCrMi9.jpg",
+      "posterShape": "poster",
+      "description": "At the height of the First World War, two young British soldiers must cross enemy territory and deliver a message that will stop a deadly attack on hundreds of soldiers.",
+      "genres": [
+        "War",
+        "Drama",
+        "History"
+      ],
+      "releaseInfo": "2019",
+      "imdb_id": "tt8579674"
     }
   ]
 }

@@ -1,20 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt2017109",
-      "type": "series",
-      "name": "Banshee",
-      "poster": "https://image.tmdb.org/t/p/w500/5nXFiz8Rn8eezVjSTZBd7HmnF1G.jpg",
-      "posterShape": "poster",
-      "description": "Banshee is an American drama television series set in a small town in Pennsylvania Amish country and features an enigmatic ex-con posing as a murdered sheriff who imposes his own brand of justice while also cooking up plans that serve his own interests.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2013",
-      "imdb_id": "tt2017109"
-    },
-    {
       "id": "tt37063558",
       "type": "series",
       "name": "R.J. Decker",
@@ -85,6 +71,21 @@
       ],
       "releaseInfo": "2022",
       "imdb_id": "tt10405370"
+    },
+    {
+      "id": "tt14164730",
+      "type": "series",
+      "name": "Dexter: New Blood",
+      "poster": "https://image.tmdb.org/t/p/w500/9EBKgrFIsCFSV1RZKWhYUdbtGiv.jpg",
+      "posterShape": "poster",
+      "description": "10 years after Dexter went missing in the eye of Hurricane Laura, we find him living under an assumed name in the small town of Iron Lake, New York.  Dexter may be embracing his new life, but in the wake of unexpected events in this close-knit community, his Dark Passenger beckons.",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt14164730"
     },
     {
       "id": "tt10327830",
