@@ -121,20 +121,6 @@
       "imdb_id": "tt32246771"
     },
     {
-      "id": "tt34374553",
-      "type": "movie",
-      "name": "Victorian Psycho",
-      "poster": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
-      "posterShape": "poster",
-      "description": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt34374553"
-    },
-    {
       "id": "tt11242218",
       "type": "movie",
       "name": "Books of Blood",
@@ -149,17 +135,18 @@
       "imdb_id": "tt11242218"
     },
     {
-      "id": "tt22898462",
+      "id": "tt34374553",
       "type": "movie",
-      "name": "The Conjuring: Last Rites",
-      "poster": "https://image.tmdb.org/t/p/w500/byWgphT74ClOVa8EOGzYDkl8DVL.jpg",
+      "name": "Victorian Psycho",
+      "poster": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
       "posterShape": "poster",
-      "description": "Paranormal investigators Ed and Lorraine Warren take on one last terrifying case involving mysterious entities they must confront.",
+      "description": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
       "genres": [
-        "Horror"
+        "Horror",
+        "Thriller"
       ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt22898462"
+      "releaseInfo": "2026",
+      "imdb_id": "tt34374553"
     },
     {
       "id": "tt10374610",
@@ -175,6 +162,19 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt10374610"
+    },
+    {
+      "id": "tt22898462",
+      "type": "movie",
+      "name": "The Conjuring: Last Rites",
+      "poster": "https://image.tmdb.org/t/p/w500/byWgphT74ClOVa8EOGzYDkl8DVL.jpg",
+      "posterShape": "poster",
+      "description": "Paranormal investigators Ed and Lorraine Warren take on one last terrifying case involving mysterious entities they must confront.",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt22898462"
     },
     {
       "id": "tt3515878",
