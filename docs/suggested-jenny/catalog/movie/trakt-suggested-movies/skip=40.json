@@ -251,6 +251,19 @@
       "imdb_id": "tt15474916"
     },
     {
+      "id": "tt0070047",
+      "type": "movie",
+      "name": "The Exorcist",
+      "poster": "https://image.tmdb.org/t/p/w500/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg",
+      "posterShape": "poster",
+      "description": "When a demonic entity possesses a young girl, her mother seeks the help of two Catholic priests to save her life.",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "1973",
+      "imdb_id": "tt0070047"
+    },
+    {
       "id": "tt10377864",
       "type": "movie",
       "name": "Beware Boiúna",
@@ -264,21 +277,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt10377864"
-    },
-    {
-      "id": "tt32358390",
-      "type": "movie",
-      "name": "The Cycle",
-      "poster": "https://image.tmdb.org/t/p/w500/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
-      "posterShape": "poster",
-      "description": "When police discover a corpse beside a crime scene, their only lead is the man's estranged daughter, who must unravel the secret her father thought he took to the grave.",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt32358390"
     }
   ]
 }
