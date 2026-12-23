@@ -1,18 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt10794054",
+      "id": "tt1663202",
       "type": "movie",
-      "name": "The Weight",
-      "poster": "https://image.tmdb.org/t/p/w500/8i5iZV50CoEtmDCFM7RSxCkpE8h.jpg",
+      "name": "The Revenant",
+      "poster": "https://image.tmdb.org/t/p/w500/ji3ecJphATlVgWNY0B0RVXZizdf.jpg",
       "posterShape": "poster",
-      "description": "When Samuel is torn from his daughter and sent to a brutal prison, Warden Clancy offers him a high-stakes proposition: smuggle gold out of a remote mine with a dangerous crew of prisoners and he’ll win his freedom.",
+      "description": "In the 1820s, a frontiersman, Hugh Glass, sets out on a path of vengeance against those who left him for dead after a bear mauling.",
       "genres": [
+        "Western",
         "Drama",
-        "Thriller"
+        "Adventure"
       ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt10794054"
+      "releaseInfo": "2015",
+      "imdb_id": "tt1663202"
     },
     {
       "id": "tt15574124",
