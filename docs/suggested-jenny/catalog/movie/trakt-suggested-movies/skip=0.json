@@ -219,19 +219,6 @@
       "imdb_id": "tt28535715"
     },
     {
-      "id": "tt32881442",
-      "type": "movie",
-      "name": "Monkey’s Magic Merry Go Round",
-      "poster": "https://image.tmdb.org/t/p/w500/g1v1ogfa8PCvcYJ1JSmrqbcHMAP.jpg",
-      "posterShape": "poster",
-      "description": "After a mysterious bout of amnesia, a beloved children’s television host struggles to piece together his fractured memories, only to find his once-cheerful puppet co-stars behaving with sinister intent. As reality unravels, the line between performance and nightmare begins to blur.",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt32881442"
-    },
-    {
       "id": "tt18412256",
       "type": "movie",
       "name": "Alien: Romulus",
@@ -244,6 +231,19 @@
       ],
       "releaseInfo": "2024",
       "imdb_id": "tt18412256"
+    },
+    {
+      "id": "tt32881442",
+      "type": "movie",
+      "name": "Monkey’s Magic Merry Go Round",
+      "poster": "https://image.tmdb.org/t/p/w500/g1v1ogfa8PCvcYJ1JSmrqbcHMAP.jpg",
+      "posterShape": "poster",
+      "description": "After a mysterious bout of amnesia, a beloved children’s television host struggles to piece together his fractured memories, only to find his once-cheerful puppet co-stars behaving with sinister intent. As reality unravels, the line between performance and nightmare begins to blur.",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt32881442"
     },
     {
       "id": "tt9100018",
