@@ -28,6 +28,20 @@
       "imdb_id": "tt23330464"
     },
     {
+      "id": "tt8354062",
+      "type": "series",
+      "name": "One of Us Is Lying",
+      "poster": "https://image.tmdb.org/t/p/w500/hKMpbHY7xqFKaBR8W7jE61JlQB6.jpg",
+      "posterShape": "poster",
+      "description": "The story of what happens when five high schoolers walk into detention and only four make it out alive. Everyone is a suspect, and everyone has something to hide.",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt8354062"
+    },
+    {
       "id": "tt11540908",
       "type": "series",
       "name": "Carrie",
@@ -41,20 +55,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt11540908"
-    },
-    {
-      "id": "tt8354062",
-      "type": "series",
-      "name": "One of Us Is Lying",
-      "poster": "https://image.tmdb.org/t/p/w500/hKMpbHY7xqFKaBR8W7jE61JlQB6.jpg",
-      "posterShape": "poster",
-      "description": "The story of what happens when five high schoolers walk into detention and only four make it out alive. Everyone is a suspect, and everyone has something to hide.",
-      "genres": [
-        "Drama",
-        "Mystery"
-      ],
-      "releaseInfo": "2021",
-      "imdb_id": "tt8354062"
     },
     {
       "id": "tt21315194",
@@ -153,19 +153,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt43476716"
-    },
-    {
-      "id": "tt3920596",
-      "type": "series",
-      "name": "Big Little Lies",
-      "poster": "https://image.tmdb.org/t/p/w500/zxGkno93ExrTMsJVllH6mzQ652z.jpg",
-      "posterShape": "poster",
-      "description": "The tale of three mothers of first graders whose apparently perfect lives unravel to the point of murder.",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt3920596"
     },
     {
       "id": "tt1831804",
@@ -278,6 +265,21 @@
       ],
       "releaseInfo": "2020",
       "imdb_id": "tt11141900"
+    },
+    {
+      "id": "tt13365348",
+      "type": "series",
+      "name": "Archive 81",
+      "poster": "https://image.tmdb.org/t/p/w500/l1jeSEm6a88GFcLzlHQr60D0dOi.jpg",
+      "posterShape": "poster",
+      "description": "An archivist takes a job restoring damaged videotapes and gets pulled into the vortex of a mystery involving the missing director and a demonic cult.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt13365348"
     }
   ]
 }

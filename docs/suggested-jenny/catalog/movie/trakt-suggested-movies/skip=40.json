@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt33978029",
+      "type": "movie",
+      "name": "Ready or Not: Here I Come",
+      "poster": "https://image.tmdb.org/t/p/w500/13ZcJzSGEqVgDSqsS9U5EkQwPkV.jpg",
+      "posterShape": "poster",
+      "description": "Moments after surviving an all-out attack from the Le Domas family, Grace discovers she’s reached the next level of the nightmarish game — and this time with her estranged sister Faith at her side. Grace has one chance to survive, keep her sister alive, and claim the High Seat of the Council that controls the world. Four rival families are hunting her for the throne, and whoever wins rules it all.",
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt33978029"
+    },
+    {
       "id": "tt1051906",
       "type": "movie",
       "name": "The Invisible Man",
@@ -239,21 +253,6 @@
       "imdb_id": "tt10377864"
     },
     {
-      "id": "tt32358390",
-      "type": "movie",
-      "name": "The Cycle",
-      "poster": "https://image.tmdb.org/t/p/w500/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
-      "posterShape": "poster",
-      "description": "When police discover a corpse beside a crime scene, their only lead is the man's estranged daughter, who must unravel the secret her father thought he took to the grave.",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt32358390"
-    },
-    {
       "id": "tt0070047",
       "type": "movie",
       "name": "The Exorcist",
@@ -267,18 +266,19 @@
       "imdb_id": "tt0070047"
     },
     {
-      "id": "tt35672862",
+      "id": "tt32358390",
       "type": "movie",
-      "name": "Hokum",
-      "poster": "https://image.tmdb.org/t/p/w500/idEGlREYvuCHaw7ZcWSzMO0KIc9.jpg",
+      "name": "The Cycle",
+      "poster": "https://image.tmdb.org/t/p/w500/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
       "posterShape": "poster",
-      "description": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past.",
+      "description": "When police discover a corpse beside a crime scene, their only lead is the man's estranged daughter, who must unravel the secret her father thought he took to the grave.",
       "genres": [
         "Horror",
+        "Mystery",
         "Thriller"
       ],
       "releaseInfo": "2026",
-      "imdb_id": "tt35672862"
+      "imdb_id": "tt32358390"
     }
   ]
 }
