@@ -1,6 +1,36 @@
 {
   "metas": [
     {
+      "id": "tt5164196",
+      "type": "series",
+      "name": "Lethal Weapon",
+      "poster": "https://image.tmdb.org/t/p/w500/grGOtTZ0OfNQoWnNtdJOiY1LB8e.jpg",
+      "posterShape": "poster",
+      "description": "A slightly unhinged former Navy SEAL lands a job as a police officer in Los Angeles where he's partnered with a veteran detective trying to keep maintain a low stress level in his life.",
+      "genres": [
+        "Action & Adventure",
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "releaseInfo": "2016",
+      "imdb_id": "tt5164196"
+    },
+    {
+      "id": "tt2017109",
+      "type": "series",
+      "name": "Banshee",
+      "poster": "https://image.tmdb.org/t/p/w500/5nXFiz8Rn8eezVjSTZBd7HmnF1G.jpg",
+      "posterShape": "poster",
+      "description": "Banshee is an American drama television series set in a small town in Pennsylvania Amish country and features an enigmatic ex-con posing as a murdered sheriff who imposes his own brand of justice while also cooking up plans that serve his own interests.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2013",
+      "imdb_id": "tt2017109"
+    },
+    {
       "id": "tt37063558",
       "type": "series",
       "name": "R.J. Decker",
@@ -56,21 +86,6 @@
       ],
       "releaseInfo": "2017",
       "imdb_id": "tt5853176"
-    },
-    {
-      "id": "tt10405370",
-      "type": "series",
-      "name": "SAS Rogue Heroes",
-      "poster": "https://image.tmdb.org/t/p/w500/Tc1mRuP5QrGaetGKcitZkhTU9g.jpg",
-      "posterShape": "poster",
-      "description": "The dramatised account of how the world’s greatest Special Forces unit, the SAS, was formed under extraordinary circumstances in the darkest days of World War Two.",
-      "genres": [
-        "Drama",
-        "War & Politics",
-        "Action & Adventure"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt10405370"
     },
     {
       "id": "tt14164730",
@@ -262,34 +277,19 @@
       "imdb_id": "tt27846061"
     },
     {
-      "id": "tt0773262",
+      "id": "tt1600194",
       "type": "series",
-      "name": "Dexter",
-      "poster": "https://image.tmdb.org/t/p/w500/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
+      "name": "Hawaii Five-0",
+      "poster": "https://image.tmdb.org/t/p/w500/sIdCKlmM2nU4akIvFQaAIiU8YES.jpg",
       "posterShape": "poster",
-      "description": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice.",
+      "description": "Steve McGarrett returns home to Oahu, in order to find his father's killer. The governor offers him the chance to run his own task force (Five-0). Steve's team is joined by Chin Ho Kelly, Danny \"Danno\" Williams, and Kono Kalakaua.",
       "genres": [
         "Crime",
         "Drama",
-        "Mystery"
+        "Action & Adventure"
       ],
-      "releaseInfo": "2006",
-      "imdb_id": "tt0773262"
-    },
-    {
-      "id": "tt0106028",
-      "type": "series",
-      "name": "Homicide: Life on the Street",
-      "poster": "https://image.tmdb.org/t/p/w500/nb5310xlFjx5r9TnpKoaOTQsAlP.jpg",
-      "posterShape": "poster",
-      "description": "An American police procedural chronicling the work of a fictional version of the Baltimore Police Department's Homicide Unit.",
-      "genres": [
-        "Mystery",
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "1993",
-      "imdb_id": "tt0106028"
+      "releaseInfo": "2010",
+      "imdb_id": "tt1600194"
     }
   ]
 }
