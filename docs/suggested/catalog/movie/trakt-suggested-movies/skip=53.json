@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt1630029",
+      "type": "movie",
+      "name": "Avatar: The Way of Water",
+      "poster": "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
+      "posterShape": "poster",
+      "description": "Set more than a decade after the events of the first film, learn the story of the Sully family (Jake, Neytiri, and their kids), the trouble that follows them, the lengths they go to keep each other safe, the battles they fight to stay alive, and the tragedies they endure.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt1630029"
+    },
+    {
       "id": "tt6048922",
       "type": "movie",
       "name": "Greyhound",
@@ -85,20 +100,6 @@
       ],
       "releaseInfo": "2009",
       "imdb_id": "tt1119646"
-    },
-    {
-      "id": "tt0330373",
-      "type": "movie",
-      "name": "Harry Potter and the Goblet of Fire",
-      "poster": "https://image.tmdb.org/t/p/w500/fECBtHlr0RB3foNHDiCBXeg9Bv9.jpg",
-      "posterShape": "poster",
-      "description": "After his name emerges from the Goblet of Fire, Harry Potter becomes a competitor in a grueling battle for glory among three wizarding schools in the Triwizard Tournament. But if Harry never submitted his name for the Tournament, then who did? Nevertheless, Harry must confront a deadly dragon, fierce water monsters, and an enchanted maze—only to find himself in the cruel grasp of He Who Must Not Be Named.",
-      "genres": [
-        "Adventure",
-        "Fantasy"
-      ],
-      "releaseInfo": "2005",
-      "imdb_id": "tt0330373"
     }
   ]
 }

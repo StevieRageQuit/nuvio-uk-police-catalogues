@@ -103,6 +103,20 @@
       "imdb_id": "tt14164730"
     },
     {
+      "id": "tt3516878",
+      "type": "series",
+      "name": "Secrets and Lies",
+      "poster": "https://image.tmdb.org/t/p/w500/y1HaNebKAtwHOSpC3T3NTChoKtJ.jpg",
+      "posterShape": "poster",
+      "description": "Detective Andrea Cornell is a tough, thorough Homicide Detective who leaves no stone unturned. Her unwavering dedication to her job makes her the most formidable opponent - or a highly valuable ally.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2015",
+      "imdb_id": "tt3516878"
+    },
+    {
       "id": "tt10327830",
       "type": "series",
       "name": "For Life",
@@ -275,21 +289,6 @@
       ],
       "releaseInfo": "2024",
       "imdb_id": "tt27846061"
-    },
-    {
-      "id": "tt1600194",
-      "type": "series",
-      "name": "Hawaii Five-0",
-      "poster": "https://image.tmdb.org/t/p/w500/sIdCKlmM2nU4akIvFQaAIiU8YES.jpg",
-      "posterShape": "poster",
-      "description": "Steve McGarrett returns home to Oahu, in order to find his father's killer. The governor offers him the chance to run his own task force (Five-0). Steve's team is joined by Chin Ho Kelly, Danny \"Danno\" Williams, and Kono Kalakaua.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Action & Adventure"
-      ],
-      "releaseInfo": "2010",
-      "imdb_id": "tt1600194"
     }
   ]
 }
