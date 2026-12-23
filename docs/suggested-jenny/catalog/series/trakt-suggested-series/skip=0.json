@@ -29,6 +29,20 @@
       "imdb_id": "tt31614143"
     },
     {
+      "id": "tt21946032",
+      "type": "series",
+      "name": "Conversations with a Killer: The Jeffrey Dahmer Tapes",
+      "poster": "https://image.tmdb.org/t/p/w500/hsdNCScC2rk23fLuHNNgBXtI891.jpg",
+      "posterShape": "poster",
+      "description": "Serial killer Jeffrey Dahmer confesses to his gruesome crimes in unguarded interviews, offering an unsettling view into a disturbed mind.",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt21946032"
+    },
+    {
       "id": "tt2953250",
       "type": "series",
       "name": "Shining Girls",
@@ -42,20 +56,6 @@
       ],
       "releaseInfo": "2022",
       "imdb_id": "tt2953250"
-    },
-    {
-      "id": "tt21946032",
-      "type": "series",
-      "name": "Conversations with a Killer: The Jeffrey Dahmer Tapes",
-      "poster": "https://image.tmdb.org/t/p/w500/hsdNCScC2rk23fLuHNNgBXtI891.jpg",
-      "posterShape": "poster",
-      "description": "Serial killer Jeffrey Dahmer confesses to his gruesome crimes in unguarded interviews, offering an unsettling view into a disturbed mind.",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt21946032"
     },
     {
       "id": "tt36303968",
@@ -170,20 +170,6 @@
       "imdb_id": "tt10970552"
     },
     {
-      "id": "tt22646714",
-      "type": "series",
-      "name": "Killer Sally",
-      "poster": "https://image.tmdb.org/t/p/w500/46WBP1KGrI9pPstPhxkBvNR0T0m.jpg",
-      "posterShape": "poster",
-      "description": "Interviews with friends, family and Sally McNeil herself chart a bodybuilding couple’s rocky marriage — and its shocking end in a Valentine's Day murder.",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt22646714"
-    },
-    {
       "id": "tt19244304",
       "type": "series",
       "name": "IT: Welcome to Derry",
@@ -241,19 +227,17 @@
       "imdb_id": "tt11600174"
     },
     {
-      "id": "tt31458276",
+      "id": "tt8773420",
       "type": "series",
-      "name": "Grotesquerie",
-      "poster": "https://image.tmdb.org/t/p/w500/oskgLp7inXPU9NgfL2NWRW0KK2e.jpg",
+      "name": "Expats",
+      "poster": "https://image.tmdb.org/t/p/w500/vKAkT96TIf3Mh8q2FXV6GqcuJab.jpg",
       "posterShape": "poster",
-      "description": "A series of heinous crimes have unsettled a small community, and Detective Lois Tryon feels they are eerily personal, as if someone—or something—is taunting her.",
+      "description": "Set against the complex tapestry of Hong Kong residents, a multifaceted group of women sets off a chain of life-altering events that leaves everyone navigating the intricate balance between blame and accountability.",
       "genres": [
-        "Drama",
-        "Mystery",
-        "Crime"
+        "Drama"
       ],
       "releaseInfo": "2024",
-      "imdb_id": "tt31458276"
+      "imdb_id": "tt8773420"
     },
     {
       "id": "tt15567174",
@@ -270,17 +254,34 @@
       "imdb_id": "tt15567174"
     },
     {
-      "id": "tt8773420",
+      "id": "tt31458276",
       "type": "series",
-      "name": "Expats",
-      "poster": "https://image.tmdb.org/t/p/w500/vKAkT96TIf3Mh8q2FXV6GqcuJab.jpg",
+      "name": "Grotesquerie",
+      "poster": "https://image.tmdb.org/t/p/w500/oskgLp7inXPU9NgfL2NWRW0KK2e.jpg",
       "posterShape": "poster",
-      "description": "Set against the complex tapestry of Hong Kong residents, a multifaceted group of women sets off a chain of life-altering events that leaves everyone navigating the intricate balance between blame and accountability.",
+      "description": "A series of heinous crimes have unsettled a small community, and Detective Lois Tryon feels they are eerily personal, as if someone—or something—is taunting her.",
       "genres": [
-        "Drama"
+        "Drama",
+        "Mystery",
+        "Crime"
       ],
       "releaseInfo": "2024",
-      "imdb_id": "tt8773420"
+      "imdb_id": "tt31458276"
+    },
+    {
+      "id": "tt31842126",
+      "type": "series",
+      "name": "The Good Daughter",
+      "poster": "https://image.tmdb.org/t/p/w500/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg",
+      "posterShape": "poster",
+      "description": "Sisters Charlotte and Samantha Quinn have spent the last twenty-eight years trying to piece together the lives that were fractured by a single night of violence. When another attack splinters the small town of Pikeville, Charlotte is the first witness on the scene. Now a lawyer like her father, she’s forced to confront her own demons as the case twists through one shocking revelation after another. In the end, both she and Samantha find themselves wondering if the price of being the good daughter was worth it after all.",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt31842126"
     }
   ]
 }
