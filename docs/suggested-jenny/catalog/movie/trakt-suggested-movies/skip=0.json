@@ -121,20 +121,6 @@
       "imdb_id": "tt32246771"
     },
     {
-      "id": "tt11242218",
-      "type": "movie",
-      "name": "Books of Blood",
-      "poster": "https://image.tmdb.org/t/p/w500/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
-      "posterShape": "poster",
-      "description": "A journey into uncharted and forbidden territory through three tales tangled in space and time. A desperate woman, a skeptical professor, and a ruthless killer face unspeakable forces.",
-      "genres": [
-        "Horror",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt11242218"
-    },
-    {
       "id": "tt34374553",
       "type": "movie",
       "name": "Victorian Psycho",
@@ -147,6 +133,20 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt34374553"
+    },
+    {
+      "id": "tt11242218",
+      "type": "movie",
+      "name": "Books of Blood",
+      "poster": "https://image.tmdb.org/t/p/w500/bXLVZGgLgd7OwbfP6fC5GCfrxuD.jpg",
+      "posterShape": "poster",
+      "description": "A journey into uncharted and forbidden territory through three tales tangled in space and time. A desperate woman, a skeptical professor, and a ruthless killer face unspeakable forces.",
+      "genres": [
+        "Horror",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2020",
+      "imdb_id": "tt11242218"
     },
     {
       "id": "tt10374610",
