@@ -184,20 +184,6 @@
       "imdb_id": "tt1831804"
     },
     {
-      "id": "tt35590630",
-      "type": "series",
-      "name": "American Murder: Gabby Petito",
-      "poster": "https://image.tmdb.org/t/p/w500/83PrIV5PH124m1sR4UIubm7E9sO.jpg",
-      "posterShape": "poster",
-      "description": "What happened in the final days of Gabby Petito's life? In this gripping true-crime series, her loved ones reveal the untold story of her tragic murder.",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt35590630"
-    },
-    {
       "id": "tt14865290",
       "type": "series",
       "name": "Heist",
@@ -281,6 +267,21 @@
       ],
       "releaseInfo": "2021",
       "imdb_id": "tt13651632"
+    },
+    {
+      "id": "tt13365348",
+      "type": "series",
+      "name": "Archive 81",
+      "poster": "https://image.tmdb.org/t/p/w500/l1jeSEm6a88GFcLzlHQr60D0dOi.jpg",
+      "posterShape": "poster",
+      "description": "An archivist takes a job restoring damaged videotapes and gets pulled into the vortex of a mystery involving the missing director and a demonic cult.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt13365348"
     }
   ]
 }
