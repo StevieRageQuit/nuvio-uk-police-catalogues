@@ -1,5 +1,5 @@
 {
-  "updatedAtUtc": "2026-12-23T14:01:35+00:00",
+  "updatedAtUtc": "2026-12-24T06:55:02+00:00",
   "counts": {
     "on-duty": 34,
     "police-investigations": 42,
@@ -14,15 +14,15 @@
   "reviewCandidates": 0,
   "scanPages": 245,
   "screenedCandidates": 296,
-  "firstAirCutoff": "2021-12-23",
-  "oldSeriesLastAirCutoff": "2024-12-23",
+  "firstAirCutoff": "2021-12-24",
+  "oldSeriesLastAirCutoff": "2024-12-24",
   "discoveryPolicy": "Every new programme waits in the review queue for approval; nothing is added automatically.",
   "notPublished": [],
   "usingLastPublished": [],
   "tvmaze": {
     "complete": true,
     "failedRequests": 0,
-    "shows": 23,
+    "shows": 22,
     "incompleteRuns": 0
   },
   "tvmazeLookupErrors": 0,
