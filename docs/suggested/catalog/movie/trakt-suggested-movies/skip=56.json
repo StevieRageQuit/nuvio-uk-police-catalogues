@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt1630029",
-      "type": "movie",
-      "name": "Avatar: The Way of Water",
-      "poster": "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
-      "posterShape": "poster",
-      "description": "Set more than a decade after the events of the first film, learn the story of the Sully family (Jake, Neytiri, and their kids), the trouble that follows them, the lengths they go to keep each other safe, the battles they fight to stay alive, and the tragedies they endure.",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt1630029"
-    },
-    {
       "id": "tt6048922",
       "type": "movie",
       "name": "Greyhound",
@@ -58,6 +43,21 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt11995650"
+    },
+    {
+      "id": "tt32558705",
+      "type": "movie",
+      "name": "The Hunger Games: Sunrise on the Reaping",
+      "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "posterShape": "poster",
+      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt32558705"
     }
   ]
 }

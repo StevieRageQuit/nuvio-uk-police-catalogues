@@ -1,18 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt11995650",
+      "id": "tt32558705",
       "type": "movie",
-      "name": "I Play Rocky",
-      "poster": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "name": "The Hunger Games: Sunrise on the Reaping",
+      "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "posterShape": "poster",
-      "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "genres": [
-        "Drama",
-        "History"
+        "Science Fiction",
+        "Action",
+        "Adventure"
       ],
       "releaseInfo": "2026",
-      "imdb_id": "tt11995650"
+      "imdb_id": "tt32558705"
     }
   ]
 }
