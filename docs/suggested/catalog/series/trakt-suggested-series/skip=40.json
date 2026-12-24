@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt5164196",
-      "type": "series",
-      "name": "Lethal Weapon",
-      "poster": "https://image.tmdb.org/t/p/w500/grGOtTZ0OfNQoWnNtdJOiY1LB8e.jpg",
-      "posterShape": "poster",
-      "description": "A slightly unhinged former Navy SEAL lands a job as a police officer in Los Angeles where he's partnered with a veteran detective trying to keep maintain a low stress level in his life.",
-      "genres": [
-        "Action & Adventure",
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "releaseInfo": "2016",
-      "imdb_id": "tt5164196"
-    },
-    {
       "id": "tt2017109",
       "type": "series",
       "name": "Banshee",
@@ -86,21 +70,6 @@
       ],
       "releaseInfo": "2017",
       "imdb_id": "tt5853176"
-    },
-    {
-      "id": "tt14164730",
-      "type": "series",
-      "name": "Dexter: New Blood",
-      "poster": "https://image.tmdb.org/t/p/w500/9EBKgrFIsCFSV1RZKWhYUdbtGiv.jpg",
-      "posterShape": "poster",
-      "description": "10 years after Dexter went missing in the eye of Hurricane Laura, we find him living under an assumed name in the small town of Iron Lake, New York.  Dexter may be embracing his new life, but in the wake of unexpected events in this close-knit community, his Dark Passenger beckons.",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2021",
-      "imdb_id": "tt14164730"
     },
     {
       "id": "tt3516878",
@@ -287,6 +256,37 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt31614143"
+    },
+    {
+      "id": "tt27846061",
+      "type": "series",
+      "name": "Ludwig",
+      "poster": "https://image.tmdb.org/t/p/w500/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
+      "posterShape": "poster",
+      "description": "John Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his brother's identity in a quest to discover his whereabouts.",
+      "genres": [
+        "Mystery",
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt27846061"
+    },
+    {
+      "id": "tt1600194",
+      "type": "series",
+      "name": "Hawaii Five-0",
+      "poster": "https://image.tmdb.org/t/p/w500/sIdCKlmM2nU4akIvFQaAIiU8YES.jpg",
+      "posterShape": "poster",
+      "description": "Steve McGarrett returns home to Oahu, in order to find his father's killer. The governor offers him the chance to run his own task force (Five-0). Steve's team is joined by Chin Ho Kelly, Danny \"Danno\" Williams, and Kono Kalakaua.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Action & Adventure"
+      ],
+      "releaseInfo": "2010",
+      "imdb_id": "tt1600194"
     }
   ]
 }

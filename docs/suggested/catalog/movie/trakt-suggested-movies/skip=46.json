@@ -1,19 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt19864802",
+      "id": "tt22084616",
       "type": "movie",
-      "name": "Land of Bad",
-      "poster": "https://image.tmdb.org/t/p/w500/h3jYanWMEJq6JJsCopy1h7cT2Hs.jpg",
+      "name": "Spider-Man: Brand New Day",
+      "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "posterShape": "poster",
-      "description": "When a Delta Force special ops mission goes terribly wrong, Air Force drone pilot Reaper has 48 hours to remedy what has devolved into a wild rescue operation. With no weapons and no communication other than the drone above, the ground mission suddenly becomes a full-scale battle when the team is discovered by the enemy.",
+      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "genres": [
+        "Science Fiction",
         "Action",
-        "War",
-        "Thriller"
+        "Adventure"
       ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt19864802"
+      "releaseInfo": "2026",
+      "imdb_id": "tt22084616"
     },
     {
       "id": "tt31434639",
