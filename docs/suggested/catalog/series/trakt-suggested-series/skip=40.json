@@ -275,20 +275,18 @@
       "imdb_id": "tt35707374"
     },
     {
-      "id": "tt27846061",
+      "id": "tt31614143",
       "type": "series",
-      "name": "Ludwig",
-      "poster": "https://image.tmdb.org/t/p/w500/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
+      "name": "The Murder of JonBenét Ramsey",
+      "poster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
       "posterShape": "poster",
-      "description": "John Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his brother's identity in a quest to discover his whereabouts.",
+      "description": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
       "genres": [
-        "Mystery",
-        "Crime",
         "Drama",
-        "Comedy"
+        "Crime"
       ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt27846061"
+      "releaseInfo": "2026",
+      "imdb_id": "tt31614143"
     }
   ]
 }
