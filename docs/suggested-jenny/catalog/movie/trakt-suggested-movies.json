@@ -53,19 +53,6 @@
       "imdb_id": "tt35050712"
     },
     {
-      "id": "tt18925334",
-      "type": "movie",
-      "name": "Pearl",
-      "poster": "https://image.tmdb.org/t/p/w500/z5uIG81pXyHKg7cUFIu84Wjn4NS.jpg",
-      "posterShape": "poster",
-      "description": "Trapped on her family’s isolated farm, Pearl must tend to her ailing father under the bitter and overbearing watch of her devout mother. Lusting for a glamorous life like she’s seen in the movies, Pearl’s ambitions, temptations, and repressions collide.",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt18925334"
-    },
-    {
       "id": "tt34890576",
       "type": "movie",
       "name": "Clayface",
@@ -79,6 +66,19 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt34890576"
+    },
+    {
+      "id": "tt18925334",
+      "type": "movie",
+      "name": "Pearl",
+      "poster": "https://image.tmdb.org/t/p/w500/z5uIG81pXyHKg7cUFIu84Wjn4NS.jpg",
+      "posterShape": "poster",
+      "description": "Trapped on her family’s isolated farm, Pearl must tend to her ailing father under the bitter and overbearing watch of her devout mother. Lusting for a glamorous life like she’s seen in the movies, Pearl’s ambitions, temptations, and repressions collide.",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt18925334"
     },
     {
       "id": "tt9213874",
@@ -121,20 +121,6 @@
       "imdb_id": "tt32246771"
     },
     {
-      "id": "tt34374553",
-      "type": "movie",
-      "name": "Victorian Psycho",
-      "poster": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
-      "posterShape": "poster",
-      "description": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt34374553"
-    },
-    {
       "id": "tt11242218",
       "type": "movie",
       "name": "Books of Blood",
@@ -147,6 +133,20 @@
       ],
       "releaseInfo": "2020",
       "imdb_id": "tt11242218"
+    },
+    {
+      "id": "tt34374553",
+      "type": "movie",
+      "name": "Victorian Psycho",
+      "poster": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
+      "posterShape": "poster",
+      "description": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt34374553"
     },
     {
       "id": "tt22898462",
