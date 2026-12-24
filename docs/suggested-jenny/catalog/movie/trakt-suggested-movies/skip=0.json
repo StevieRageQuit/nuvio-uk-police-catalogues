@@ -53,6 +53,19 @@
       "imdb_id": "tt35050712"
     },
     {
+      "id": "tt18925334",
+      "type": "movie",
+      "name": "Pearl",
+      "poster": "https://image.tmdb.org/t/p/w500/z5uIG81pXyHKg7cUFIu84Wjn4NS.jpg",
+      "posterShape": "poster",
+      "description": "Trapped on her family’s isolated farm, Pearl must tend to her ailing father under the bitter and overbearing watch of her devout mother. Lusting for a glamorous life like she’s seen in the movies, Pearl’s ambitions, temptations, and repressions collide.",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt18925334"
+    },
+    {
       "id": "tt34890576",
       "type": "movie",
       "name": "Clayface",
@@ -66,19 +79,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt34890576"
-    },
-    {
-      "id": "tt18925334",
-      "type": "movie",
-      "name": "Pearl",
-      "poster": "https://image.tmdb.org/t/p/w500/z5uIG81pXyHKg7cUFIu84Wjn4NS.jpg",
-      "posterShape": "poster",
-      "description": "Trapped on her family’s isolated farm, Pearl must tend to her ailing father under the bitter and overbearing watch of her devout mother. Lusting for a glamorous life like she’s seen in the movies, Pearl’s ambitions, temptations, and repressions collide.",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt18925334"
     },
     {
       "id": "tt9213874",
