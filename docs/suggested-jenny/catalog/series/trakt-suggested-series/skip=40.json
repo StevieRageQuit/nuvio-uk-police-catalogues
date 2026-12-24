@@ -1,32 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt23330464",
-      "type": "series",
-      "name": "Stolen Youth: Inside the Cult at Sarah Lawrence",
-      "poster": "https://image.tmdb.org/t/p/w500/r00i76ZaQ0NtwK2mkpVLkT6skkg.jpg",
-      "posterShape": "poster",
-      "description": "A group of bright Sarah Lawrence College students fall under the dark influence of a friend's father, Larry Ray. With unprecedented access to the survivors who lived with Ray, the series follows the cult from its origins through its still-unfolding aftermath.",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt23330464"
-    },
-    {
-      "id": "tt21315194",
-      "type": "series",
-      "name": "I Just Killed My Dad",
-      "poster": "https://image.tmdb.org/t/p/w500/iSpsCUpm0U8YLTwfG8pKn1nxJsD.jpg",
-      "posterShape": "poster",
-      "description": "Anthony Templet shot his father and never denied it. But why he did it is a complex question with profound implications. Explore Anthony's psyche prior to the events of June 3, 2019 and the journey of his mental and emotional aftermath.",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt21315194"
-    },
-    {
       "id": "tt8354062",
       "type": "series",
       "name": "One of Us Is Lying",
@@ -39,19 +13,6 @@
       ],
       "releaseInfo": "2021",
       "imdb_id": "tt8354062"
-    },
-    {
-      "id": "tt18970124",
-      "type": "series",
-      "name": "Conversations with a Killer: The John Wayne Gacy Tapes",
-      "poster": "https://image.tmdb.org/t/p/w500/dSwfINzvtVJZYy1L7fsrRfOetAm.jpg",
-      "posterShape": "poster",
-      "description": "He dined with the powerful. He preyed on the vulnerable. Beneath a smiling exterior was the horrifying darkness of a sadistic serial killer.",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt18970124"
     },
     {
       "id": "tt11540908",
@@ -82,6 +43,45 @@
       ],
       "releaseInfo": "2022",
       "imdb_id": "tt8415836"
+    },
+    {
+      "id": "tt23330464",
+      "type": "series",
+      "name": "Stolen Youth: Inside the Cult at Sarah Lawrence",
+      "poster": "https://image.tmdb.org/t/p/w500/r00i76ZaQ0NtwK2mkpVLkT6skkg.jpg",
+      "posterShape": "poster",
+      "description": "A group of bright Sarah Lawrence College students fall under the dark influence of a friend's father, Larry Ray. With unprecedented access to the survivors who lived with Ray, the series follows the cult from its origins through its still-unfolding aftermath.",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2023",
+      "imdb_id": "tt23330464"
+    },
+    {
+      "id": "tt18970124",
+      "type": "series",
+      "name": "Conversations with a Killer: The John Wayne Gacy Tapes",
+      "poster": "https://image.tmdb.org/t/p/w500/dSwfINzvtVJZYy1L7fsrRfOetAm.jpg",
+      "posterShape": "poster",
+      "description": "He dined with the powerful. He preyed on the vulnerable. Beneath a smiling exterior was the horrifying darkness of a sadistic serial killer.",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt18970124"
+    },
+    {
+      "id": "tt21315194",
+      "type": "series",
+      "name": "I Just Killed My Dad",
+      "poster": "https://image.tmdb.org/t/p/w500/iSpsCUpm0U8YLTwfG8pKn1nxJsD.jpg",
+      "posterShape": "poster",
+      "description": "Anthony Templet shot his father and never denied it. But why he did it is a complex question with profound implications. Explore Anthony's psyche prior to the events of June 3, 2019 and the journey of his mental and emotional aftermath.",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt21315194"
     },
     {
       "id": "tt9859436",
@@ -127,20 +127,6 @@
       "imdb_id": "tt43476716"
     },
     {
-      "id": "tt33480540",
-      "type": "series",
-      "name": "This Is the Zodiac Speaking",
-      "poster": "https://image.tmdb.org/t/p/w500/crvYcZTN7TTEa85nClY3JqL2F0O.jpg",
-      "posterShape": "poster",
-      "description": "In this true-crime docuseries, a family searching for answers shares clues and eye-opening testimonies about the prime suspect in the Zodiac murders.",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt33480540"
-    },
-    {
       "id": "tt1831804",
       "type": "series",
       "name": "The Stand",
@@ -155,18 +141,18 @@
       "imdb_id": "tt1831804"
     },
     {
-      "id": "tt14865290",
+      "id": "tt33480540",
       "type": "series",
-      "name": "Heist",
-      "poster": "https://image.tmdb.org/t/p/w500/ttG7SIqtuYRLSHJWE27zdY71hJo.jpg",
+      "name": "This Is the Zodiac Speaking",
+      "poster": "https://image.tmdb.org/t/p/w500/crvYcZTN7TTEa85nClY3JqL2F0O.jpg",
       "posterShape": "poster",
-      "description": "Millions in stolen cash. Missing luxury bourbon. Watch ordinary people almost get away with these extraordinary heists in this true crime series.",
+      "description": "In this true-crime docuseries, a family searching for answers shares clues and eye-opening testimonies about the prime suspect in the Zodiac murders.",
       "genres": [
         "Documentary",
         "Crime"
       ],
-      "releaseInfo": "2021",
-      "imdb_id": "tt14865290"
+      "releaseInfo": "2024",
+      "imdb_id": "tt33480540"
     },
     {
       "id": "tt35629774",
@@ -181,6 +167,20 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt35629774"
+    },
+    {
+      "id": "tt14865290",
+      "type": "series",
+      "name": "Heist",
+      "poster": "https://image.tmdb.org/t/p/w500/ttG7SIqtuYRLSHJWE27zdY71hJo.jpg",
+      "posterShape": "poster",
+      "description": "Millions in stolen cash. Missing luxury bourbon. Watch ordinary people almost get away with these extraordinary heists in this true crime series.",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt14865290"
     },
     {
       "id": "tt20782578",
@@ -225,21 +225,6 @@
       "imdb_id": "tt11141900"
     },
     {
-      "id": "tt13651632",
-      "type": "series",
-      "name": "Night Stalker: The Hunt for a Serial Killer",
-      "poster": "https://image.tmdb.org/t/p/w500/fOX6cKsDSCRKrDCk4vWFv2MgzM3.jpg",
-      "posterShape": "poster",
-      "description": "Beneath the sunlit glamour of 1985 L.A. lurks a relentlessly evil serial killer. In this true-crime story, two detectives won't rest until they catch him.",
-      "genres": [
-        "Documentary",
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2021",
-      "imdb_id": "tt13651632"
-    },
-    {
       "id": "tt13365348",
       "type": "series",
       "name": "Archive 81",
@@ -281,6 +266,21 @@
       ],
       "releaseInfo": "2022",
       "imdb_id": "tt13444912"
+    },
+    {
+      "id": "tt13651632",
+      "type": "series",
+      "name": "Night Stalker: The Hunt for a Serial Killer",
+      "poster": "https://image.tmdb.org/t/p/w500/fOX6cKsDSCRKrDCk4vWFv2MgzM3.jpg",
+      "posterShape": "poster",
+      "description": "Beneath the sunlit glamour of 1985 L.A. lurks a relentlessly evil serial killer. In this true-crime story, two detectives won't rest until they catch him.",
+      "genres": [
+        "Documentary",
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt13651632"
     }
   ]
 }
