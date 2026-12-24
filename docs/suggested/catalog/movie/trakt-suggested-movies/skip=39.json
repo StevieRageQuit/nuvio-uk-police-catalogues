@@ -235,21 +235,6 @@
       "imdb_id": "tt12731980"
     },
     {
-      "id": "tt1630029",
-      "type": "movie",
-      "name": "Avatar: The Way of Water",
-      "poster": "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
-      "posterShape": "poster",
-      "description": "Set more than a decade after the events of the first film, learn the story of the Sully family (Jake, Neytiri, and their kids), the trouble that follows them, the lengths they go to keep each other safe, the battles they fight to stay alive, and the tragedies they endure.",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt1630029"
-    },
-    {
       "id": "tt6048922",
       "type": "movie",
       "name": "Greyhound",
@@ -263,6 +248,21 @@
       ],
       "releaseInfo": "2020",
       "imdb_id": "tt6048922"
+    },
+    {
+      "id": "tt1630029",
+      "type": "movie",
+      "name": "Avatar: The Way of Water",
+      "poster": "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
+      "posterShape": "poster",
+      "description": "Set more than a decade after the events of the first film, learn the story of the Sully family (Jake, Neytiri, and their kids), the trouble that follows them, the lengths they go to keep each other safe, the battles they fight to stay alive, and the tragedies they endure.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt1630029"
     },
     {
       "id": "tt31349844",
