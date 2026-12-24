@@ -255,19 +255,6 @@
       "imdb_id": "tt32252772"
     },
     {
-      "id": "tt8773420",
-      "type": "series",
-      "name": "Expats",
-      "poster": "https://image.tmdb.org/t/p/w500/vKAkT96TIf3Mh8q2FXV6GqcuJab.jpg",
-      "posterShape": "poster",
-      "description": "Set against the complex tapestry of Hong Kong residents, a multifaceted group of women sets off a chain of life-altering events that leaves everyone navigating the intricate balance between blame and accountability.",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt8773420"
-    },
-    {
       "id": "tt15567174",
       "type": "series",
       "name": "The Fall of the House of Usher",
@@ -280,6 +267,21 @@
       ],
       "releaseInfo": "2023",
       "imdb_id": "tt15567174"
+    },
+    {
+      "id": "tt31458276",
+      "type": "series",
+      "name": "Grotesquerie",
+      "poster": "https://image.tmdb.org/t/p/w500/oskgLp7inXPU9NgfL2NWRW0KK2e.jpg",
+      "posterShape": "poster",
+      "description": "A series of heinous crimes have unsettled a small community, and Detective Lois Tryon feels they are eerily personal, as if someone—or something—is taunting her.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Crime"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt31458276"
     }
   ]
 }
