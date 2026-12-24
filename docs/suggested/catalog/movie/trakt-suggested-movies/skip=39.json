@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt8579674",
-      "type": "movie",
-      "name": "1917",
-      "poster": "https://image.tmdb.org/t/p/w500/iZf0KyrE25z1sage4SYFLCCrMi9.jpg",
-      "posterShape": "poster",
-      "description": "At the height of the First World War, two young British soldiers must cross enemy territory and deliver a message that will stop a deadly attack on hundreds of soldiers.",
-      "genres": [
-        "War",
-        "Drama",
-        "History"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt8579674"
-    },
-    {
       "id": "tt2119532",
       "type": "movie",
       "name": "Hacksaw Ridge",
@@ -87,6 +72,21 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt15574124"
+    },
+    {
+      "id": "tt36408401",
+      "type": "movie",
+      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "posterShape": "poster",
+      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "genres": [
+        "Thriller",
+        "Comedy",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt36408401"
     },
     {
       "id": "tt19864802",
