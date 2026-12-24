@@ -112,21 +112,6 @@
       "imdb_id": "tt32141377"
     },
     {
-      "id": "tt31193180",
-      "type": "movie",
-      "name": "Sinners",
-      "poster": "https://image.tmdb.org/t/p/w500/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
-      "posterShape": "poster",
-      "description": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
-      "genres": [
-        "Horror",
-        "Action",
-        "Thriller"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt31193180"
-    },
-    {
       "id": "tt50389959",
       "type": "movie",
       "name": "A Story of Derry",
@@ -283,6 +268,19 @@
       ],
       "releaseInfo": "2022",
       "imdb_id": "tt7413600"
+    },
+    {
+      "id": "tt14030816",
+      "type": "movie",
+      "name": "Baghead",
+      "poster": "https://image.tmdb.org/t/p/w500/lbOyeiiRYAE6Nm2e7xiNAAaRwZB.jpg",
+      "posterShape": "poster",
+      "description": "Following the death of her estranged father, Iris learns she has inherited a run-down, centuries-old pub. She travels to Berlin to identify her father’s body and meet with The Solicitor to discuss the estate. Little does she know, when the deed is signed she will become inextricably tied to an unspeakable entity that resides in the pub’s basement – Baghead – a shape-shifting creature that can transform into the dead.",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2023",
+      "imdb_id": "tt14030816"
     }
   ]
 }
