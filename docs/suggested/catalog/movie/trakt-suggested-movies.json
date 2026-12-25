@@ -237,19 +237,34 @@
       "imdb_id": "tt6320628"
     },
     {
-      "id": "tt1130884",
+      "id": "tt11539996",
       "type": "movie",
-      "name": "Shutter Island",
-      "poster": "https://image.tmdb.org/t/p/w500/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg",
+      "name": "Relay",
+      "poster": "https://image.tmdb.org/t/p/w500/mpwccO2L8LUVtVTJTdgUVgoQqAo.jpg",
       "posterShape": "poster",
-      "description": "World War II soldier-turned-U.S. Marshal Teddy Daniels investigates the disappearance of a patient from a hospital for the criminally insane, but his efforts are compromised by troubling visions and a mysterious doctor.",
+      "description": "A broker of lucrative payoffs between corrupt corporations and the individuals who threaten them breaks his own rules when a new client seeks his protection to stay alive.",
       "genres": [
-        "Thriller",
-        "Mystery",
-        "Crime"
+        "Action",
+        "Drama",
+        "Thriller"
       ],
-      "releaseInfo": "2010",
-      "imdb_id": "tt1130884"
+      "releaseInfo": "2025",
+      "imdb_id": "tt11539996"
+    },
+    {
+      "id": "tt0292963",
+      "type": "movie",
+      "name": "Before the Devil Knows You're Dead",
+      "poster": "https://image.tmdb.org/t/p/w500/h4QXi4Ysuc3zICiK9jHxjCAK9Oh.jpg",
+      "posterShape": "poster",
+      "description": "When two brothers organize the robbery of their parents' jewelry store, the job goes horribly wrong, triggering a series of events that send them and their family hurtling towards a shattering climax.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "releaseInfo": "2007",
+      "imdb_id": "tt0292963"
     },
     {
       "id": "tt1205489",
@@ -265,31 +280,19 @@
       "imdb_id": "tt1205489"
     },
     {
-      "id": "tt11145118",
+      "id": "tt3480822",
       "type": "movie",
-      "name": "Creed III",
-      "poster": "https://image.tmdb.org/t/p/w500/cvsXj3I9Q2iyyIo95AecSd1tad7.jpg",
+      "name": "Black Widow",
+      "poster": "https://image.tmdb.org/t/p/w500/ytnhzdwtj0YfC5NVWrrPRGSGZb7.jpg",
       "posterShape": "poster",
-      "description": "After dominating the boxing world, Adonis Creed has thrived in his career and family life. When a childhood friend and former boxing prodigy, Damian Anderson, resurfaces after serving a long sentence in prison, he is eager to prove that he deserves his shot in the ring. The face-off between former friends is more than just a fight. To settle the score, Adonis must put his future on the line to battle Damian — a fighter with nothing to lose.",
+      "description": "Natasha Romanoff, also known as Black Widow, confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises. Pursued by a force that will stop at nothing to bring her down, Natasha must deal with her history as a spy and the broken relationships left in her wake long before she became an Avenger.",
       "genres": [
-        "Drama"
+        "Action",
+        "Adventure",
+        "Science Fiction"
       ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt11145118"
-    },
-    {
-      "id": "tt3513548",
-      "type": "movie",
-      "name": "Richard Jewell",
-      "poster": "https://image.tmdb.org/t/p/w500/5Lgkm8jt4roAFPZQ52fKMhVmDaZ.jpg",
-      "posterShape": "poster",
-      "description": "Richard Jewell thinks quick, works fast, and saves hundreds, perhaps thousands, of lives after a domestic terrorist plants several pipe bombs and they explode during a concert, only to be falsely suspected of the crime by sloppy FBI work and sensational media coverage.",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt3513548"
+      "releaseInfo": "2021",
+      "imdb_id": "tt3480822"
     }
   ]
 }

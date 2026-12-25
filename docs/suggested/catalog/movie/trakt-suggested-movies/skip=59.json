@@ -1,19 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt31349844",
+      "id": "tt1630029",
       "type": "movie",
-      "name": "Runner",
-      "poster": "https://image.tmdb.org/t/p/w500/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg",
+      "name": "Avatar: The Way of Water",
+      "poster": "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
       "posterShape": "poster",
-      "description": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
+      "description": "Set more than a decade after the events of the first film, learn the story of the Sully family (Jake, Neytiri, and their kids), the trouble that follows them, the lengths they go to keep each other safe, the battles they fight to stay alive, and the tragedies they endure.",
       "genres": [
         "Action",
-        "Comedy",
-        "Thriller"
+        "Adventure",
+        "Science Fiction"
       ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt31349844"
+      "releaseInfo": "2022",
+      "imdb_id": "tt1630029"
     }
   ]
 }
