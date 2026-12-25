@@ -1,19 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt19864802",
+      "id": "tt36408401",
       "type": "movie",
-      "name": "Land of Bad",
-      "poster": "https://image.tmdb.org/t/p/w500/h3jYanWMEJq6JJsCopy1h7cT2Hs.jpg",
+      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "posterShape": "poster",
-      "description": "When a Delta Force special ops mission goes terribly wrong, Air Force drone pilot Reaper has 48 hours to remedy what has devolved into a wild rescue operation. With no weapons and no communication other than the drone above, the ground mission suddenly becomes a full-scale battle when the team is discovered by the enemy.",
+      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "genres": [
-        "Action",
-        "War",
-        "Thriller"
+        "Comedy",
+        "Drama",
+        "Crime"
       ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt19864802"
+      "releaseInfo": "2026",
+      "imdb_id": "tt36408401"
     },
     {
       "id": "tt22084616",
