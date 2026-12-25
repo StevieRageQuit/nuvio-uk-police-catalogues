@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt6499752",
-      "type": "movie",
-      "name": "Upgrade",
-      "poster": "https://image.tmdb.org/t/p/w500/woLGROUdPWdBnLVFKYdGD3kFkPY.jpg",
-      "posterShape": "poster",
-      "description": "A brutal mugging leaves Grey Trace paralyzed in the hospital and his beloved wife dead. A billionaire inventor soon offers Trace a cure — an artificial intelligence implant called STEM that will enhance his body. Now able to walk, Grey finds that he also has superhuman strength and agility — skills he uses to seek revenge against the thugs who destroyed his life.",
-      "genres": [
-        "Action",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2018",
-      "imdb_id": "tt6499752"
-    },
-    {
       "id": "tt1663202",
       "type": "movie",
       "name": "The Revenant",
@@ -189,6 +174,21 @@
       ],
       "releaseInfo": "2019",
       "imdb_id": "tt6924650"
+    },
+    {
+      "id": "tt31378509",
+      "type": "movie",
+      "name": "Dune: Part Three",
+      "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "posterShape": "poster",
+      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Action"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt31378509"
     },
     {
       "id": "tt1630029",
