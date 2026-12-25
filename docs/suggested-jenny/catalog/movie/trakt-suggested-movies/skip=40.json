@@ -1,32 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt14030816",
-      "type": "movie",
-      "name": "Baghead",
-      "poster": "https://image.tmdb.org/t/p/w500/lbOyeiiRYAE6Nm2e7xiNAAaRwZB.jpg",
-      "posterShape": "poster",
-      "description": "Following the death of her estranged father, Iris learns she has inherited a run-down, centuries-old pub. She travels to Berlin to identify her father’s body and meet with The Solicitor to discuss the estate. Little does she know, when the deed is signed she will become inextricably tied to an unspeakable entity that resides in the pub’s basement – Baghead – a shape-shifting creature that can transform into the dead.",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt14030816"
-    },
-    {
-      "id": "tt30505578",
-      "type": "movie",
-      "name": "Feed",
-      "poster": "https://image.tmdb.org/t/p/w500/ma12gevcUAufhvjCyrsLVDvgFmg.jpg",
-      "posterShape": "poster",
-      "description": "Five social media influencers spend a weekend at a forest retreat but inadvertently awaken and confront the world's first vampire.",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt30505578"
-    },
-    {
       "id": "tt1051906",
       "type": "movie",
       "name": "The Invisible Man",
@@ -153,6 +127,21 @@
       "imdb_id": "tt3065204"
     },
     {
+      "id": "tt24248198",
+      "type": "movie",
+      "name": "Adult Swim Yule Log",
+      "poster": "https://image.tmdb.org/t/p/w500/faELFruDaoZQzOKLhrRDBheCSx3.jpg",
+      "posterShape": "poster",
+      "description": "Get in the holiday spirit with this cozy, crackling fire.",
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt24248198"
+    },
+    {
       "id": "tt13345606",
       "type": "movie",
       "name": "Evil Dead Rise",
@@ -276,6 +265,21 @@
       ],
       "releaseInfo": "1973",
       "imdb_id": "tt0070047"
+    },
+    {
+      "id": "tt32358390",
+      "type": "movie",
+      "name": "The Cycle",
+      "poster": "https://image.tmdb.org/t/p/w500/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
+      "posterShape": "poster",
+      "description": "When police discover a corpse beside a crime scene, their only lead is the man's estranged daughter, who must unravel the secret her father thought he took to the grave.",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt32358390"
     }
   ]
 }

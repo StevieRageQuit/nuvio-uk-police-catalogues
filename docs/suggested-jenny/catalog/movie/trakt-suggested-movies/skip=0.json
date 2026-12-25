@@ -246,19 +246,6 @@
       "imdb_id": "tt32881442"
     },
     {
-      "id": "tt11553304",
-      "type": "movie",
-      "name": "The Blackwell Ghost 4",
-      "poster": "https://image.tmdb.org/t/p/w500/t6rVPcRWDkJmTAlJoanrXHIn6UH.jpg",
-      "posterShape": "poster",
-      "description": "Turner returns to the light foot house to continue his investigation. This time he researched into the first victim Susan. He finds out from the detective there was a note left when light foot committed suicide. It ended up being a map to the first victim (Susan) body. The map is encrypted and turner has to find a way to decode it. While crazy things happen at the light foot house.",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt11553304"
-    },
-    {
       "id": "tt9100018",
       "type": "movie",
       "name": "Cobweb",
@@ -270,6 +257,20 @@
       ],
       "releaseInfo": "2023",
       "imdb_id": "tt9100018"
+    },
+    {
+      "id": "tt13778486",
+      "type": "movie",
+      "name": "Succubus",
+      "poster": "https://image.tmdb.org/t/p/w500/7AfBMebJS8mEtSV5ymdxEPpgvXb.jpg",
+      "posterShape": "poster",
+      "description": "A new father going through a marital separation joins a dating app and matches with a beautiful but mysterious young woman... whose powers of seduction and manipulation entangle him in a mystery more horrifying than he could have ever imagined.",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt13778486"
     }
   ]
 }
