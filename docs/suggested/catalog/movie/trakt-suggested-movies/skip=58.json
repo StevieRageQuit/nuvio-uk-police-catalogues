@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt31378509",
+      "type": "movie",
+      "name": "Dune: Part Three",
+      "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "posterShape": "poster",
+      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Action"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt31378509"
+    },
+    {
       "id": "tt6966692",
       "type": "movie",
       "name": "Green Book",
@@ -14,20 +29,6 @@
       ],
       "releaseInfo": "2018",
       "imdb_id": "tt6966692"
-    },
-    {
-      "id": "tt12731980",
-      "type": "movie",
-      "name": "Old Henry",
-      "poster": "https://image.tmdb.org/t/p/w500/eE1SL0QoDsvAMqQly56IkRtlN1W.jpg",
-      "posterShape": "poster",
-      "description": "A widowed farmer and his son warily take in a mysterious, injured man with a satchel of cash. When a posse of men claiming to be the law come for the money, the farmer must decide who to trust. Defending a siege of his homestead, the farmer reveals a talent for gun-slinging that surprises everyone calling his true identity into question.",
-      "genres": [
-        "Western",
-        "Drama"
-      ],
-      "releaseInfo": "2021",
-      "imdb_id": "tt12731980"
     }
   ]
 }
