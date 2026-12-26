@@ -103,6 +103,24 @@ class TMDB:
             self.cache[tmdb_id] = self.get(f"/tv/{tmdb_id}", {"append_to_response":"external_ids,keywords"})
         return self.cache[tmdb_id]
 
+# UK crime and enforcement documentaries whose wording the rules above miss: Fraud Squad, Call the
+# Bailiffs, Lucan (26 December 2026: about 150 had never been queued). Review only.
+WIDE_TITLE = re.compile(r"\b(frauds?|fraudsters?|scams?|scammers?|bailiffs?|jailed|jailhouse|prisons?|prisoners?|parole|gangs?|narcos?|cocaine|"
+                        r"kidnap\w*|stalkers?|heist|robber(?:y|s|ies)|smugglers?|conm[ae]n|murderous|killers?|crimes?|criminals?|forensics?|"
+                        r"cause\s+of\s+death|murders?|police|cops?|detectives?|missing|hunting|search\s+for|fare\s+dodgers)\b", re.I)
+WIDE_CONTEXT = re.compile(r"\b(murder(?:ed|ers?|s)?|serial\s+killers?|killers?|police|detectives?|convicted|fraudsters?|conm[ae]n|kidnap(?:ped|ping)?|"
+                          r"abducted|true[\s-]crime|crimes?|criminals?|prison(?:ers)?|jail(?:ed)?|smugglers?|organised\s+crime|gangs?|trial|"
+                          r"victims?|suspects?|disappear(?:ed|ances?)|missing|stalkers?|undercover|enforcement|investigat(?:ors?|ions?))\b", re.I)
+# Wildlife, history, disasters, music and game shows that borrow the same words.
+WIDE_NOISE = re.compile(r"\b(wildlife|natural\s+history|animals?|sharks?|lions?|dinosaurs?|asteroid|ocean|contestants?|celebrit(?:y|ies)|traitors|"
+                        r"chelsea|pranks?|pranking|cash\s+prizes?|guitar|basslines?|harmonies|pop\s+star|tsunami|plague|black\s+death|hitler|nazis?|"
+                        r"atomic|islamic\s+state|terrorists?|ambulance|hospital|paramedics?|nurses|spies|espionage|excavat\w+|archaeolog\w+|"
+                        r"witch(?:es)?|autopsy|victorian|medieval|ancient|football(?:er)?|rugby|fictional|soap|storyline|swim|rhino|expedition|plane|"
+                        r"mandela|premier|president|election|far\s+right|bomb\s+disposal)\b", re.I)
+# UK crime channels carry imported series that TMDB files under the US, Canada or Ireland.
+UK_CRIME_NETWORKS = {3653: "Sky Crime", 2392: "Crime + Investigation", 7350: "True Crime"}
+UK_CRIME_CHANNELS = {"sky crime", "crime & investigation", "crime + investigation", "true crime", "true crime xtra"}
+
 def is_missing(exc):
     """TMDB answers 404 only for an entry it no longer has; anything else is treated as an outage."""
     return isinstance(exc, urllib.error.HTTPError) and exc.code == 404
@@ -183,6 +201,31 @@ def no_genre_signals(tv, factual=False):
         return None
     police=STRONG_TITLE.search(title) or POLICE_CONTEXT.search(tv.get("overview") or "")
     return {"score":1,"category":category_from_text(tv) if police else "true-crime","autoEligible":False}
+
+def wide_signals(tv, uk_channel=False):
+    """A UK documentary with crime wording the strict rules miss: a review candidate, never added automatically.
+
+    The title must name the subject, or the synopsis must carry two different crime words.
+    uk_channel=True is for shows on a UK crime channel, whatever country TMDB files them under:
+    the channel is already evidence, so one crime word is enough."""
+    title=tv.get("name") or ""
+    desc=tv.get("overview") or ""
+    full=title+" "+desc
+    first=date_or_none(tv.get("first_air_date"))
+    genres={x.get("id") for x in tv.get("genres") or []}
+    if (not first or first>TODAY or not genres&({99,80} if uk_channel else {99}) or genres&{16,18,35,10767,10768} or
+        not (uk_channel or "GB" in tv.get("origin_country",[])) or
+        NEGATIVE.search(full) or WIDE_NOISE.search(full) or any(x in full.lower() for x in OFFSHORE_MARKERS)):
+        return None
+    words={x.lower()[:5] for x in WIDE_CONTEXT.findall(desc)}
+    if not WIDE_TITLE.search(title) and len(words)<(1 if uk_channel else 2):return None
+    police=STRONG_TITLE.search(title) or POLICE_CONTEXT.search(desc)
+    return {"score":1,"category":category_from_text(tv) if police else "true-crime","autoEligible":False}
+
+def looks_wide(name, overview):
+    """The cheap first pass for wide_signals, on a search result with no detail yet."""
+    full=(name or "")+" "+(overview or "")
+    return bool((WIDE_TITLE.search(name or "") or WIDE_CONTEXT.search(overview or "")) and not WIDE_NOISE.search(full))
 
 def review_details(tv):
     """What a person needs to judge a review candidate without opening TMDB."""
@@ -281,7 +324,8 @@ def tvmaze_schedule(days=TVMAZE_DAYS, get=tvmaze_get, pause=0.6, true_crime=True
             s=ep.get("show") or (ep.get("_embedded") or {}).get("show") or {}
             if not isinstance(s.get("id"),int) or s.get("type")=="Scripted" or "Drama" in (s.get("genres") or []):continue
             summary=re.sub(r"<[^>]+>","",s.get("summary") or "")
-            if not looks_relevant(s.get("name"),summary,None,true_crime):continue
+            if not (looks_relevant(s.get("name"),summary,None,true_crime) or
+                    (true_crime and s.get("type")=="Documentary" and looks_wide(s.get("name"),summary))):continue
             channel=s.get("network") or s.get("webChannel") or {}
             old=shows.get(s["id"])
             shows[s["id"]]={"tvmazeId":s["id"],"name":s.get("name"),"network":channel.get("name"),
@@ -341,17 +385,30 @@ def discover(tmdb, editorial, previous, seeded, already, seen_ids=frozenset(), t
         with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
             pages.extend(pool.map(lambda n:tmdb.get("/discover/tv",{**query,"page":n}),range(2,count+1)))
     # Returning series: a show first aired before the window still makes new episodes.
-    # Filter on recent air dates so a new run is queued even when its first air date is old.
+    # Filter on recent air dates so a new run is queued even when its first air date is old. The
+    # look-back matches the eligibility rule; at 3 months it lost Expert Witness (26 December 2026).
     returning={"with_origin_country":"GB","with_genres":"99|10764",
-               "air_date.gte":months_ago(3).isoformat(),"air_date.lte":TODAY.isoformat(),
+               "first_air_date.lte":past.isoformat(),
+               "air_date.gte":months_ago(editorial.get("olderRecentOriginalAiredWithinMonths",24)).isoformat(),"air_date.lte":TODAY.isoformat(),
                "sort_by":"first_air_date.desc","include_adult":"false"}
     returning_first=tmdb.get("/discover/tv",{**returning,"page":1})
-    returning_count=min(int(returning_first.get("total_pages",0)),20)
+    returning_count=min(int(returning_first.get("total_pages",0)),40)
     pages.append(returning_first)
     if returning_count>1:
         with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
             pages.extend(pool.map(lambda n:tmdb.get("/discover/tv",{**returning,"page":n}),range(2,returning_count+1)))
     true_crime="true-crime" in editorial["categories"]
+    # Imported series on the UK crime channels, whatever country TMDB files them under.
+    uk_channel=set()
+    if true_crime:
+        channel={"with_networks":"|".join(map(str,UK_CRIME_NETWORKS)),"with_genres":"99",
+                 "air_date.gte":months_ago(12).isoformat(),"air_date.lte":TODAY.isoformat(),
+                 "sort_by":"first_air_date.desc","include_adult":"false"}
+        channel_first=tmdb.get("/discover/tv",{**channel,"page":1})
+        channel_pages=[channel_first]+[tmdb.get("/discover/tv",{**channel,"page":n})
+                                       for n in range(2,min(int(channel_first.get("total_pages",0)),20)+1)]
+        uk_channel={item["id"] for page in channel_pages for item in page.get("results",[]) if isinstance(item.get("id"),int)}
+        pages.extend(channel_pages)
     # The same years with no genre filter, for shows TMDB lists without one.
     no_genre=set()
     wide={k:v for k,v in query.items() if k!="with_genres"}
@@ -369,7 +426,8 @@ def discover(tmdb, editorial, previous, seeded, already, seen_ids=frozenset(), t
     matches={}
     for page in pages:
         for item in page.get("results",[]):
-            potential=looks_relevant(item.get("name"),item.get("overview"),item.get("genre_ids"),true_crime)
+            potential=(looks_relevant(item.get("name"),item.get("overview"),item.get("genre_ids"),true_crime) or
+                       (true_crime and looks_wide(item.get("name"),item.get("overview"))))
             if potential and isinstance(item.get("id"),int):
                 matches[item["id"]]=item
     for page in wide_pages:
@@ -394,6 +452,7 @@ def discover(tmdb, editorial, previous, seeded, already, seen_ids=frozenset(), t
         if not found.get("genre_ids"):no_genre.add(found["id"])
         matches.setdefault(found["id"],found)
         from_tvmaze.add(found["id"])
+        if (show.get("network") or "").lower() in UK_CRIME_CHANNELS:uk_channel.add(found["id"])
     previous_by_id={int(x["tmdbId"]):x for x in previous.get("candidates",[]) if isinstance(x.get("tmdbId"),int)}
     for tmdb_id,meta in list(previous_by_id.items()):
         if meta.get("status")=="pending" and tmdb_id not in matches and meta.get("lastSeen"):
@@ -432,7 +491,8 @@ def discover(tmdb, editorial, previous, seeded, already, seen_ids=frozenset(), t
             else:error_count+=1
             continue
         signals=(confidence(show,true_crime) or
-                 (no_genre_signals(show,factual=id in from_tvmaze) if id in no_genre or id in from_tvmaze else None))
+                 (no_genre_signals(show,factual=id in from_tvmaze) if id in no_genre or id in from_tvmaze else None) or
+                 (wide_signals(show,uk_channel=id in uk_channel) if true_crime else None))
         old=previous_by_id.get(id,{})
         if not signals or not eligible(show):
             # A candidate only the TVmaze listing vouched for must survive a scan that missed that

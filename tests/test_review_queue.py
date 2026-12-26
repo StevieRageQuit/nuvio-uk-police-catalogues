@@ -151,6 +151,52 @@ def tvmaze_episode(id, name, summary, type="Documentary", genres=(), imdb=None, 
                      "externals": {"imdb": imdb, "thetvdb": None}, "url": f"https://www.tvmaze.com/shows/{id}"}}
 
 
+class WideScanTests(unittest.TestCase):
+    """Gaps found on 26 December 2026: narrow wording, a 3-month look-back and imported crime series."""
+    editorial = {"firstAiredWithinYears": 5, "excludedTmdbIds": [],
+                 "categories": {"on-duty": {}, "police-investigations": {}, "true-crime": {}}}
+
+    def queue(self, show, wanted=lambda query: True, tvmaze=None):
+        class Fake(FakeTMDB):
+            def get(self, path, query=None):
+                return {"total_pages": 1, "results": [show] if wanted(query or {}) else []}
+
+            def detail(self, tmdb_id):
+                return show
+        fresh, review, _, _ = update_catalogs.discover(Fake(), self.editorial, {"candidates": []}, {}, set(), tvmaze=tvmaze)
+        self.assertEqual(fresh, {"on-duty": [], "police-investigations": [], "true-crime": []})
+        return [(c["name"], c["category"], c["eligibleForAuto"]) for c in review["candidates"]]
+
+    def test_crime_documentaries_with_other_wording_are_queued_for_review_only(self):
+        for name, overview in (("Fraud Squad", "The team tracking down those who steal from the NHS."),
+                               ("Call the Bailiffs", "Agents execute High Court writs for people owed money."),
+                               ("Lucan", "A murder that obsessed the nation and a disappearance never explained.")):
+            show = {**SHOW, "id": 1, "name": name, "overview": overview}
+            self.assertEqual(self.queue(show), [(name, "true-crime", False)])
+
+    def test_nature_history_and_game_shows_that_borrow_crime_words_stay_out(self):
+        for name, overview in (("Predators", "Tom Hardy narrates a natural history series on killers and their victims."),
+                               ("The Hunt", "Contestants play a game of killers and victims for a cash prize."),
+                               ("The Black Death", "How the plague, a killer with a million victims, reached Britain."),
+                               ("Village Life", "One missing cat.")):
+            self.assertEqual(self.queue({**SHOW, "id": 2, "name": name, "overview": overview},
+                                        lambda q: "with_networks" not in q), [], name)
+
+    def test_an_older_show_that_returned_within_the_eligibility_window_is_found(self):
+        aired = update_catalogs.months_ago(20).isoformat()
+        show = {**SHOW, "id": 3, "name": "Expert Witness", "first_air_date": "2015-01-01", "last_air_date": aired,
+                "overview": "Real murder cases solved by detectives and experts."}
+        # TMDB returns it only when the look-back reaches its last episode.
+        wanted = lambda q: "with_networks" not in q and q.get("air_date.gte", "9999") <= aired
+        self.assertEqual([x[0] for x in self.queue(show, wanted)], ["Expert Witness"])
+
+    def test_an_imported_series_counts_only_when_a_uk_crime_channel_shows_it(self):
+        show = {**SHOW, "id": 4, "name": "Deadly Destinations", "origin_country": ["CA"],
+                "overview": "Unsuspecting travellers, and the clues needed to catch their killer."}
+        self.assertEqual(self.queue(show, lambda q: "with_networks" not in q), [])
+        self.assertEqual(self.queue(show, lambda q: "with_networks" in q), [("Deadly Destinations", "true-crime", False)])
+
+
 class TVmazeTests(unittest.TestCase):
     EDITORIAL = {"firstAiredWithinYears": 5, "excludedTmdbIds": [],
                  "categories": {"on-duty": {}, "police-investigations": {}}}
