@@ -485,6 +485,34 @@
         }
       }
     },
+    "137184": {
+      "category": "true-crime",
+      "record": {
+        "id": 137184,
+        "name": "Expert Witness",
+        "first_air_date": "2021-10-25",
+        "last_air_date": "2026-07-24",
+        "poster_path": "/b7s5zUTKBK4xFKdWexlIJlXnsYm.jpg",
+        "backdrop_path": "/d5LErYLClwU3XjqM8f6ITeNp7KG.jpg",
+        "overview": "This dramatic true crime series reveals how some of the UK’s most serious and complex cases were solved by the expertise of a band of unsung heroes – the expert witnesses.",
+        "genres": [
+          {
+            "id": 99,
+            "name": "Documentary"
+          },
+          {
+            "id": 80,
+            "name": "Crime"
+          }
+        ],
+        "external_ids": {
+          "imdb_id": "tt15761538"
+        },
+        "last_episode_to_air": {
+          "air_date": "2026-07-24"
+        }
+      }
+    },
     "155302": {
       "category": "true-crime",
       "record": {
@@ -875,7 +903,7 @@
           "imdb_id": "tt16984340"
         },
         "last_episode_to_air": {
-          "air_date": "2026-12-10"
+          "air_date": "2026-12-17"
         }
       }
     },

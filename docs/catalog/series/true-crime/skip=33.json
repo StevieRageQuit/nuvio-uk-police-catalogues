@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt16889372",
+      "type": "series",
+      "name": "Yorkshire Ripper: The Secret Murders",
+      "poster": "https://image.tmdb.org/t/p/w500/yef1dzdVfPBJCCHLT15HwJWSltG.jpg",
+      "posterShape": "poster",
+      "description": "Series examining the police investigation into the crimes of serial killer Peter Sutcliffe, known as the Yorkshire Ripper, and the missed opportunities to charge him for his earlier, unacknowledged crimes.",
+      "releaseInfo": "2022",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/7vwb5gRXudQPXLrAS7DHHAZkaFj.jpg"
+    },
+    {
       "id": "tt18083512",
       "type": "series",
       "name": "Murder in the Valleys",

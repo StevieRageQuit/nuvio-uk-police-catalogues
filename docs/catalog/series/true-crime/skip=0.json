@@ -41,6 +41,20 @@
       "background": "https://image.tmdb.org/t/p/w1280/c4YfgFz5txId00JZkIPqMEX6LAb.jpg"
     },
     {
+      "id": "tt15761538",
+      "type": "series",
+      "name": "Expert Witness",
+      "poster": "https://image.tmdb.org/t/p/w500/b7s5zUTKBK4xFKdWexlIJlXnsYm.jpg",
+      "posterShape": "poster",
+      "description": "This dramatic true crime series reveals how some of the UK’s most serious and complex cases were solved by the expertise of a band of unsung heroes – the expert witnesses.",
+      "releaseInfo": "2021",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/d5LErYLClwU3XjqM8f6ITeNp7KG.jpg"
+    },
+    {
       "id": "tt43664694",
       "type": "series",
       "name": "The Accused: Beyond Reasonable Doubt?",
@@ -256,20 +270,6 @@
         "Documentary"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/zQUV9yeZ1R8Xc07wgz4rMcPxKxK.jpg"
-    },
-    {
-      "id": "tt32970821",
-      "type": "series",
-      "name": "The Body Detectives",
-      "poster": "https://image.tmdb.org/t/p/w500/7q62Ed19WAUS6Scbm0lSXyUCrsQ.jpg",
-      "posterShape": "poster",
-      "description": "Ex-detective Dave Grimstead, from Locate International, revisits cases of unidentified bodies around the UK using cutting-edge forensics.",
-      "releaseInfo": "2024",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/1HId22bNi2lranz1gkFGm7W14ml.jpg"
     }
   ]
 }

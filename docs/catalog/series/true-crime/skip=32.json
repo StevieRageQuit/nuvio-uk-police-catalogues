@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt21442032",
+      "type": "series",
+      "name": "Murder in the Badlands",
+      "poster": "https://image.tmdb.org/t/p/w500/gtKl4nrmpA0y7LsPTI2hVv2KhGr.jpg",
+      "posterShape": "poster",
+      "description": "Examines the stories behind the unsolved murders of four women across four decades in Northern Ireland.",
+      "releaseInfo": "2022",
+      "genres": [
+        "Crime",
+        "Documentary"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/qRcOxMwnGOUlZx3S9k3kJyPpfkV.jpg"
+    },
+    {
       "id": "tt16889372",
       "type": "series",
       "name": "Yorkshire Ripper: The Secret Murders",

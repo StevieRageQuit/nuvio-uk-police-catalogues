@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tt31418052",
+      "type": "series",
+      "name": "Sleeping with My Murderer",
+      "poster": "https://image.tmdb.org/t/p/w500/krYUEjaLGaQDUrhxaB0R9RJOUVl.jpg",
+      "posterShape": "poster",
+      "description": "British true crime documentary series revealing ten tragically, ill-fated love stories.",
+      "releaseInfo": "2023",
+      "genres": [
+        "Documentary"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bBywY6tLjm76oGURA9E87wZDBVj.jpg"
+    },
+    {
       "id": "tt34319348",
       "type": "series",
       "name": "The Child Snatcher: Manhunt",
