@@ -12,7 +12,6 @@ These rules cover the Trakt Suggested engine, the police catalogues and the refr
 - Prove each change on the real path: a workflow run, the published rows or the backend's own logs. A passing test or a saved file is not enough on its own.
 - Preview a ranking or filter change against the live rows before merging to main. Merge only without preview files.
 - Remove preview and diagnostic branches once their result is used, and disable their workflows.
-- Keep profile changes scoped. Ste's and Jenny's rules are separate, and a change for one profile must not alter the other's rows.
 
 ## Efficiency
 - Batch independent reads and checks into one step.

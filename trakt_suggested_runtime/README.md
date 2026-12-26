@@ -22,33 +22,9 @@ Environment variables:
   his refresh only. Unset means no Rotten Tomatoes lookups. `--mdblist-cache`
   names the answer file kept between runs. It is private and may not sit in
   the public output.
-- `TRAKT_SUGGESTED_PROFILE` (optional): the engine's taste profile, `ste` or
-  `jenny`. Unset or empty keeps the engine default (`ste`); an unknown name
+- `TRAKT_SUGGESTED_PROFILE` (optional): the engine's taste profile. Unset
+  or empty keeps the engine default (`ste`, the only one); an unknown name
   fails the refresh and keeps the previous catalogues.
-
-## A second viewer (Jenny)
-
-`.github/workflows/trakt-suggested-refresh-jenny.yml` runs the same code for
-Jenny with `TRAKT_SUGGESTED_PROFILE=jenny`, `--output docs/suggested-jenny`
-and `--addon-id org.trakt.suggested.jenny`. Her manifest is
-`/suggested-jenny/manifest.json` on the same Pages site.
-
-- **Secrets:**
-  - `JENNY_TRAKT_USERNAME` holds her Trakt **slug**, the username with `-` in place of `_`. The API answers 404 to the username itself.
-  - `JENNY_TMDB_API_KEY` holds her TMDB v3 key.
-  - `TRAKT_CLIENT_ID` is Ste's Trakt app, shared: public reads need only the client ID.
-- **Her Trakt account:**
-  - The profile must be public.
-  - Her own public list named "Not Interested" works exactly as Ste's does.
-  - Nuvio on her device must be connected to her Trakt account, so that it scrobbles and can tick that list.
-- **Schedule:**
-  - Hourly at :22, in its own concurrency group `trakt-suggested-jenny`.
-  - The watchdog checks it at :52 together with Ste's.
-  - All three refresh workflows retry `git pull --rebase` and `git push` up to three times, because two groups now push to the branch.
-- **Publishing:**
-  - It stages only `docs/suggested-jenny/`.
-  - Its commits are titled "Refresh Jenny's Trakt Suggested catalogues".
-  - Like Ste's, her rows, their commit history and each run's notice (including her Not Interested titles) are public.
 
 ## Not Interested list
 
@@ -78,8 +54,7 @@ log and notice end with `"loved"`: the item count, or "no public list named
 loved". The engine counts each title as the strongest like (see
 `trakt_suggested_engine/README.md`, "Taste without rating"). Every Loved series
 also seeds series candidates and gives a vote to each title its
-recommendations include ("Series taste from the Loved list"). Only Ste's
-profile uses it.
+recommendations include ("Series taste from the Loved list").
 
 The same refresh reads Trakt's related titles and community scores through
 `TraktClient.title_lookup`. It allows only `/shows|movies/{id}/related` and

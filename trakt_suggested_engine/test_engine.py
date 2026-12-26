@@ -8,7 +8,7 @@ from . import watchly_base as w
 from .engine import (
     FOR_YOU_SOURCE, LOVED_EVIDENCE, PROFILES, EngineConfig, GenerationError, aired_by_season,
     apply_dismissal_signal, binged, derive_episode_progress, evaluate_returning, for_you_queries, freshness,
-    generate_catalogues, jenny_for_you_queries, jenny_theme, place_keyword,
+    generate_catalogues, place_keyword,
     rank_and_mix_series, rt_bonus, series_viewing, spoken_includes, thematic_signals, viewing_pattern,
     without_place_keywords,
 )
@@ -494,7 +494,7 @@ class UpcomingContracts(unittest.TestCase):
         self.assertNotRegex(meta["releaseInfo"], r"\b(19|20)\d{2}\b")
         self.assertTrue(meta["description"].startswith("S9 E1 · Wed 6 Jan 2027\n\n"))
 
-    # "Out now", the 30-day rule (Jenny's): the viewer was caught up before a
+    # "Out now", the 30-day rule: the viewer was caught up before a
     # release and hasn't watched it yet, for 30 days.
     def thirty_day_rule(self):
         for profile in PROFILES.values():
@@ -696,118 +696,6 @@ def keywords(*ids):
     return {"keywords": {"results": [{"id": number, "name": "fixture"} for number in ids]}}
 
 
-class JennyProfileContracts(unittest.TestCase):
-    """Jenny's profile: her For You queries, broader gates and a theme boost."""
-
-    def setUp(self):
-        self.api = FixtureAPI()
-        self.inputs = fixture_inputs()
-        self.config = EngineConfig(catalogue_limit=20, candidate_enrichment_limit=40, minimum_items=3,
-                                   max_workers=2, profile="jenny")
-
-    def run_engine(self, **kwargs):
-        return generate_catalogues(*self.inputs, self.api, now=NOW, config=self.config, **kwargs)
-
-    def ids(self, result, kind):
-        return [m["id"] for m in result["catalogues"][kind]["payload"]["metas"]]
-
-    def test_queries_reproduce_her_discover_plus_for_you_catalogues(self):
-        movie = {"sort_by": "primary_release_date.desc", "include_adult": "false", "include_video": "false",
-                 "with_original_language": "en", "include_image_language": "en-GB,null",
-                 "with_release_type": "4", "primary_release_date.lte": "2026-10-18"}
-        self.assertEqual(jenny_for_you_queries("movie", NOW, 1), [
-            dict(movie, page=1, **{"vote_count.gte": 30, "vote_average.gte": 6.5, "with_keywords": "33722"}),
-            dict(movie, page=1, **{"vote_count.gte": 30, "vote_average.gte": 6.5, "with_genres": "9648|80",
-                                   "with_keywords": "207046|10714"}),
-            dict(movie, page=1, **{"vote_count.gte": 50, "vote_average.gte": 6, "with_genres": "27"})])
-        series = {"sort_by": "first_air_date.desc", "include_adult": "false",
-                  "with_original_language": "en", "include_image_language": "en-GB,null",
-                  "with_status": "0|3|4|5", "first_air_date.lte": "2026-10-18"}
-        self.assertEqual(jenny_for_you_queries("series", NOW, 1), [
-            dict(series, page=1, **{"vote_count.gte": 20, "vote_average.gte": 7, "with_keywords": "33722"}),
-            dict(series, page=1, **{"vote_count.gte": 20, "vote_average.gte": 7, "with_genres": "9648|80",
-                                    "with_keywords": "207046|10714"}),
-            dict(series, page=1, **{"vote_count.gte": 20, "vote_average.gte": 6.5, "with_keywords": "315058"})])
-        self.assertEqual([q["page"] for q in jenny_for_you_queries("movie", NOW, 2)], [1, 2, 1, 2, 1, 2])
-        self.run_engine()
-        sent = [(path, params) for path, params in self.api.calls if self.api.is_for_you(params)]
-        self.assertEqual(sorted(path for path, _ in sent), ["/discover/movie"] * 6 + ["/discover/tv"] * 6)
-        self.assertTrue(all(q["language"] == "en-GB" and q["with_original_language"] == "en" for _, q in sent))
-        self.assertFalse(any(q.get("with_genres") == "80|53|9648" for _, q in sent), "Ste's query must not be sent")
-
-    def test_her_gates_admit_horror_documentaries_and_her_floors_in_english_only(self):
-        self.api.details[("movie", 109)] = dict(self.api.detail(109), genres=[{"id": 16, "name": "Animation"}])
-        self.api.details[("tv", 209)] = dict(self.api.detail(209), genres=[{"id": 99, "name": "Documentary"},
-                                                                         {"id": 80, "name": "Crime"}])
-        result = self.run_engine()
-        movies, series = self.ids(result, "movie"), self.ids(result, "series")
-        self.assertIn("tt102", movies, "Horror is one of her themes; Ste's gates exclude it")
-        self.assertNotIn("tt101", movies, "Spanish original: Ste's English-original rule applies to her too")
-        self.assertIn("tt202", series, "6.9 clears her 6.5 series floor")
-        self.assertIn("tt209", series, "True-crime documentary series stay eligible")
-        self.assertNotIn("tt109", movies, "Animation stays out")
-        self.assertNotIn("tt103", movies, "Adult titles stay out")
-        self.assertNotIn("tt1", movies)
-        self.assertNotIn("tt10", series)
-        self.assertNotIn("tt201", series, "No missing-poster filler cards")
-
-    def test_theme_strengths_come_from_ids_not_titles(self):
-        self.assertEqual(jenny_theme(keywords(33722))["true_crime"], 1.)
-        self.assertEqual(jenny_theme({"genres": [{"id": 80}, {"id": 99}]})["true_crime"], .5)
-        self.assertEqual(jenny_theme(keywords(207046))["murder_mystery"], 1.)
-        self.assertEqual(jenny_theme(keywords(10714))["murder_mystery"], 1.)
-        self.assertEqual(jenny_theme({"genres": [{"id": 9648}]})["murder_mystery"], .5)
-        self.assertEqual(jenny_theme({"genre_ids": [27]})["horror"], 1.)
-        # Film details nest keywords under "keywords", TV details under "results".
-        self.assertEqual(jenny_theme({"keywords": {"keywords": [{"id": 315058}]}})["horror"], 1.)
-        self.assertEqual(jenny_theme(dict(keywords(1), name="True Crime Horror Murder Mystery",
-                                          genres=[{"id": 80}]))["strength"], 0.)
-        self.assertEqual(jenny_theme(dict(keywords(33722), genre_ids=[9648]))["strength"], 1.)
-
-    def test_her_themes_are_boosted_not_required(self):
-        # Identical films except one unknown keyword: 999 on 150, "true crime" on 151.
-        self.api.details[("movie", 150)] = dict(self.api.detail(150), **keywords(2, 999))
-        self.api.details[("movie", 151)] = dict(self.api.detail(151), **keywords(2, 33722))
-        cards = self.run_engine()["diagnostics"]["media"]["movie"]["selected_cards"]
-        ids = [c["id"] for c in cards]
-        self.assertLess(ids.index("tt151"), ids.index("tt150"))
-        by_id = {c["id"]: c for c in cards}
-        self.assertEqual(by_id["tt150"]["profile_score"], by_id["tt151"]["profile_score"])
-        self.assertEqual(by_id["tt150"]["theme"]["strength"], 0.)
-        self.assertAlmostEqual(by_id["tt151"]["suggested_score"] - by_id["tt150"]["suggested_score"], .25)
-
-    def test_series_follow_score_with_no_prefix_and_returners_from_third_place(self):
-        result = self.run_engine()
-        media = result["diagnostics"]["media"]["series"]
-        scores = [c["suggested_score"] for c in media["selected_cards"]]
-        self.assertEqual(scores, sorted(scores, reverse=True))
-        self.assertEqual(media["primary_crime_prefix_count"], 0)
-        metas = self.run_engine(trakt_fetch=lambda path, params: [season(1), season(2, premiered=NOW)])[
-            "catalogues"]["series"]["payload"]["metas"]
-        self.assertEqual(metas[2]["id"], "tt10")
-        self.assertTrue(metas[2]["description"].startswith("Season 2 has started."))
-
-    def test_not_interested_and_upcoming_work_unchanged(self):
-        first = self.ids(self.run_engine(), "movie")[0]
-        result = self.run_engine(dismissed=[{"type": "movie", "movie": {"ids": {"imdb": first, "tmdb": int(first[2:])}}}])
-        self.assertNotIn(first, self.ids(result, "movie"))
-        detail = self.api.details[("tv", 10)]
-        detail["last_episode_to_air"] = {"season_number": 1, "episode_number": 2}
-        detail["next_episode_to_air"] = {"air_date": (NOW + timedelta(days=10)).date().isoformat(),
-                                         "season_number": 2, "episode_number": 1}
-        self.assertEqual(self.ids(self.run_engine(), "upcoming"), ["tt10"])
-
-    def test_profile_defaults_to_ste_and_unknown_names_fail(self):
-        self.assertEqual(EngineConfig().profile, "ste")
-        base = dict(catalogue_limit=10, candidate_enrichment_limit=20, minimum_items=3, max_workers=2)
-        default = generate_catalogues(*self.inputs, FixtureAPI(), now=NOW, config=EngineConfig(**base))
-        explicit = generate_catalogues(*self.inputs, FixtureAPI(), now=NOW, config=EngineConfig(profile="ste", **base))
-        self.assertEqual(default["catalogues"], explicit["catalogues"])
-        self.assertNotEqual(self.run_engine()["catalogues"]["movie"], default["catalogues"]["movie"])
-        with self.assertRaises(ValueError):
-            generate_catalogues(*self.inputs, FixtureAPI(), now=NOW, config=EngineConfig(profile="nobody"))
-
-
 class UntilPlayedContracts(UpcomingContracts):
     """Ste's New & Upcoming: an episode out since the last watch stays until it is played."""
 
@@ -841,11 +729,6 @@ class UntilPlayedContracts(UpcomingContracts):
         out = (NOW - timedelta(days=380)).date()
         self.assertEqual(meta["releaseInfo"], "Out now · S2 E1–2")
         self.assertTrue(meta["description"].startswith(f"S2 E1–2 · out {out:%a} {out.day} {out:%b} {out.year}\n\n"))
-
-    def test_jenny_also_keeps_a_new_episode_until_it_is_played(self):
-        self.watched((1, 1, 60), (1, 2, 50))
-        self.config = EngineConfig(**dict(vars(self.config), profile="jenny"))
-        self.assertEqual(self.out_now({1: [70, 55, 45, 2]}, (1, 4)), [("tt10", "Out now · S1 E3–4")])
 
 
 class WatchlistContracts(unittest.TestCase):
@@ -913,12 +796,6 @@ class WatchlistContracts(unittest.TestCase):
         self.assertEqual(metas[0]["releaseInfo"], "Wed 28 Oct · S4 E1")
         self.assertTrue(metas[0]["description"].startswith("On your watchlist · S4 E1 · Wed 28 Oct · start at S1 E1\n\n"))
 
-    def test_the_jenny_profile_ignores_the_watchlist(self):
-        premiere = {"air_date": (NOW + timedelta(days=10)).date().isoformat(),
-                    "season_number": 1, "episode_number": 1, "name": "Pilot"}
-        self.config = EngineConfig(**dict(vars(self.config), profile="jenny"))
-        self.assertEqual(self.ids(self.run_engine(self.new_show(next_episode_to_air=premiere)), "upcoming"), [])
-
     def test_started_shows_keep_their_usual_upcoming_card(self):
         detail = self.api.details[("tv", 10)]
         detail["last_episode_to_air"] = {"season_number": 1, "episode_number": 2}
@@ -946,9 +823,6 @@ class EvidenceOrderContracts(unittest.TestCase):
         self.assertGreater(watched, WATCHLIST_EVIDENCE)
         self.assertGreater(WATCHLIST_EVIDENCE, rated_only)
         self.assertEqual(rated_only, 0.4)
-
-    def test_jenny_keeps_watchlys_weighting(self):
-        self.assertEqual(self.evidence("jenny", watch_count=0, completion=0.0, rating=10), 2.5)
 
     def test_watchlist_titles_count_as_a_like_that_does_not_fade(self):
         detail = {"keywords": {"results": [{"id": 7, "name": "heist"}]},
@@ -1065,7 +939,6 @@ class ViewingContracts(unittest.TestCase):
         self.assertTrue(all(i["rating"] is None for i in pool))
         self.assertEqual(w._bucket(pool[1]), "loved")
         self.assertEqual(len(PROFILES["ste"].seed_pool(items, "movie")), 4)
-        self.assertEqual(len(PROFILES["jenny"].seed_pool(items, "series")), 4)
 
 
 class TrustedSignalContracts(unittest.TestCase):
@@ -1109,15 +982,6 @@ class TrustedSignalContracts(unittest.TestCase):
         factual = [v for v in series["series_viewing"] if v["imdb_id"] == "tt10"]
         self.assertEqual([(v["pattern"], v["evidence"]) for v in factual], [("factual", 0.)])
         self.assertNotIn("tt10", self.ids(result, "series"))
-
-    def test_the_jenny_profile_ignores_the_loved_list_and_trakt(self):
-        self.config = EngineConfig(**dict(vars(self.config), profile="jenny"))
-        calls = []
-        result = self.run_engine(loved=[{"type": "show", "show": show()}],
-                                 trakt_lookup=lambda path, params: calls.append(path))
-        self.assertEqual(calls, [])
-        self.assertEqual(result["diagnostics"]["media"]["series"]["loved"]["history_titles"], 0)
-        self.assertEqual(result["diagnostics"]["media"]["series"]["series_viewing"], [])
 
     def test_trakt_related_titles_join_the_candidates(self):
         self.api.details[("tv", 500)] = self.api.detail(500, org=True)
@@ -1199,7 +1063,7 @@ class SeriesTasteContracts(unittest.TestCase):
         self.assertEqual(dropped, Counter({"london, england": 1}))
 
     def test_series_may_be_action_war_or_legal_drama_but_not_any_drama(self):
-        ste, jenny = PROFILES["ste"], PROFILES["jenny"]
+        ste = PROFILES["ste"]
         action = {"genres": [{"id": 10759}], "keywords": {"results": []}}
         legal = {"genres": [{"id": 18}], "keywords": {"results": [{"id": 9, "name": "law firm"}]}}
         plain = {"genres": [{"id": 18}], "keywords": {"results": [{"id": 8, "name": "hospital"}]}}
@@ -1207,7 +1071,6 @@ class SeriesTasteContracts(unittest.TestCase):
         self.assertTrue(ste.final_gate(legal, "series"))
         self.assertFalse(ste.final_gate(plain, "series"))
         self.assertTrue(ste.final_gate(plain, "movie"))
-        self.assertTrue(jenny.final_gate(plain, "series"))
         self.assertIn(10768, ste.policy("series").required_any_genres)
 
     def test_loved_shows_seed_a_legal_drama_and_vote_for_it(self):
@@ -1303,13 +1166,6 @@ class SeriesTasteContracts(unittest.TestCase):
         self.assertAlmostEqual(lasting["keywords"][7], -.2 * .7)
         self.assertGreater(faded["keywords"][7], lasting["keywords"][7])
 
-    def test_the_jenny_profile_keeps_her_series_taste(self):
-        self.show_detail(600, [10768], [(80, "military")])
-        self.config = EngineConfig(**dict(vars(self.config), profile="jenny"))
-        result = self.run_engine(loved=self.loved(600))
-        self.assertEqual(result["diagnostics"]["media"]["series"]["loved_seeds"]["titles"], [])
-        self.assertEqual(result["diagnostics"]["place_keywords_dropped"], [])
-
 
 class RottenTomatoesContracts(unittest.TestCase):
     """High Tomatometer and Popcornmeter scores lift a title; a missing score is neutral."""
@@ -1401,12 +1257,6 @@ class RottenTomatoesContracts(unittest.TestCase):
         dropped = result["diagnostics"]["media"]["movie"]["loved_seeds"]["rt_floor_dropped"]
         self.assertEqual([(d["tomatometer"], d["popcornmeter"]) for d in dropped], [(95., 60.)])
 
-    def test_the_jenny_profile_never_looks_up_rotten_tomatoes(self):
-        self.config = EngineConfig(**dict(vars(self.config), profile="jenny"))
-        calls = []
-        self.run_engine(rt_lookup=lambda *a: calls.append(a))
-        self.assertEqual(calls, [])
-
 
 class AcclaimedFilmContracts(unittest.TestCase):
     """Ste's films: another genre joins only with both Rotten Tomatoes scores at 80 or more."""
@@ -1473,11 +1323,6 @@ class AcclaimedFilmContracts(unittest.TestCase):
         core = [i for i in self.films(result) if i != "tt712"]
         self.assertEqual(core, self.films(run({})), "The wider queries never change the core films")
 
-    def test_jenny_has_no_acclaimed_path(self):
-        self.config = EngineConfig(**dict(vars(self.config), profile="jenny"))
-        report = self.run_engine({"tt710": {"tomatometer": 85., "popcornmeter": 90.}})["diagnostics"]["media"]["movie"]["acclaimed"]
-        self.assertEqual(report["enriched_count"], 0)
-
 
 class FilmAgeContracts(unittest.TestCase):
     FILM = {"release_date": "1999-12-31", "genre_ids": [80], "original_language": "en",
@@ -1506,10 +1351,8 @@ class FilmAgeContracts(unittest.TestCase):
             ste.film_required_genres, ste.film_excluded_genres = original, None
         self.assertFalse(w.passes_filters(horror, PROFILES["ste"].policy("movie"), NOW))
 
-    def test_series_and_jenny_keep_their_floors(self):
+    def test_series_keep_no_year_floor(self):
         self.assertIsNone(PROFILES["ste"].policy("series").year_min)
-        self.assertIsNone(PROFILES["jenny"].policy("movie").year_min)
-        self.assertIsNone(PROFILES["jenny"].policy("series").year_min)
 
 
 class RawWithoutSpoken(FixtureAPI):
@@ -1555,8 +1398,8 @@ class SpokenLanguageContracts(unittest.TestCase):
         lookup.calls = calls
         return lookup
 
-    def test_suspects_leave_both_viewers_rows_unless_trakt_says_english(self):
-        for profile in ("ste", "jenny"):
+    def test_suspects_leave_the_rows_unless_trakt_says_english(self):
+        for profile in ("ste",):
             with self.subTest(profile=profile):
                 before = self.rows(RawWithoutSpoken(), profile, self.trakt({}))
                 api, picks = RawWithoutSpoken(), {}
@@ -1579,7 +1422,7 @@ class SpokenLanguageContracts(unittest.TestCase):
                                  "only suspects cost a Trakt request")
 
     def test_without_a_trakt_answer_the_tmdb_evidence_stands(self):
-        for profile in ("ste", "jenny"):
+        for profile in ("ste",):
             with self.subTest(profile=profile):
                 suspect = self.rows(RawWithoutSpoken(), profile)["series"][0]
                 api = RawWithoutSpoken()

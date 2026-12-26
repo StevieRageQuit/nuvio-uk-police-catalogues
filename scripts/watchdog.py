@@ -30,7 +30,7 @@ import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 WORKFLOWS = ROOT / ".github" / "workflows"
-WATCHED = ("daily-refresh.yml", "trakt-suggested-refresh.yml", "trakt-suggested-refresh-jenny.yml")
+WATCHED = ("daily-refresh.yml", "trakt-suggested-refresh.yml")
 BRANCH = "main"
 GRACE = dt.timedelta(minutes=25)
 OVERDUE_MARGIN = dt.timedelta(hours=3)
@@ -46,8 +46,7 @@ API_ERRORS = NETWORK_ERRORS + (ValueError, KeyError, TypeError)
 # Each refresh commits under its own message when its output changed; the police refresh
 # always does (its status file records the run time). A matching commit is proof of a success.
 COMMIT_MESSAGES = {"daily-refresh.yml": "Daily UK police catalogue refresh",
-                   "trakt-suggested-refresh.yml": "Refresh Trakt Suggested catalogues",
-                   "trakt-suggested-refresh-jenny.yml": "Refresh Jenny's Trakt Suggested catalogues"}
+                   "trakt-suggested-refresh.yml": "Refresh Trakt Suggested catalogues"}
 STATUS = ROOT / "docs" / "status.json"
 HEALTH_TITLE = ISSUE_PREFIX + "police catalogue health"
 # Closed by a person, these stay closed while nothing changes: reopening them hourly helps nobody.

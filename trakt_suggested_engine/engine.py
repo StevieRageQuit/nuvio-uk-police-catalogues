@@ -13,9 +13,7 @@ title-blind release-recency term.
 
 The viewer-specific parts (gates, For You queries, theme weighting and series
 mix) form a taste profile chosen by EngineConfig.profile. "ste" is the
-default and reproduces the behaviour above exactly. "jenny" uses her own For
-You queries, broader gates and a boost for true crime, murder mystery and
-horror in place of the organised-crime priority.
+default and reproduces the behaviour above exactly.
 
 No title or title ID is pinned, blocked or treated as a special case. No account
 data, keys, files or network are read or written by this module. The caller owns
@@ -99,42 +97,6 @@ def for_you_queries(kind: str, now: datetime, pages: int) -> list[dict]:
     else:
         raise ValueError("kind must be movie or series")
     return [dict(base, page=page) for page in range(1, max(0, pages) + 1)]
-
-
-def jenny_for_you_queries(kind: str, now: datetime, pages: int) -> list[dict]:
-    """TMDB Discover parameters behind Jenny's For You rows, one dict per query page.
-
-    Her For You rows merge three TMDB Discover+ catalogues per type (Jenny
-    Catalogue Extras): "True Crime", "Murder Mysteries" and "Horror". They are
-    translated as Discover+ discover() does: genres join with '|' (its default
-    'any' mode), keywords with '|', releasedOnly as for Ste's queries.
-    imdbOnly needs no parameter: every card already requires an IMDb ID. TMDB
-    TV has no horror genre, so that row uses keyword 315058 "horror". Ste asked
-    for his language preference, so each query also keeps English originals
-    (with_original_language=en, as his For You rows do); her Discover+ rows
-    themselves have no language filter.
-    """
-    today = now.date().isoformat()
-    if kind == "movie":
-        base = {"sort_by": "primary_release_date.desc", "include_adult": "false",
-                "include_video": "false", "with_original_language": "en",
-                "include_image_language": "en-GB,null",
-                "with_release_type": "4", "primary_release_date.lte": today}
-        rows = ({"vote_count.gte": 30, "vote_average.gte": 6.5, "with_keywords": "33722"},
-                {"vote_count.gte": 30, "vote_average.gte": 6.5, "with_genres": "9648|80",
-                 "with_keywords": "207046|10714"},
-                {"vote_count.gte": 50, "vote_average.gte": 6, "with_genres": "27"})
-    elif kind == "series":
-        base = {"sort_by": "first_air_date.desc", "include_adult": "false",
-                "with_original_language": "en", "include_image_language": "en-GB,null",
-                "with_status": "0|3|4|5", "first_air_date.lte": today}
-        rows = ({"vote_count.gte": 20, "vote_average.gte": 7, "with_keywords": "33722"},
-                {"vote_count.gte": 20, "vote_average.gte": 7, "with_genres": "9648|80",
-                 "with_keywords": "207046|10714"},
-                {"vote_count.gte": 20, "vote_average.gte": 6.5, "with_keywords": "315058"})
-    else:
-        raise ValueError("kind must be movie or series")
-    return [dict(base, **row, page=page) for row in rows for page in range(1, max(0, pages) + 1)]
 
 
 def freshness(release: Any, now: datetime, half_life_days: float) -> float:
@@ -936,47 +898,6 @@ def rank_and_mix_series(cards: Sequence[Mapping], *, limit: int) -> list[dict]:
     return result
 
 
-# Jenny's theme IDs, from her For You catalogues.
-JENNY_TRUE_CRIME_KEYWORD = 33722            # "true crime"
-JENNY_MURDER_KEYWORDS = frozenset({207046, 10714})  # "murder mystery", "serial killer"
-JENNY_HORROR_KEYWORD = 315058               # "horror"; TMDB TV has no horror genre
-
-
-def jenny_policy(kind: str) -> w.FilterPolicy:
-    """Jenny's gates: her For You quality floors and Ste's English-original rule.
-
-    No genre whitelist. Horror, documentary, fantasy and sci-fi stay eligible:
-    TMDB also files horror films under fantasy or sci-fi, and TV horror under
-    Sci-Fi & Fantasy. Animation, family, kids, news, reality, soap and talk
-    stay out. Like ste_policy, 'en' means the ORIGINAL language.
-    """
-    if kind not in ("movie", "series"):
-        raise ValueError("kind must be movie or series")
-    movie = kind == "movie"
-    return w.FilterPolicy(
-        year_min=None, discovery_style=None,
-        excluded_genres=(16, 10751) if movie else (16, 10751, 10762, 10763, 10764, 10766, 10767),
-        original_language="en", min_rating=6.0 if movie else 6.5, min_votes=30 if movie else 20,
-        released_only=True,
-    )
-
-
-def jenny_theme(detail: Mapping) -> dict[str, float]:
-    """Title-blind true crime, murder mystery and horror strengths from TMDB IDs.
-
-    A theme's own keyword (or the horror genre) counts 1. A genre-only hint
-    counts .5: a crime documentary for true crime, the mystery genre for murder
-    mystery. Raw discover rows carry genres but no keywords, so they only ever
-    show the genre part.
-    """
-    keywords, genres = set(w._keywords(detail, profile=True)), set(w._genres(detail))
-    true_crime = 1. if JENNY_TRUE_CRIME_KEYWORD in keywords else .5 if {80, 99} <= genres else 0.
-    murder_mystery = 1. if keywords & JENNY_MURDER_KEYWORDS else .5 if 9648 in genres else 0.
-    horror = 1. if 27 in genres or JENNY_HORROR_KEYWORD in keywords else 0.
-    return {"true_crime": true_crime, "murder_mystery": murder_mystery, "horror": horror,
-            "strength": max(true_crime, murder_mystery, horror)}
-
-
 class SteProfile:
     """Ste's gates, "For Ste" queries and organised-crime weighting (the default).
 
@@ -1159,67 +1080,7 @@ class SteProfile:
         return rank_and_mix_series(cards, limit=limit), _primary_prefix_count(cards)
 
 
-class JennyProfile(SteProfile):
-    """Jenny's broad gates and For You queries, with her three themes boosted.
-
-    Anything her history points to can appear. A true crime, murder mystery or
-    horror title gains up to theme_weight; there is no prefix or forced mix.
-    """
-
-    name = "jenny"
-    # Watchlist rules were asked for on Ste's rows only, and so was taste without rating.
-    # New & Upcoming keeps a new episode until it is played, as Ste's does (Jenny, 29 October 2026).
-    uses_watchlist = False
-    out_now_until_played = True
-    series_viewing = False
-    binge_bonus = 0.
-    uses_loved_list = False
-    trakt_related_limit = 0
-    trakt_rating_minimum = None
-    wider_series_gate = False
-    drop_place_keywords = False
-    lasting_not_interested = False
-    loved_seed_kinds = frozenset()
-    loved_vote_weight = 0.
-    loved_vote_cap = 0
-    loved_only_min_votes = 0
-    rt_single_vote_kinds = frozenset()
-    acclaimed_kinds = frozenset()
-    rt_kinds = frozenset()
-    themed_kinds = frozenset({"series", "movie"})
-    themed_source = "themed_history_recommendation"
-    # Share of a card's score from her themes; the rest is history similarity.
-    theme_weight = .25
-
-    def policy(self, kind: str) -> w.FilterPolicy:
-        return jenny_policy(kind)
-
-    def for_you_queries(self, kind: str, now: datetime, pages: int) -> list[dict]:
-        return jenny_for_you_queries(kind, now, pages)
-
-    def theme(self, detail: Mapping) -> dict:
-        return jenny_theme(detail)
-
-    def seed_strength(self, theme: Mapping) -> float | None:
-        return theme["strength"] or None
-
-    # Jenny keeps Watchly's own weighting, where ratings count most.
-    evidence = staticmethod(w.evidence_weight)
-
-    def raw_bonus(self, theme: Mapping, kind: str) -> float:
-        return self.theme_weight * theme["strength"]
-
-    def score(self, normalised: float, theme: Mapping, kind: str) -> float:
-        return (1 - self.theme_weight) * normalised + self.theme_weight * theme["strength"]
-
-    def returner_bonus(self, theme: Mapping) -> float:
-        return self.theme_weight * theme["strength"]
-
-    def order_series(self, cards: Sequence[Mapping], limit: int) -> tuple[list[dict], int]:
-        return sorted((dict(c) for c in cards), key=lambda c: (-c["suggested_score"], c["id"]))[:limit], 0
-
-
-PROFILES = {profile.name: profile for profile in (SteProfile(), JennyProfile())}
+PROFILES = {profile.name: profile for profile in (SteProfile(),)}
 
 
 def _canonical_detail(raw: Mapping, detail: Mapping) -> dict:

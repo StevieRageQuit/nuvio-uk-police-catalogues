@@ -91,7 +91,6 @@ the basis. This generator deliberately makes the following custom adaptations:
   - A/B on the 3 November snapshots, with the Rotten Tomatoes boost off on
     both sides:
     - Ste's series: "El final del paraíso" out, The Continental in.
-    - Jenny's series: "El extraño retorno de Diana Salazar" out, The Institute in.
     - Every other row unchanged; Resident Evil stays.
 - Actual Trakt watched IDs determine suppression. Ratings inform the profile
   but do not silently mark a rated-only title watched.
@@ -193,8 +192,7 @@ like the Not Interested list.
 - **Evidence order (Ste's profile):** watched counts most (films 1.0, 2.5
   rewatched, whatever the rating; series by viewing pattern, see "Taste without
   rating"), then the watchlist, then titles rated but not watched (0.4 loved,
-  0.3 liked, 0.2 otherwise). A title on the Loved list outranks them all. Jenny
-  keeps Watchly's weights, where ratings count most.
+  0.3 liked, 0.2 otherwise). A title on the Loved list outranks them all.
 - **New & Upcoming:** for watchlisted shows the viewer hasn't started, a season
   premiere joins the row: dated within `upcoming_horizon_days`, or out in the
   last `out_now_days`. Mid-season episodes are left out, since an unstarted show
@@ -203,8 +201,7 @@ like the Not Interested list.
 ## Taste without rating (Ste, since 27 October 2026)
 
 Ste rarely rates on Trakt, so his profile reads taste from what he already does.
-Each part is a `SteProfile` attribute; `JennyProfile` turns every one off, so her
-rows are unchanged.
+Each part is a `SteProfile` attribute.
 
 **Series viewing patterns** (`series_viewing`). Trakt's show `plays` count every
 episode play, so before this almost every show (39 of 47) counted as rewatched
@@ -270,7 +267,7 @@ Designated Survivor, SEAL Team and Jack Ryan. All four lack TMDB's Crime and
 Mystery genres. Today's ranking stays as it was: the organised-crime weighting
 (65/25/8/2), the British/Irish lead places, the 2:1 gangster mix and the
 organised-crime seed pages. On top of it come four changes, each a `SteProfile`
-attribute. Jenny's profile has none of them.
+attribute.
 
 - **Wider series** (`wider_series_gate`). A series may also be Action & Adventure or War & Politics. A drama with none of the core genres qualifies only as a legal drama, which needs keywords such as lawyer, courtroom, law firm or prosecutor. Before enrichment such a drama needs a Loved-seed or Trakt related source, so it never takes a history candidate's slot.
 - **No place keywords** (`drop_place_keywords`). Keywords that only say where a story is set, such as "los angeles, california", "new york city" or "london, england", leave every TMDB detail before the profile, scoring or Not Interested see it. The rule is "place, region" or a short list of countries, regions and cities. Diagnostics: `place_keywords_dropped`.
@@ -297,7 +294,7 @@ The keyword-closeness code was removed. MINDHUNTER and Mare of Easttown, at the 
 Ste's film row had none of the films he named as liked: war films, action
 films such as Nobody and Top Gun: Maverick, and Django Unchained, The Martian
 and The Odyssey. The crime, thriller or mystery rule kept them all out. Each
-change below is a `SteProfile` attribute; Jenny's profile has none of them.
+change below is a `SteProfile` attribute.
 
 - **Core genres** (`film_required_genres`): crime, thriller, mystery, action or war (80, 53, 9648, 28, 10752). Horror, fantasy, science fiction, animation and family stay excluded from the core.
 - **Loved seeds and votes** (`loved_seed_kinds`): Loved films seed and vote for films exactly as Loved shows do for series.
@@ -337,7 +334,7 @@ lower-scored gangster titles), gain up to
 and up to `rt_audience_weight` (0.10). Each scales linearly from `rt_floor`
 (70, nothing) to 100 (all), so the bonus is +0.20 at most. A missing score,
 or a lookup that fails, adds nothing. Returning-season picks are not looked
-up. Ste's series and films both use it (`rt_kinds`); Jenny's never do.
+up. Ste's series and films both use it (`rt_kinds`).
 Diagnostics: `rotten_tomatoes`.
 
 The preview of 27 October 2026, against Ste's live rows:
@@ -348,33 +345,25 @@ The preview of 27 October 2026, against Ste's live rows:
 - **Films:** the same 50, reordered.
 - **New & Upcoming:** unchanged.
 
-## Taste profiles (Ste and Jenny)
+## Taste profile
 
 Everything above that names Ste's taste is the `"ste"` profile, the default:
 `ste_policy()` gates, the two "For Ste" queries, organised-crime theme signals,
-the British/Irish prefix and the 2:1 mix. `EngineConfig(profile="jenny")`
-swaps in a second viewer's profile. All of the rest is shared: Watchly history
+the British/Irish prefix and the 2:1 mix. The rest is general: Watchly history
 weighting, watched and Not Interested suppression, the mild dislike, recency,
 returning seasons, New & Upcoming, poster and IMDb rules, and pagination.
 
-| | `ste` (default) | `jenny` |
-| --- | --- | --- |
-| Gates | English originals; films must be crime/thriller/mystery, no horror, released 2000 or later (since 24 October 2026); series crime/mystery, no documentary; at least 7/10 with 100 (films) or 30 (series) votes | English originals, as Ste's; no genre whitelist; no animation or family (films), nor animation, family, kids, news, reality, soap or talk (series); at least 6.0/10 and 30 votes (films), 6.5/10 and 20 votes (series), her For You floors |
-| For You queries | 2 "For Ste" queries (`for_you_queries`) | Her 6 Discover+ catalogues (`jenny_for_you_queries`): True Crime (keyword 33722), Murder Mysteries (keywords 207046 or 10714 with genre 9648 or 80) and Horror (genre 27 for films, keyword 315058 for TV), with her own rating and vote floors, plus `with_original_language=en` |
-| Theme | Organised crime, investigation, British/Irish (`thematic_signals`) | True crime, murder mystery, horror from TMDB IDs (`jenny_theme`): a theme keyword or the horror genre counts 1, a crime documentary or the mystery genre counts 0.5 |
-| Score | Series 65/25/8/2 (above); films history only | Both types: 75% history similarity plus 25% theme strength. A themed title is boosted, an unthemed one still qualifies |
-| Order | British/Irish prefix, then 2:1 mix | Score order, with no prefix. Returning seasons from 3rd place, every 4th |
-| Themed seeds | Series: up to 4 organised-crime history titles with extra pages | Films and series: up to 4 themed history titles with extra pages |
-| Taste without rating | Series viewing patterns, binge bonus, Loved list, Trakt related titles, Trakt 7.0 floor | None: Watchly's weights, no Trakt lookups |
-| Series from the Loved list | Wider series, no place keywords, lasting Not Interested, Loved seeds and votes | None |
-| Rotten Tomatoes | Up to +0.10 critics and +0.10 audience, series and films | None |
-
-Jenny's queries reproduce `tmdb-catalogues-jenny.json` as Discover+
-`discover()` translates it: genres and keywords join with `|` (its default
-`any` mode). `imdbOnly` needs no parameter, because every card needs an IMDb ID.
-At Ste's request (24 October 2026) she has his language preference. Each query
-adds `with_original_language=en`, which her Discover+ rows don't have, and the
-gate keeps English originals only.
+| | `ste` (default) |
+| --- | --- |
+| Gates | English originals; films must be crime/thriller/mystery, no horror, released 2000 or later (since 24 October 2026); series crime/mystery, no documentary; at least 7/10 with 100 (films) or 30 (series) votes |
+| For You queries | 2 "For Ste" queries (`for_you_queries`) |
+| Theme | Organised crime, investigation, British/Irish (`thematic_signals`) |
+| Score | Series 65/25/8/2 (above); films history only |
+| Order | British/Irish prefix, then 2:1 mix |
+| Themed seeds | Series: up to 4 organised-crime history titles with extra pages |
+| Taste without rating | Series viewing patterns, binge bonus, Loved list, Trakt related titles, Trakt 7.0 floor |
+| Series from the Loved list | Wider series, no place keywords, lasting Not Interested, Loved seeds and votes |
+| Rotten Tomatoes | Up to +0.10 critics and +0.10 audience, series and films |
 
 The A/B on 24 October 2026 used Ste's live snapshots: 85 films, 45 shows, 864
 episode plays and 24 Not Interested items, with one shared TMDB cache. The new
@@ -440,7 +429,7 @@ whose next episode has a confirmed date within `upcoming_horizon_days`
   up. An unwatched episode older than the window, or none watched, leaves the
   show out. Cards read `Out now · S6 E6`, or `Out now · S2 E1–8` for a season
   dropped at once; descriptions add the episode name and `out <day>`.
-- **Until played (Ste and Jenny, since 28 and 29 October 2026, `out_now_until_played`).** Their rows have no 30-day limit.
+- **Until played (Ste, since 28 October 2026, `out_now_until_played`).** The row has no 30-day limit.
   - **Stays:** an aired episode after the latest one he watched stays if it aired after that watch (a new episode, or a new season after finishing one), or if it starts a later season none of which is watched. It stays until he plays it. `waiting_episodes` does this from the same Trakt seasons call, after a cheap TMDB check that the latest aired episode is past his latest watched.
   - **Leaves:** a show he is partway through, whose later episodes were already out when he last watched, is left to Continue Watching.
   - **Card text:** an old release names its year in the description (`out Thu 8 May 2025`), never in the card line.
@@ -506,12 +495,4 @@ episode entries) vanish, a show never hides a film with the same TMDB number,
 an empty list changes nothing, and a listed show gets no returning season. Every
 end-to-end contract is re-run with For You rows present. The Upcoming tests check
 caught-up-only selection, the 90-day horizon, ended shows, Not Interested,
-suggestion filters not applying, soonest-first order and an empty row. The Jenny
-profile tests check:
-- her six exact Discover parameters, and that Ste's query is never sent;
-- her gates: horror, documentary series and her rating floors in; non-English originals, animation and adult titles out;
-- that theme strengths come from IDs, not titles;
-- the 0.25 theme boost, with unthemed titles still eligible;
-- score order with no prefix, and returning seasons from 3rd place;
-- unchanged Not Interested and upcoming behaviour;
-- that the default profile is `ste` and unknown names fail.
+suggestion filters not applying, soonest-first order and an empty row.
