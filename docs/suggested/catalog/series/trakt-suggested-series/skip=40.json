@@ -186,20 +186,6 @@
       "imdb_id": "tt5348176"
     },
     {
-      "id": "tt14269590",
-      "type": "series",
-      "name": "Poker Face",
-      "poster": "https://image.tmdb.org/t/p/w500/8Xm5dyMQC9whMJKnGdFugUAW73C.jpg",
-      "posterShape": "poster",
-      "description": "Follow Charlie Cale, a woman with an extraordinary ability to tell when someone is lying, as she hits the road and, at every stop, encounters a new cast of characters and crimes she can't help but solve.",
-      "genres": [
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt14269590"
-    },
-    {
       "id": "tt7335184",
       "type": "series",
       "name": "You",
@@ -213,6 +199,20 @@
       ],
       "releaseInfo": "2018",
       "imdb_id": "tt7335184"
+    },
+    {
+      "id": "tt14269590",
+      "type": "series",
+      "name": "Poker Face",
+      "poster": "https://image.tmdb.org/t/p/w500/8Xm5dyMQC9whMJKnGdFugUAW73C.jpg",
+      "posterShape": "poster",
+      "description": "Follow Charlie Cale, a woman with an extraordinary ability to tell when someone is lying, as she hits the road and, at every stop, encounters a new cast of characters and crimes she can't help but solve.",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2023",
+      "imdb_id": "tt14269590"
     },
     {
       "id": "tt31512256",
@@ -230,20 +230,6 @@
       "imdb_id": "tt31512256"
     },
     {
-      "id": "tt9698480",
-      "type": "series",
-      "name": "The Stranger",
-      "poster": "https://image.tmdb.org/t/p/w500/qKtjZ6f8ip6M7pYiDcVs0QXUAly.jpg",
-      "posterShape": "poster",
-      "description": "When a stranger makes a shocking claim about his wife, Adam Price's life upends as he becomes entangled in a web of secrets.",
-      "genres": [
-        "Mystery",
-        "Crime"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt9698480"
-    },
-    {
       "id": "tt6794990",
       "type": "series",
       "name": "Absentia",
@@ -257,6 +243,20 @@
       ],
       "releaseInfo": "2017",
       "imdb_id": "tt6794990"
+    },
+    {
+      "id": "tt9698480",
+      "type": "series",
+      "name": "The Stranger",
+      "poster": "https://image.tmdb.org/t/p/w500/qKtjZ6f8ip6M7pYiDcVs0QXUAly.jpg",
+      "posterShape": "poster",
+      "description": "When a stranger makes a shocking claim about his wife, Adam Price's life upends as he becomes entangled in a web of secrets.",
+      "genres": [
+        "Mystery",
+        "Crime"
+      ],
+      "releaseInfo": "2020",
+      "imdb_id": "tt9698480"
     },
     {
       "id": "tt35707374",
