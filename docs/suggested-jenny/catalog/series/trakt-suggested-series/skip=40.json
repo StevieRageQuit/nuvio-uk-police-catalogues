@@ -30,6 +30,19 @@
       "imdb_id": "tt11656892"
     },
     {
+      "id": "tt23330464",
+      "type": "series",
+      "name": "Stolen Youth: Inside the Cult at Sarah Lawrence",
+      "poster": "https://image.tmdb.org/t/p/w500/r00i76ZaQ0NtwK2mkpVLkT6skkg.jpg",
+      "posterShape": "poster",
+      "description": "A group of bright Sarah Lawrence College students fall under the dark influence of a friend's father, Larry Ray. With unprecedented access to the survivors who lived with Ray, the series follows the cult from its origins through its still-unfolding aftermath.",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2023",
+      "imdb_id": "tt23330464"
+    },
+    {
       "id": "tt8354062",
       "type": "series",
       "name": "One of Us Is Lying",
@@ -42,19 +55,6 @@
       ],
       "releaseInfo": "2021",
       "imdb_id": "tt8354062"
-    },
-    {
-      "id": "tt23330464",
-      "type": "series",
-      "name": "Stolen Youth: Inside the Cult at Sarah Lawrence",
-      "poster": "https://image.tmdb.org/t/p/w500/r00i76ZaQ0NtwK2mkpVLkT6skkg.jpg",
-      "posterShape": "poster",
-      "description": "A group of bright Sarah Lawrence College students fall under the dark influence of a friend's father, Larry Ray. With unprecedented access to the survivors who lived with Ray, the series follows the cult from its origins through its still-unfolding aftermath.",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt23330464"
     },
     {
       "id": "tt21315194",
@@ -70,19 +70,17 @@
       "imdb_id": "tt21315194"
     },
     {
-      "id": "tt8415836",
+      "id": "tt18970124",
       "type": "series",
-      "name": "Guillermo del Toro's Cabinet of Curiosities",
-      "poster": "https://image.tmdb.org/t/p/w500/a91e9hpWwfCqxJI4xM9Q2RhuxgI.jpg",
+      "name": "Conversations with a Killer: The John Wayne Gacy Tapes",
+      "poster": "https://image.tmdb.org/t/p/w500/dSwfINzvtVJZYy1L7fsrRfOetAm.jpg",
       "posterShape": "poster",
-      "description": "Bizarre nightmares unfold in eight tales of terror in this visually stunning, spine-tingling horror collection curated by Guillermo del Toro.",
+      "description": "He dined with the powerful. He preyed on the vulnerable. Beneath a smiling exterior was the horrifying darkness of a sadistic serial killer.",
       "genres": [
-        "Drama",
-        "Mystery",
-        "Sci-Fi & Fantasy"
+        "Documentary"
       ],
       "releaseInfo": "2022",
-      "imdb_id": "tt8415836"
+      "imdb_id": "tt18970124"
     },
     {
       "id": "tt11540908",
@@ -100,17 +98,19 @@
       "imdb_id": "tt11540908"
     },
     {
-      "id": "tt18970124",
+      "id": "tt8415836",
       "type": "series",
-      "name": "Conversations with a Killer: The John Wayne Gacy Tapes",
-      "poster": "https://image.tmdb.org/t/p/w500/dSwfINzvtVJZYy1L7fsrRfOetAm.jpg",
+      "name": "Guillermo del Toro's Cabinet of Curiosities",
+      "poster": "https://image.tmdb.org/t/p/w500/a91e9hpWwfCqxJI4xM9Q2RhuxgI.jpg",
       "posterShape": "poster",
-      "description": "He dined with the powerful. He preyed on the vulnerable. Beneath a smiling exterior was the horrifying darkness of a sadistic serial killer.",
+      "description": "Bizarre nightmares unfold in eight tales of terror in this visually stunning, spine-tingling horror collection curated by Guillermo del Toro.",
       "genres": [
-        "Documentary"
+        "Drama",
+        "Mystery",
+        "Sci-Fi & Fantasy"
       ],
       "releaseInfo": "2022",
-      "imdb_id": "tt18970124"
+      "imdb_id": "tt8415836"
     },
     {
       "id": "tt9859436",
@@ -254,6 +254,21 @@
       "imdb_id": "tt11141900"
     },
     {
+      "id": "tt13651632",
+      "type": "series",
+      "name": "Night Stalker: The Hunt for a Serial Killer",
+      "poster": "https://image.tmdb.org/t/p/w500/fOX6cKsDSCRKrDCk4vWFv2MgzM3.jpg",
+      "posterShape": "poster",
+      "description": "Beneath the sunlit glamour of 1985 L.A. lurks a relentlessly evil serial killer. In this true-crime story, two detectives won't rest until they catch him.",
+      "genres": [
+        "Documentary",
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt13651632"
+    },
+    {
       "id": "tt11041332",
       "type": "series",
       "name": "Yellowjackets",
@@ -266,21 +281,6 @@
       ],
       "releaseInfo": "2021",
       "imdb_id": "tt11041332"
-    },
-    {
-      "id": "tt13365348",
-      "type": "series",
-      "name": "Archive 81",
-      "poster": "https://image.tmdb.org/t/p/w500/l1jeSEm6a88GFcLzlHQr60D0dOi.jpg",
-      "posterShape": "poster",
-      "description": "An archivist takes a job restoring damaged videotapes and gets pulled into the vortex of a mystery involving the missing director and a demonic cult.",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Sci-Fi & Fantasy"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt13365348"
     }
   ]
 }

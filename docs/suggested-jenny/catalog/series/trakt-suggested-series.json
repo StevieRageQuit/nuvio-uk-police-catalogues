@@ -226,20 +226,6 @@
       "imdb_id": "tt11600174"
     },
     {
-      "id": "tt10574558",
-      "type": "series",
-      "name": "Midnight Mass",
-      "poster": "https://image.tmdb.org/t/p/w500/iYoMZYVD775MtBYJfv6OGY1FsnL.jpg",
-      "posterShape": "poster",
-      "description": "The arrival of a charismatic young priest brings glorious miracles, ominous mysteries and renewed religious fervor to a dying town desperate to believe.",
-      "genres": [
-        "Mystery",
-        "Drama"
-      ],
-      "releaseInfo": "2021",
-      "imdb_id": "tt10574558"
-    },
-    {
       "id": "tt32252772",
       "type": "series",
       "name": "Dexter: Original Sin",
@@ -268,6 +254,20 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt37439438"
+    },
+    {
+      "id": "tt10574558",
+      "type": "series",
+      "name": "Midnight Mass",
+      "poster": "https://image.tmdb.org/t/p/w500/iYoMZYVD775MtBYJfv6OGY1FsnL.jpg",
+      "posterShape": "poster",
+      "description": "The arrival of a charismatic young priest brings glorious miracles, ominous mysteries and renewed religious fervor to a dying town desperate to believe.",
+      "genres": [
+        "Mystery",
+        "Drama"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt10574558"
     },
     {
       "id": "tt15567174",
