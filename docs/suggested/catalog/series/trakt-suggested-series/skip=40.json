@@ -57,21 +57,6 @@
       "imdb_id": "tt5853176"
     },
     {
-      "id": "tt6486762",
-      "type": "series",
-      "name": "The Continental: From the World of John Wick",
-      "poster": "https://image.tmdb.org/t/p/w500/2urdwqEL9FRkGMKAkhfvWTALG00.jpg",
-      "posterShape": "poster",
-      "description": "The origin behind the iconic hotel-for-assassins through the eyes and actions of a young Winston Scott, as he's dragged into the Hell-scape of 1970's New York City to face a past he thought he'd left behind. Winston charts a deadly course through the hotel's mysterious underworld in a harrowing attempt to seize the hotel where he will eventually take his future throne.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Action & Adventure"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt6486762"
-    },
-    {
       "id": "tt1442065",
       "type": "series",
       "name": "Rookie Blue",
@@ -84,6 +69,20 @@
       ],
       "releaseInfo": "2010",
       "imdb_id": "tt1442065"
+    },
+    {
+      "id": "tt29921437",
+      "type": "series",
+      "name": "Spartacus: House of Ashur",
+      "poster": "https://image.tmdb.org/t/p/w500/vNByuzy60v31nmUVPMA8oAtneUK.jpg",
+      "posterShape": "poster",
+      "description": "In a world where he survived the events of Spartacus, Ashur clawed his way to power, owning the same ludus that once owned him. Allying with a fierce gladiatrix, Ashur ignites a new kind of spectacle that offends the elite.",
+      "genres": [
+        "Drama",
+        "Action & Adventure"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt29921437"
     },
     {
       "id": "tt10327830",

@@ -228,6 +228,21 @@
       "imdb_id": "tt10732104"
     },
     {
+      "id": "tt18923754",
+      "type": "series",
+      "name": "Daredevil: Born Again",
+      "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
+      "posterShape": "poster",
+      "description": "Matt Murdock, a blind lawyer with heightened abilities, is fighting for justice through his bustling law firm, while former mob boss Wilson Fisk pursues his own political endeavors in New York. When their past identities begin to emerge, both men find themselves on an inevitable collision course.",
+      "genres": [
+        "Drama",
+        "Action & Adventure",
+        "Crime"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt18923754"
+    },
+    {
       "id": "tt5071412",
       "type": "series",
       "name": "Ozark",
@@ -240,20 +255,6 @@
       ],
       "releaseInfo": "2017",
       "imdb_id": "tt5071412"
-    },
-    {
-      "id": "tt6439752",
-      "type": "series",
-      "name": "Snowfall",
-      "poster": "https://image.tmdb.org/t/p/w500/y7ntzl7msiaS6o7dvDbNG7XFYcR.jpg",
-      "posterShape": "poster",
-      "description": "Los Angeles. 1983. A storm is coming and its name is crack. Set against the infancy of the crack cocaine epidemic and its ultimate radical impact on the culture as we know it, the story follows numerous characters on a violent collision course.",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt6439752"
     },
     {
       "id": "tt0306414",
@@ -270,19 +271,18 @@
       "imdb_id": "tt0306414"
     },
     {
-      "id": "tt18923754",
+      "id": "tt6439752",
       "type": "series",
-      "name": "Daredevil: Born Again",
-      "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
+      "name": "Snowfall",
+      "poster": "https://image.tmdb.org/t/p/w500/y7ntzl7msiaS6o7dvDbNG7XFYcR.jpg",
       "posterShape": "poster",
-      "description": "Matt Murdock, a blind lawyer with heightened abilities, is fighting for justice through his bustling law firm, while former mob boss Wilson Fisk pursues his own political endeavors in New York. When their past identities begin to emerge, both men find themselves on an inevitable collision course.",
+      "description": "Los Angeles. 1983. A storm is coming and its name is crack. Set against the infancy of the crack cocaine epidemic and its ultimate radical impact on the culture as we know it, the story follows numerous characters on a violent collision course.",
       "genres": [
         "Drama",
-        "Action & Adventure",
         "Crime"
       ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt18923754"
+      "releaseInfo": "2017",
+      "imdb_id": "tt6439752"
     }
   ]
 }
