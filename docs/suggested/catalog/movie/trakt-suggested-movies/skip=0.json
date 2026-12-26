@@ -46,34 +46,6 @@
       "imdb_id": "tt11083552"
     },
     {
-      "id": "tt0195685",
-      "type": "movie",
-      "name": "Erin Brockovich",
-      "poster": "https://image.tmdb.org/t/p/w500/eMs20iUQyZVs05Ck7Q0LNnRsstr.jpg",
-      "posterShape": "poster",
-      "description": "A twice-divorced mother of three who sees an injustice, takes on the bad guy and wins -- with a little help from her push-up bra. Erin goes to work for an attorney and comes across medical records describing illnesses clustered in one nearby town. She starts investigating and soon exposes a monumental cover-up.",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2000",
-      "imdb_id": "tt0195685"
-    },
-    {
-      "id": "tt0181865",
-      "type": "movie",
-      "name": "Traffic",
-      "poster": "https://image.tmdb.org/t/p/w500/jbccmnqE4oAPI67bApgt2JiRPz8.jpg",
-      "posterShape": "poster",
-      "description": "An exploration of the United States of America's war on drugs from multiple perspectives. For the new head of the Office of National Drug Control Policy, the war becomes personal when he discovers his well-educated daughter is abusing cocaine within their comfortable suburban home. In Mexico, a flawed, but noble policeman agrees to testify against a powerful general in league with a cartel, and in San Diego, a drug kingpin's sheltered trophy wife must learn her husband's ruthless business after he is arrested, endangering her luxurious lifestyle.",
-      "genres": [
-        "Thriller",
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "2000",
-      "imdb_id": "tt0181865"
-    },
-    {
       "id": "tt31050020",
       "type": "movie",
       "name": "Once Upon a Deadpool",
@@ -101,6 +73,21 @@
       ],
       "releaseInfo": "2014",
       "imdb_id": "tt1631867"
+    },
+    {
+      "id": "tt0181865",
+      "type": "movie",
+      "name": "Traffic",
+      "poster": "https://image.tmdb.org/t/p/w500/jbccmnqE4oAPI67bApgt2JiRPz8.jpg",
+      "posterShape": "poster",
+      "description": "An exploration of the United States of America's war on drugs from multiple perspectives. For the new head of the Office of National Drug Control Policy, the war becomes personal when he discovers his well-educated daughter is abusing cocaine within their comfortable suburban home. In Mexico, a flawed, but noble policeman agrees to testify against a powerful general in league with a cartel, and in San Diego, a drug kingpin's sheltered trophy wife must learn her husband's ruthless business after he is arrested, endangering her luxurious lifestyle.",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2000",
+      "imdb_id": "tt0181865"
     },
     {
       "id": "tt7131622",
@@ -295,6 +282,22 @@
       ],
       "releaseInfo": "2007",
       "imdb_id": "tt0292963"
+    },
+    {
+      "id": "tt3501632",
+      "type": "movie",
+      "name": "Thor: Ragnarok",
+      "poster": "https://image.tmdb.org/t/p/w500/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg",
+      "posterShape": "poster",
+      "description": "Thor is imprisoned on the other side of the universe and finds himself in a race against time to get back to Asgard to stop Ragnarok, the destruction of his home-world and the end of Asgardian civilization, at the hands of a powerful new threat, the ruthless Hela.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2017",
+      "imdb_id": "tt3501632"
     }
   ]
 }
