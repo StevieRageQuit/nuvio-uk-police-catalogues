@@ -27,6 +27,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import uuid
+import zlib
 
 
 PAGE_SIZE = 20
@@ -163,6 +164,13 @@ class JsonHttpClient:
                     body = response.read(16 * 1024 * 1024 + 1)
                     if len(body) > 16 * 1024 * 1024:
                         self.fail("oversized_response")
+                    if (response.headers.get("Content-Encoding") or "").lower() == "gzip":
+                        try:
+                            body = zlib.decompressobj(16 + zlib.MAX_WBITS).decompress(body, 16 * 1024 * 1024 + 1)
+                        except zlib.error:
+                            self.fail("invalid_gzip")
+                        if len(body) > 16 * 1024 * 1024:
+                            self.fail("oversized_response")
                     try:
                         data = json.loads(body.decode("utf-8-sig"))
                     except (UnicodeError, ValueError):
@@ -1097,7 +1105,9 @@ def main(argv: list[str] | None = None) -> int:
             "trakt", failures, deadline=deadline,
         ))
         tmdb = TmdbClient(JsonHttpClient(
-            "https://api.themoviedb.org/3", {"Authorization": "Bearer " + tmdb_token} if tmdb_token else {},
+            # Uncompressed TMDB replies arrive cut short for some titles (seen 26 December 2026).
+            "https://api.themoviedb.org/3",
+            {"Accept-Encoding": "gzip", **({"Authorization": "Bearer " + tmdb_token} if tmdb_token else {})},
             "tmdb", failures, extra_query={} if tmdb_token else {"api_key": tmdb_key}, deadline=deadline,
         ), args.cache_dir, args.cache_ttl_hours, list_cache_dir=args.tmdb_list_cache)
         dismiss_list = os.environ.get("TRAKT_DISMISS_LIST", DEFAULT_DISMISS_LIST).strip()

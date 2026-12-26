@@ -3,6 +3,7 @@
 import argparse
 import concurrent.futures
 import datetime as dt
+import gzip
 import json
 import os
 import pathlib
@@ -84,11 +85,14 @@ class TMDB:
     def get(self, path, query=None):
         url = BASE_URL + path
         if query: url += "?" + urllib.parse.urlencode(query)
-        req = urllib.request.Request(url, headers={"Authorization":"Bearer " + self.token, "User-Agent":"Nuvio-UK-Police-Catalogues/1.0", "Accept":"application/json"})
+        req = urllib.request.Request(url, headers={"Authorization":"Bearer " + self.token, "User-Agent":"Nuvio-UK-Police-Catalogues/1.0", "Accept":"application/json",
+            # Uncompressed TMDB replies arrive cut short for some titles (seen 26 December 2026).
+            "Accept-Encoding":"gzip"})
         for attempt in range(4):
             try:
                 with urllib.request.urlopen(req, timeout=25) as r:
-                    return json.load(r)
+                    body = r.read()
+                    return json.loads(gzip.decompress(body) if r.headers.get("Content-Encoding") == "gzip" else body)
             except urllib.error.HTTPError as exc:
                 if exc.code not in (429, 500, 502, 503, 504) or attempt == 3: raise
             except (TimeoutError, urllib.error.URLError):

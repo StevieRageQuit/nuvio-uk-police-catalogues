@@ -552,6 +552,21 @@ class CacheAndTransportContracts(unittest.TestCase):
         with self.assertRaises(SourceError):
             TmdbClient(http)("/movie/1", {"api_key": "private"})
 
+    def test_gzip_replies_are_read_and_a_cut_short_one_is_refused(self):
+        import gzip
+        whole = gzip.compress(json.dumps({"id": 71446, "name": "x" * 500}).encode())
+        for body, readable in ((whole, True), (whole[:-30], False), (b"not gzip", False)):
+            with self.subTest(size=len(body)):
+                reply = FakeResponse({}, {"Content-Encoding": "gzip"})
+                reply.seek(0); reply.truncate(); reply.write(body); reply.seek(0)
+                client = JsonHttpClient("https://api.themoviedb.org/3", {}, "tmdb", SourceFailures(),
+                                        opener=lambda request, timeout: reply)
+                if readable:
+                    self.assertEqual(client.get("/tv/71446").data["id"], 71446)
+                else:
+                    with self.assertRaises(SourceError):
+                        client.get("/tv/71446")
+
     def test_http_errors_do_not_expose_credential_url(self):
         failures = SourceFailures()
         def opener(request, **kwargs):
