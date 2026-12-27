@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt6499752",
+      "type": "movie",
+      "name": "Upgrade",
+      "poster": "https://image.tmdb.org/t/p/w500/woLGROUdPWdBnLVFKYdGD3kFkPY.jpg",
+      "posterShape": "poster",
+      "description": "A brutal mugging leaves Grey Trace paralyzed in the hospital and his beloved wife dead. A billionaire inventor soon offers Trace a cure — an artificial intelligence implant called STEM that will enhance his body. Now able to walk, Grey finds that he also has superhuman strength and agility — skills he uses to seek revenge against the thugs who destroyed his life.",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2018",
+      "imdb_id": "tt6499752"
+    },
+    {
       "id": "tt1663202",
       "type": "movie",
       "name": "The Revenant",
@@ -130,21 +145,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt32432428"
-    },
-    {
-      "id": "tt1392190",
-      "type": "movie",
-      "name": "Mad Max: Fury Road",
-      "poster": "https://image.tmdb.org/t/p/w500/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
-      "posterShape": "poster",
-      "description": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life. Within this world exist two rebels on the run who just might be able to restore order.",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2015",
-      "imdb_id": "tt1392190"
     },
     {
       "id": "tt38058097",
