@@ -250,6 +250,8 @@ IMDB_FALLBACK={
     306658:"tt39404128",  # The Man in the Mask: An Orkney Murder
     255054:"tt32499226",  # Cold Case Investigators: Solving Britain's Sex Crimes
     344108:"tt52898813",  # Don't Forget Me: The Disappearance of Amy Fitzpatrick
+    297979:"tt38390865",  # The Bus Driver: Britain's Cocaine King
+    308652:"tt39310954",  # The Million Pound Shaman Scam
 }
 
 def to_meta(tv):
