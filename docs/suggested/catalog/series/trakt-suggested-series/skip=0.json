@@ -214,19 +214,18 @@
       "imdb_id": "tt11761194"
     },
     {
-      "id": "tt18923754",
+      "id": "tt5071412",
       "type": "series",
-      "name": "Daredevil: Born Again",
-      "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
+      "name": "Ozark",
+      "poster": "https://image.tmdb.org/t/p/w500/pCGyPVrI9Fzw6rE1Pvi4BIXF6ET.jpg",
       "posterShape": "poster",
-      "description": "Matt Murdock, a blind lawyer with heightened abilities, is fighting for justice through his bustling law firm, while former mob boss Wilson Fisk pursues his own political endeavors in New York. When their past identities begin to emerge, both men find themselves on an inevitable collision course.",
+      "description": "A financial adviser drags his family from Chicago to the Missouri Ozarks, where he must launder $500 million in five years to appease a drug boss.",
       "genres": [
-        "Drama",
-        "Action & Adventure",
-        "Crime"
+        "Crime",
+        "Drama"
       ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt18923754"
+      "releaseInfo": "2017",
+      "imdb_id": "tt5071412"
     },
     {
       "id": "tt10732104",
@@ -243,20 +242,6 @@
       "imdb_id": "tt10732104"
     },
     {
-      "id": "tt5071412",
-      "type": "series",
-      "name": "Ozark",
-      "poster": "https://image.tmdb.org/t/p/w500/pCGyPVrI9Fzw6rE1Pvi4BIXF6ET.jpg",
-      "posterShape": "poster",
-      "description": "A financial adviser drags his family from Chicago to the Missouri Ozarks, where he must launder $500 million in five years to appease a drug boss.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt5071412"
-    },
-    {
       "id": "tt6439752",
       "type": "series",
       "name": "Snowfall",
@@ -269,6 +254,21 @@
       ],
       "releaseInfo": "2017",
       "imdb_id": "tt6439752"
+    },
+    {
+      "id": "tt18923754",
+      "type": "series",
+      "name": "Daredevil: Born Again",
+      "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
+      "posterShape": "poster",
+      "description": "Matt Murdock, a blind lawyer with heightened abilities, is fighting for justice through his bustling law firm, while former mob boss Wilson Fisk pursues his own political endeavors in New York. When their past identities begin to emerge, both men find themselves on an inevitable collision course.",
+      "genres": [
+        "Drama",
+        "Action & Adventure",
+        "Crime"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt18923754"
     },
     {
       "id": "tt0306414",

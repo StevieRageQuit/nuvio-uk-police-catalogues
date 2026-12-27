@@ -101,6 +101,21 @@
       "imdb_id": "tt29921437"
     },
     {
+      "id": "tt0914387",
+      "type": "series",
+      "name": "Damages",
+      "poster": "https://image.tmdb.org/t/p/w500/bowEbW8Q3Oc02BvHBKTL5gWv9Nx.jpg",
+      "posterShape": "poster",
+      "description": "Damages is an American legal thriller television series created by the writing and production trio of Daniel Zelman and brothers Glenn and Todd A. Kessler. The plot revolves around the brilliant, ruthless lawyer Patty Hewes and her protégée, recent law school graduate Ellen Parsons. Each season features a major case that Hewes and her firm take on, while also examining a chapter of the complicated relationship between Ellen and Patty. The first two seasons center around the law firm Hewes & Associates. Later seasons center more on Patty and Ellen's relationship as Ellen begins to distance herself from Hewes & Associates and begins an independent career.",
+      "genres": [
+        "Mystery",
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2007",
+      "imdb_id": "tt0914387"
+    },
+    {
       "id": "tt10327830",
       "type": "series",
       "name": "For Life",
@@ -127,21 +142,6 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt32268630"
-    },
-    {
-      "id": "tt0914387",
-      "type": "series",
-      "name": "Damages",
-      "poster": "https://image.tmdb.org/t/p/w500/bowEbW8Q3Oc02BvHBKTL5gWv9Nx.jpg",
-      "posterShape": "poster",
-      "description": "Damages is an American legal thriller television series created by the writing and production trio of Daniel Zelman and brothers Glenn and Todd A. Kessler. The plot revolves around the brilliant, ruthless lawyer Patty Hewes and her protégée, recent law school graduate Ellen Parsons. Each season features a major case that Hewes and her firm take on, while also examining a chapter of the complicated relationship between Ellen and Patty. The first two seasons center around the law firm Hewes & Associates. Later seasons center more on Patty and Ellen's relationship as Ellen begins to distance herself from Hewes & Associates and begins an independent career.",
-      "genres": [
-        "Mystery",
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "2007",
-      "imdb_id": "tt0914387"
     },
     {
       "id": "tt6964748",
@@ -187,6 +187,20 @@
       "imdb_id": "tt5348176"
     },
     {
+      "id": "tt14269590",
+      "type": "series",
+      "name": "Poker Face",
+      "poster": "https://image.tmdb.org/t/p/w500/8Xm5dyMQC9whMJKnGdFugUAW73C.jpg",
+      "posterShape": "poster",
+      "description": "Follow Charlie Cale, a woman with an extraordinary ability to tell when someone is lying, as she hits the road and, at every stop, encounters a new cast of characters and crimes she can't help but solve.",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2023",
+      "imdb_id": "tt14269590"
+    },
+    {
       "id": "tt7335184",
       "type": "series",
       "name": "You",
@@ -200,20 +214,6 @@
       ],
       "releaseInfo": "2018",
       "imdb_id": "tt7335184"
-    },
-    {
-      "id": "tt14269590",
-      "type": "series",
-      "name": "Poker Face",
-      "poster": "https://image.tmdb.org/t/p/w500/8Xm5dyMQC9whMJKnGdFugUAW73C.jpg",
-      "posterShape": "poster",
-      "description": "Follow Charlie Cale, a woman with an extraordinary ability to tell when someone is lying, as she hits the road and, at every stop, encounters a new cast of characters and crimes she can't help but solve.",
-      "genres": [
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt14269590"
     },
     {
       "id": "tt6794990",
@@ -246,34 +246,6 @@
       "imdb_id": "tt31512256"
     },
     {
-      "id": "tt9698480",
-      "type": "series",
-      "name": "The Stranger",
-      "poster": "https://image.tmdb.org/t/p/w500/qKtjZ6f8ip6M7pYiDcVs0QXUAly.jpg",
-      "posterShape": "poster",
-      "description": "When a stranger makes a shocking claim about his wife, Adam Price's life upends as he becomes entangled in a web of secrets.",
-      "genres": [
-        "Mystery",
-        "Crime"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt9698480"
-    },
-    {
-      "id": "tt35707374",
-      "type": "series",
-      "name": "Memory of a Killer",
-      "poster": "https://image.tmdb.org/t/p/w500/3kpXrWW6gmlngwgSa52IhBpjPuz.jpg",
-      "posterShape": "poster",
-      "description": "Angelo Doyle lives two totally separate lives — fearsome NYC hitman and sleepy upstate Cooperstown photocopier salesman and father. Both of them are threatened when he is diagnosed with Alzheimer's, a disease he already lost his older brother to.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt35707374"
-    },
-    {
       "id": "tt1592154",
       "type": "series",
       "name": "Nikita",
@@ -286,6 +258,37 @@
       ],
       "releaseInfo": "2010",
       "imdb_id": "tt1592154"
+    },
+    {
+      "id": "tt27846061",
+      "type": "series",
+      "name": "Ludwig",
+      "poster": "https://image.tmdb.org/t/p/w500/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
+      "posterShape": "poster",
+      "description": "John Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his brother's identity in a quest to discover his whereabouts.",
+      "genres": [
+        "Mystery",
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt27846061"
+    },
+    {
+      "id": "tt1600194",
+      "type": "series",
+      "name": "Hawaii Five-0",
+      "poster": "https://image.tmdb.org/t/p/w500/sIdCKlmM2nU4akIvFQaAIiU8YES.jpg",
+      "posterShape": "poster",
+      "description": "Steve McGarrett returns home to Oahu, in order to find his father's killer. The governor offers him the chance to run his own task force (Five-0). Steve's team is joined by Chin Ho Kelly, Danny \"Danno\" Williams, and Kono Kalakaua.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Action & Adventure"
+      ],
+      "releaseInfo": "2010",
+      "imdb_id": "tt1600194"
     }
   ]
 }
