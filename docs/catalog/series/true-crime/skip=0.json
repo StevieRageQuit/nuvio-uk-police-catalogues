@@ -15,6 +15,20 @@
       "background": "https://image.tmdb.org/t/p/w1280/n971v6gFEHWBy4h3OkecfP4OCAA.jpg"
     },
     {
+      "id": "tt38134843",
+      "type": "series",
+      "name": "Global Eye",
+      "poster": "https://image.tmdb.org/t/p/w500/o1BW5pGRBaK9HazTn9AnDBSHbg9.jpg",
+      "posterShape": "poster",
+      "description": "Award-winning investigations - revealing secrets, rooting out injustice, and exposing crime, corruption, and abuse. The biggest stories from BBC correspondents all over the world.",
+      "releaseInfo": "2025",
+      "genres": [
+        "Documentary",
+        "News"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kOebNNSQngFaVOsf83t5TSs0FuI.jpg"
+    },
+    {
       "id": "tt52898813",
       "type": "series",
       "name": "Don't Forget Me: The Disappearance of Amy Fitzpatrick",
@@ -162,6 +176,19 @@
       "background": "https://image.tmdb.org/t/p/w1280/p3ZYfuay019kcZvEW7QyQy8WAWZ.jpg"
     },
     {
+      "id": "tt39310954",
+      "type": "series",
+      "name": "The Million Pound Shaman Scam",
+      "poster": "https://image.tmdb.org/t/p/w500/bYYw7XPNRGUk9wuDiH1W99JfdBg.jpg",
+      "posterShape": "poster",
+      "description": "In the wealthy London suburb of Hampstead, residents are scammed out of a million pounds by a prolific fraudster who masquerades as a shaman.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/gu3CJ3mYh0hg8r3vetJq1o71d8A.jpg"
+    },
+    {
       "id": "tt39286902",
       "type": "series",
       "name": "Murder at the Post Office",
@@ -241,33 +268,6 @@
         "Documentary"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/lftyKtWNZHnkf8MaeQNA6ENRMhi.jpg"
-    },
-    {
-      "id": "tt38919042",
-      "type": "series",
-      "name": "Forensics: Murder Case",
-      "poster": "https://image.tmdb.org/t/p/w500/noHTxS0qexBrzQhEzZsuxhIWHlz.jpg",
-      "posterShape": "poster",
-      "description": "A DNA breakthrough offers new hope in solving George Murdoch's 1983 murder as detectives trace possible relatives across the UK, hoping one lead will take them to the man who killed George.",
-      "releaseInfo": "2025",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/66bKVAX32277wIPyeJGbmaeiMzF.jpg"
-    },
-    {
-      "id": "tmdb:295705",
-      "type": "series",
-      "name": "Poisoned: Killer in the Post",
-      "poster": "https://image.tmdb.org/t/p/w500/g0ekRBMqykuetu1QY3WhBtdLrij.jpg",
-      "posterShape": "poster",
-      "description": "A British man’s death prompts an investigation into online suicide sites. The gripping pursuit of a mystery man mailing lethal poison packs to young people turns global.",
-      "releaseInfo": "2025",
-      "genres": [
-        "Documentary"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/1rr9pCIMzfLxTaJ5qHUOP3K1MjB.jpg"
     }
   ]
 }

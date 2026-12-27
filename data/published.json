@@ -2371,6 +2371,30 @@
         }
       }
     },
+    "297979": {
+      "category": "true-crime",
+      "record": {
+        "id": 297979,
+        "name": "The Bus Driver: Britain’s Cocaine King",
+        "first_air_date": "2025-08-10",
+        "last_air_date": "2025-08-10",
+        "poster_path": "/y3jPJCa1AQVHUmrhX9ehtpN7YoE.jpg",
+        "backdrop_path": "/ldYzer1lAp0rzVVIgUHM8awg4lo.jpg",
+        "overview": "Bus-driver-turned-Cocaine-King. Jesus Ruiz Henao flooded '90s Britain with cocaine, building a billion-pound empire. It took police five years to convict him, in what would become the largest surveillance operation of its kind.",
+        "genres": [
+          {
+            "id": 99,
+            "name": "Documentary"
+          }
+        ],
+        "external_ids": {
+          "imdb_id": null
+        },
+        "last_episode_to_air": {
+          "air_date": "2025-08-10"
+        }
+      }
+    },
     "298623": {
       "category": "on-duty",
       "record": {
@@ -2511,6 +2535,34 @@
         }
       }
     },
+    "302350": {
+      "category": "true-crime",
+      "record": {
+        "id": 302350,
+        "name": "Global Eye",
+        "first_air_date": "2025-09-08",
+        "last_air_date": "2026-12-14",
+        "poster_path": "/o1BW5pGRBaK9HazTn9AnDBSHbg9.jpg",
+        "backdrop_path": "/kOebNNSQngFaVOsf83t5TSs0FuI.jpg",
+        "overview": "Award-winning investigations - revealing secrets, rooting out injustice, and exposing crime, corruption, and abuse. The biggest stories from BBC correspondents all over the world.",
+        "genres": [
+          {
+            "id": 99,
+            "name": "Documentary"
+          },
+          {
+            "id": 10763,
+            "name": "News"
+          }
+        ],
+        "external_ids": {
+          "imdb_id": "tt38134843"
+        },
+        "last_episode_to_air": {
+          "air_date": "2026-12-14"
+        }
+      }
+    },
     "302410": {
       "category": "on-duty",
       "record": {
@@ -2644,6 +2696,30 @@
         },
         "last_episode_to_air": {
           "air_date": "2025-11-25"
+        }
+      }
+    },
+    "308652": {
+      "category": "true-crime",
+      "record": {
+        "id": 308652,
+        "name": "The Million Pound Shaman Scam",
+        "first_air_date": "2026-01-04",
+        "last_air_date": "2026-01-11",
+        "poster_path": "/bYYw7XPNRGUk9wuDiH1W99JfdBg.jpg",
+        "backdrop_path": "/gu3CJ3mYh0hg8r3vetJq1o71d8A.jpg",
+        "overview": "In the wealthy London suburb of Hampstead, residents are scammed out of a million pounds by a prolific fraudster who masquerades as a shaman.",
+        "genres": [
+          {
+            "id": 99,
+            "name": "Documentary"
+          }
+        ],
+        "external_ids": {
+          "imdb_id": null
+        },
+        "last_episode_to_air": {
+          "air_date": "2026-01-11"
         }
       }
     },

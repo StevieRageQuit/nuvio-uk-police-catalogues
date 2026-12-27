@@ -1,6 +1,46 @@
 {
   "metas": [
     {
+      "id": "tt31418052",
+      "type": "series",
+      "name": "Sleeping with My Murderer",
+      "poster": "https://image.tmdb.org/t/p/w500/krYUEjaLGaQDUrhxaB0R9RJOUVl.jpg",
+      "posterShape": "poster",
+      "description": "British true crime documentary series revealing ten tragically, ill-fated love stories.",
+      "releaseInfo": "2023",
+      "genres": [
+        "Documentary"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bBywY6tLjm76oGURA9E87wZDBVj.jpg"
+    },
+    {
+      "id": "tt34319348",
+      "type": "series",
+      "name": "The Child Snatcher: Manhunt",
+      "poster": "https://image.tmdb.org/t/p/w500/wnAp48Fhibw2oWL0YKQyoVwwB6x.jpg",
+      "posterShape": "poster",
+      "description": "First-hand testimonies tell the story of one of the UK's largest murder investigations. Left in the killer's wake are devastated families and a huge police inquiry piecing together the disturbing puzzle of an unknown serial killer.",
+      "releaseInfo": "2023",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/a5Agsh7HrvXUVHmPsucYzjBpIHN.jpg"
+    },
+    {
+      "id": "tt27675705",
+      "type": "series",
+      "name": "Donal MacIntyre: Killer Evidence",
+      "poster": "https://image.tmdb.org/t/p/w500/zI3bjkKthLu3hycQlCcOUMKMW3H.jpg",
+      "posterShape": "poster",
+      "description": "From serial killers to murder in the family and vicious gang killings, Donal MacIntyre investigates ten shocking crimes in the United Kingdom and the United States that are solved using forensics.",
+      "releaseInfo": "2023",
+      "genres": [
+        "Documentary"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/7BTPx7vfeUfRj1P0S1QHNAwyezj.jpg"
+    },
+    {
       "id": "tt26676711",
       "type": "series",
       "name": "Inside the Heist",

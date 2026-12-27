@@ -1,6 +1,47 @@
 {
   "metas": [
     {
+      "id": "tt30701310",
+      "type": "series",
+      "name": "The Playboy Bunny Murder",
+      "poster": "https://image.tmdb.org/t/p/w500/2eOgYNQ0pTcMdW0cFFXgC82KAYM.jpg",
+      "posterShape": "poster",
+      "description": "The Playboy Bunny Murder will see Marcel Theroux investigate a set of disturbing murders of young women that have remained unsolved since the 1970s and reveal a dark and violent side hidden beneath the wealth and glamour of exclusive corners of London’s nightlife at that time.\n\nThe journalist and filmmaker’s long-standing interest in the brutal murders, which shocked the London he grew up in, led him to return to the killings of Eve Stratford, a Playboy Bunny who aspired to be a famous model, Lynda Farrow, a croupier with years of experience working in nighttime London, and Lynne Weedon, a schoolgirl whose whole life lay ahead of her.",
+      "releaseInfo": "2023",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/67HsOMrMnTHdSDJZwEXAGhj6Qep.jpg"
+    },
+    {
+      "id": "tt31418052",
+      "type": "series",
+      "name": "Sleeping with My Murderer",
+      "poster": "https://image.tmdb.org/t/p/w500/krYUEjaLGaQDUrhxaB0R9RJOUVl.jpg",
+      "posterShape": "poster",
+      "description": "British true crime documentary series revealing ten tragically, ill-fated love stories.",
+      "releaseInfo": "2023",
+      "genres": [
+        "Documentary"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bBywY6tLjm76oGURA9E87wZDBVj.jpg"
+    },
+    {
+      "id": "tt34319348",
+      "type": "series",
+      "name": "The Child Snatcher: Manhunt",
+      "poster": "https://image.tmdb.org/t/p/w500/wnAp48Fhibw2oWL0YKQyoVwwB6x.jpg",
+      "posterShape": "poster",
+      "description": "First-hand testimonies tell the story of one of the UK's largest murder investigations. Left in the killer's wake are devastated families and a huge police inquiry piecing together the disturbing puzzle of an unknown serial killer.",
+      "releaseInfo": "2023",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/a5Agsh7HrvXUVHmPsucYzjBpIHN.jpg"
+    },
+    {
       "id": "tt27675705",
       "type": "series",
       "name": "Donal MacIntyre: Killer Evidence",
