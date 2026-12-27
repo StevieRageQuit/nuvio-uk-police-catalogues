@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt5164196",
-      "type": "series",
-      "name": "Lethal Weapon",
-      "poster": "https://image.tmdb.org/t/p/w500/grGOtTZ0OfNQoWnNtdJOiY1LB8e.jpg",
-      "posterShape": "poster",
-      "description": "A slightly unhinged former Navy SEAL lands a job as a police officer in Los Angeles where he's partnered with a veteran detective trying to keep maintain a low stress level in his life.",
-      "genres": [
-        "Action & Adventure",
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "releaseInfo": "2016",
-      "imdb_id": "tt5164196"
-    },
-    {
       "id": "tt2017109",
       "type": "series",
       "name": "Banshee",
@@ -71,20 +55,6 @@
       ],
       "releaseInfo": "2017",
       "imdb_id": "tt5853176"
-    },
-    {
-      "id": "tt1442065",
-      "type": "series",
-      "name": "Rookie Blue",
-      "poster": "https://image.tmdb.org/t/p/w500/rUINbQ8JKiQwN9g9PYJ6Nu0Iap1.jpg",
-      "posterShape": "poster",
-      "description": "Ambitious young cops try to prove themselves in their high-stakes careers, in which the smallest mistake can have deadly consequences. At the core of the close-knit group is perfectionist Andy McNally, whose father was a homicide detective before he burned out on the job. The series follows Andy and her four colleagues -- Dov Epstein, Gail Peck, Traci Nash and Chris Diaz -- as they experience the trials, triumphs and tribulations of police work, as well as its effect on their personal lives.",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "2010",
-      "imdb_id": "tt1442065"
     },
     {
       "id": "tt29921437",
@@ -142,6 +112,21 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt32268630"
+    },
+    {
+      "id": "tt6037988",
+      "type": "series",
+      "name": "Last Seen",
+      "poster": "https://image.tmdb.org/t/p/w500/vozJZjHv0Yyv4PjoOxF5tVMUGFI.jpg",
+      "posterShape": "poster",
+      "description": "When emergency dispatcher Ian Ridley receives a frantic call from a teenager he believes could be his long-missing daughter, he stops at nothing to find her.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt6037988"
     },
     {
       "id": "tt6964748",
@@ -246,20 +231,6 @@
       "imdb_id": "tt31512256"
     },
     {
-      "id": "tt1592154",
-      "type": "series",
-      "name": "Nikita",
-      "poster": "https://image.tmdb.org/t/p/w500/762vNuJRCKv4Dw27cSza77YTvJz.jpg",
-      "posterShape": "poster",
-      "description": "Nikita will stop at nothing to expose and destroy Division, the secret U.S. agency who trained her as a spy and assassin.",
-      "genres": [
-        "Drama",
-        "Action & Adventure"
-      ],
-      "releaseInfo": "2010",
-      "imdb_id": "tt1592154"
-    },
-    {
       "id": "tt27846061",
       "type": "series",
       "name": "Ludwig",
@@ -276,19 +247,47 @@
       "imdb_id": "tt27846061"
     },
     {
-      "id": "tt1600194",
+      "id": "tt0773262",
       "type": "series",
-      "name": "Hawaii Five-0",
-      "poster": "https://image.tmdb.org/t/p/w500/sIdCKlmM2nU4akIvFQaAIiU8YES.jpg",
+      "name": "Dexter",
+      "poster": "https://image.tmdb.org/t/p/w500/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
       "posterShape": "poster",
-      "description": "Steve McGarrett returns home to Oahu, in order to find his father's killer. The governor offers him the chance to run his own task force (Five-0). Steve's team is joined by Chin Ho Kelly, Danny \"Danno\" Williams, and Kono Kalakaua.",
+      "description": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice.",
       "genres": [
         "Crime",
         "Drama",
-        "Action & Adventure"
+        "Mystery"
       ],
-      "releaseInfo": "2010",
-      "imdb_id": "tt1600194"
+      "releaseInfo": "2006",
+      "imdb_id": "tt0773262"
+    },
+    {
+      "id": "tt35707374",
+      "type": "series",
+      "name": "Memory of a Killer",
+      "poster": "https://image.tmdb.org/t/p/w500/3kpXrWW6gmlngwgSa52IhBpjPuz.jpg",
+      "posterShape": "poster",
+      "description": "Angelo Doyle lives two totally separate lives — fearsome NYC hitman and sleepy upstate Cooperstown photocopier salesman and father. Both of them are threatened when he is diagnosed with Alzheimer's, a disease he already lost his older brother to.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt35707374"
+    },
+    {
+      "id": "tt31614143",
+      "type": "series",
+      "name": "The Murder of JonBenét Ramsey",
+      "poster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+      "posterShape": "poster",
+      "description": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt31614143"
     }
   ]
 }
