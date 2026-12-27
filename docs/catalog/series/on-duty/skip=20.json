@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt27232795",
+      "type": "series",
+      "name": "Rookie Cops",
+      "poster": "https://image.tmdb.org/t/p/w500/efZiJ8xdepM8XrRvY25U3Qy5rXX.jpg",
+      "posterShape": "poster",
+      "description": "A career change with a difference - becoming a new recruit to the police in Wales. Coming from all walks of life, how do they adapt to being thrown into the front line of the law?",
+      "releaseInfo": "2022",
+      "genres": [
+        "Reality",
+        "Crime"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nKhVX7362uSlZaZCTqwf4ZBt0Uy.jpg"
+    },
+    {
       "id": "tmdb:256170",
       "type": "series",
       "name": "Football Cops",

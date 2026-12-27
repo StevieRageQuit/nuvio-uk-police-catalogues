@@ -124,6 +124,19 @@
       "background": "https://image.tmdb.org/t/p/w1280/bWWQ10XYqRvX2hV6ZylLdW6eJK5.jpg"
     },
     {
+      "id": "tt35301593",
+      "type": "series",
+      "name": "7/7: The London Bombings",
+      "poster": "https://image.tmdb.org/t/p/w500/3i0QnCz0nGT0olPFDlC37b19Kyu.jpg",
+      "posterShape": "poster",
+      "description": "Documentary looking at the 2005 attack on London's transport system and the ensuing police investigation and the three-week hunt to catch the bombers.",
+      "releaseInfo": "2025",
+      "genres": [
+        "Documentary"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/dKETNVyqdUtw1Wpnc8hGRtxlYFe.jpg"
+    },
+    {
       "id": "tt34567293",
       "type": "series",
       "name": "Shoot to Kill: Terror on the Tube",
@@ -258,20 +271,6 @@
         "Crime"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/i8sATHg1TzaT4eFEFC50EHJJ5ir.jpg"
-    },
-    {
-      "id": "tmdb:222449",
-      "type": "series",
-      "name": "Cold Case Detectives",
-      "poster": "https://image.tmdb.org/t/p/w500/r4FIgbAOpSO0q04AGhRpOFhTu86.jpg",
-      "posterShape": "poster",
-      "description": "Using the latest developments in forensic science to uncover new evidence, a specialist team of cold case detectives from South Wales Police are determined to finally get justice for six-year-old Carol Ann Stephens.",
-      "releaseInfo": "2023",
-      "genres": [
-        "Crime",
-        "Documentary"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/8kix6aEkdO3f1vW9lFws04AjMhO.jpg"
     }
   ]
 }

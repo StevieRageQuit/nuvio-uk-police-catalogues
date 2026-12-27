@@ -190,6 +190,19 @@
       "background": "https://image.tmdb.org/t/p/w1280/ewrpL8oDRGCZf6jW3TCol4zmEgR.jpg"
     },
     {
+      "id": "tt38784236",
+      "type": "series",
+      "name": "Caroline Flack: Search for the Truth",
+      "poster": "https://image.tmdb.org/t/p/w500/libvyWPKCL1OI0A5LsGIqSXNs3f.jpg",
+      "posterShape": "poster",
+      "description": "Follow Caroline's mother, Christine, as she investigates the truth about her daughter's final months - uncovering new shocking details, asking difficult questions, and exposing the misrepresentations, pressures, and failures from institutions and decision makers that shaped Caroline's final days.",
+      "releaseInfo": "2025",
+      "genres": [
+        "Documentary"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/aG9s3eFH5a7rEzF4843XxDsZkGn.jpg"
+    },
+    {
       "id": "tmdb:304863",
       "type": "series",
       "name": "Heist: Robbing the Bank of England",
@@ -202,6 +215,32 @@
         "Crime"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/zlSwf555sn6p2FoeTxIMsCfmnTe.jpg"
+    },
+    {
+      "id": "tt30827329",
+      "type": "series",
+      "name": "World's Most Dangerous Prisoners",
+      "poster": "https://image.tmdb.org/t/p/w500/rARwdRaAxhju4xI3ti5ybNlWDis.jpg",
+      "posterShape": "poster",
+      "description": "Take an in-depth look at the terrifying offenders whose atrocious crimes earned a whole life sentence, but despite being securely locked behind bars, these inmates go on to torture, kidnap and even kill.",
+      "releaseInfo": "2024",
+      "genres": [
+        "Documentary"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kaMePy8QoeSowZcPqO1yQIcRILP.jpg"
+    },
+    {
+      "id": "tt37900736",
+      "type": "series",
+      "name": "Confessions of a Steroid Gang",
+      "poster": "https://image.tmdb.org/t/p/w500/xr2UR2Tm02soDPA9ZrUIozMrUbr.jpg",
+      "posterShape": "poster",
+      "description": "The dark side of self-improvement. With testimony from users, gang members and those who caught them, this is how a father and son from north Wales built an illegal steroid empire.",
+      "releaseInfo": "2025",
+      "genres": [
+        "Documentary"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/lftyKtWNZHnkf8MaeQNA6ENRMhi.jpg"
     },
     {
       "id": "tt38919042",
@@ -229,47 +268,6 @@
         "Documentary"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/1rr9pCIMzfLxTaJ5qHUOP3K1MjB.jpg"
-    },
-    {
-      "id": "tt37089006",
-      "type": "series",
-      "name": "The Girl Who Caught a Killer",
-      "poster": "https://image.tmdb.org/t/p/w500/lAMC5EogUAvdBLxPDwehDNrCUC6.jpg",
-      "posterShape": "poster",
-      "description": "Telling the story of Rachael Watts, who breaks her thirty-year silence to share her story for the first time on camera revealing how she survived a brutal abduction and assault, leading to the revelation of a devastating miscarriage of justice.",
-      "releaseInfo": "2025",
-      "genres": [
-        "Crime",
-        "Documentary",
-        "Mystery"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/dfrSM7ghe1c25DmsNEjgPoRJFmK.jpg"
-    },
-    {
-      "id": "tt37542405",
-      "type": "series",
-      "name": "Bibaa & Nicole: Murder in the Park",
-      "poster": "https://image.tmdb.org/t/p/w500/o99EiksGCxyznzHJCLiKWulqJTR.jpg",
-      "posterShape": "poster",
-      "description": "A documentary exposing the police misconduct which compounded a double murder in 2020. Plus, a harrowing but ultimately uplifting commemoration of the Bradford City fire and the 2025 TV Baftas",
-      "releaseInfo": "2025",
-      "genres": [
-        "Documentary"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/pRA47YI52Jj6QTv0hPKS2xYTtGQ.jpg"
-    },
-    {
-      "id": "tt36804701",
-      "type": "series",
-      "name": "The Essex Millionaire Murders",
-      "poster": "https://image.tmdb.org/t/p/w500/A6Pk9neca6KHqoXdexiXnHHVPF1.jpg",
-      "posterShape": "poster",
-      "description": "Control, manipulation, murder. The stranger-than-fiction true story of Carol & Stephen Baxter, a wealthy couple who fell prey to a callous killer with a string of online identities.",
-      "releaseInfo": "2025",
-      "genres": [
-        "Documentary"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/zQUV9yeZ1R8Xc07wgz4rMcPxKxK.jpg"
     }
   ]
 }

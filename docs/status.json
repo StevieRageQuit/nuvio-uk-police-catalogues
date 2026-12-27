@@ -1,17 +1,17 @@
 {
-  "updatedAtUtc": "2026-12-27T13:37:02+00:00",
+  "updatedAtUtc": "2026-12-27T15:52:20+00:00",
   "counts": {
-    "on-duty": 34,
-    "police-investigations": 42,
-    "true-crime": 36
+    "on-duty": 35,
+    "police-investigations": 43,
+    "true-crime": 40
   },
-  "approvedSeedCount": 112,
+  "approvedSeedCount": 118,
   "newlyAutoAdded": {
     "on-duty": [],
     "police-investigations": [],
     "true-crime": []
   },
-  "reviewCandidates": 60,
+  "reviewCandidates": 0,
   "scanPages": 249,
   "screenedCandidates": 419,
   "firstAirCutoff": "2021-12-27",

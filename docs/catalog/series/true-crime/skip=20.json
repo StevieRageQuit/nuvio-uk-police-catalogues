@@ -1,6 +1,60 @@
 {
   "metas": [
     {
+      "id": "tt37089006",
+      "type": "series",
+      "name": "The Girl Who Caught a Killer",
+      "poster": "https://image.tmdb.org/t/p/w500/lAMC5EogUAvdBLxPDwehDNrCUC6.jpg",
+      "posterShape": "poster",
+      "description": "Telling the story of Rachael Watts, who breaks her thirty-year silence to share her story for the first time on camera revealing how she survived a brutal abduction and assault, leading to the revelation of a devastating miscarriage of justice.",
+      "releaseInfo": "2025",
+      "genres": [
+        "Crime",
+        "Documentary",
+        "Mystery"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/dfrSM7ghe1c25DmsNEjgPoRJFmK.jpg"
+    },
+    {
+      "id": "tt37542405",
+      "type": "series",
+      "name": "Bibaa & Nicole: Murder in the Park",
+      "poster": "https://image.tmdb.org/t/p/w500/o99EiksGCxyznzHJCLiKWulqJTR.jpg",
+      "posterShape": "poster",
+      "description": "A documentary exposing the police misconduct which compounded a double murder in 2020. Plus, a harrowing but ultimately uplifting commemoration of the Bradford City fire and the 2025 TV Baftas",
+      "releaseInfo": "2025",
+      "genres": [
+        "Documentary"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/pRA47YI52Jj6QTv0hPKS2xYTtGQ.jpg"
+    },
+    {
+      "id": "tt36804701",
+      "type": "series",
+      "name": "The Essex Millionaire Murders",
+      "poster": "https://image.tmdb.org/t/p/w500/A6Pk9neca6KHqoXdexiXnHHVPF1.jpg",
+      "posterShape": "poster",
+      "description": "Control, manipulation, murder. The stranger-than-fiction true story of Carol & Stephen Baxter, a wealthy couple who fell prey to a callous killer with a string of online identities.",
+      "releaseInfo": "2025",
+      "genres": [
+        "Documentary"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zQUV9yeZ1R8Xc07wgz4rMcPxKxK.jpg"
+    },
+    {
+      "id": "tt33397522",
+      "type": "series",
+      "name": "Twisted Twins",
+      "poster": "https://image.tmdb.org/t/p/w500/bM4S73JTHAKRgyi41KpQefJbN4m.jpg",
+      "posterShape": "poster",
+      "description": "Lyn Dawson has been missing since 1982 when an investigative podcast leads to the case being reopened and her husband Chris accused of murder.",
+      "releaseInfo": "2024",
+      "genres": [
+        "Documentary"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/1rYXM8LVNNNGymmpI6thZkabVL1.jpg"
+    },
+    {
       "id": "tt32970821",
       "type": "series",
       "name": "The Body Detectives",
