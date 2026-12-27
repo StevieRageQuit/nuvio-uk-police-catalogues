@@ -1,34 +1,18 @@
 {
   "metas": [
     {
-      "id": "tt6924650",
+      "id": "tt36408401",
       "type": "movie",
-      "name": "Midway",
-      "poster": "https://image.tmdb.org/t/p/w500/hj8pyoNnynGeJTAbl7jcLZO8Uhx.jpg",
+      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "posterShape": "poster",
-      "description": "The story of the Battle of Midway, and the leaders and soldiers who used their instincts, fortitude and bravery to overcome massive odds.",
+      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "genres": [
-        "War",
-        "History",
-        "Action"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt6924650"
-    },
-    {
-      "id": "tt31378509",
-      "type": "movie",
-      "name": "Dune: Part Three",
-      "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "posterShape": "poster",
-      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "genres": [
-        "Science Fiction",
-        "Drama",
-        "Action"
+        "Comedy",
+        "Crime"
       ],
       "releaseInfo": "2026",
-      "imdb_id": "tt31378509"
+      "imdb_id": "tt36408401"
     },
     {
       "id": "tt12731980",
@@ -43,6 +27,21 @@
       ],
       "releaseInfo": "2021",
       "imdb_id": "tt12731980"
+    },
+    {
+      "id": "tt6048922",
+      "type": "movie",
+      "name": "Greyhound",
+      "poster": "https://image.tmdb.org/t/p/w500/AsdB9A2XGalCZVjlyG9tRf03IfW.jpg",
+      "posterShape": "poster",
+      "description": "A first-time captain leads a convoy of allied ships carrying thousands of soldiers across the treacherous waters of the \"Black Pit\" to the front lines of WWII. With no air cover protection for 5 days, the captain and his convoy must battle the surrounding enemy Nazi U-boats in order to give the allies a chance to win the war.",
+      "genres": [
+        "War",
+        "Action",
+        "Drama"
+      ],
+      "releaseInfo": "2020",
+      "imdb_id": "tt6048922"
     }
   ]
 }
