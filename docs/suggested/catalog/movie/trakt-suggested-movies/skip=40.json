@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt30144839",
-      "type": "movie",
-      "name": "One Battle After Another",
-      "poster": "https://image.tmdb.org/t/p/w500/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
-      "posterShape": "poster",
-      "description": "Washed-up revolutionary Bob exists in a state of stoned paranoia, surviving off-grid with his spirited, self-reliant daughter, Willa. When his evil nemesis resurfaces after 16 years and she goes missing, the former radical scrambles to find her, father and daughter both battling the consequences of his past.",
-      "genres": [
-        "Thriller",
-        "Crime",
-        "Comedy"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt30144839"
-    },
-    {
       "id": "tt8946378",
       "type": "movie",
       "name": "Knives Out",
@@ -161,6 +146,20 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt31434639"
+    },
+    {
+      "id": "tt0268978",
+      "type": "movie",
+      "name": "A Beautiful Mind",
+      "poster": "https://image.tmdb.org/t/p/w500/rEIg5yJdNOt9fmX4P8gU9LeNoTQ.jpg",
+      "posterShape": "poster",
+      "description": "From the heights of notoriety to the depths of depravity, John Forbes Nash Jr. experiences it all. As a brilliant but socially awkward mathematician, he made a groundbreaking discovery early in his career and stands on the brink of international acclaim. But as the handsome and arrogant Nash accepts secret work in cryptography, he becomes entangled in a mysterious conspiracy. His life takes a nightmarish turn and he soon finds himself on a painful and harrowing journey of self-discovery.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "releaseInfo": "2001",
+      "imdb_id": "tt0268978"
     },
     {
       "id": "tt32432428",

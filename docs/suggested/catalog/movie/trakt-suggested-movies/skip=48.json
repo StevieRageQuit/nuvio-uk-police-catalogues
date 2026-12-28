@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt29028515",
-      "type": "movie",
-      "name": "Wasteman",
-      "poster": "https://image.tmdb.org/t/p/w500/lKK9ImwpoTCwDZKgYpjIIJCnlf0.jpg",
-      "posterShape": "poster",
-      "description": "Taylor's hopes for a fresh start post-parole are jeopardised by cellmate Dee's arrival. As Dee takes Taylor under his wing, a vicious attack tests their bond, forcing Taylor to choose between protecting Dee and his own chances at freedom.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt29028515"
-    },
-    {
       "id": "tt8579674",
       "type": "movie",
       "name": "1917",
@@ -43,6 +28,20 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt31434639"
+    },
+    {
+      "id": "tt0268978",
+      "type": "movie",
+      "name": "A Beautiful Mind",
+      "poster": "https://image.tmdb.org/t/p/w500/rEIg5yJdNOt9fmX4P8gU9LeNoTQ.jpg",
+      "posterShape": "poster",
+      "description": "From the heights of notoriety to the depths of depravity, John Forbes Nash Jr. experiences it all. As a brilliant but socially awkward mathematician, he made a groundbreaking discovery early in his career and stands on the brink of international acclaim. But as the handsome and arrogant Nash accepts secret work in cryptography, he becomes entangled in a mysterious conspiracy. His life takes a nightmarish turn and he soon finds himself on a painful and harrowing journey of self-discovery.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "releaseInfo": "2001",
+      "imdb_id": "tt0268978"
     },
     {
       "id": "tt32432428",

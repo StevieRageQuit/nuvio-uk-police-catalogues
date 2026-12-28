@@ -1,18 +1,18 @@
 {
   "metas": [
     {
-      "id": "tt31434639",
+      "id": "tt0268978",
       "type": "movie",
-      "name": "Warfare",
-      "poster": "https://image.tmdb.org/t/p/w500/l39TlELomwysfsr37vrvCV6rmaQ.jpg",
+      "name": "A Beautiful Mind",
+      "poster": "https://image.tmdb.org/t/p/w500/rEIg5yJdNOt9fmX4P8gU9LeNoTQ.jpg",
       "posterShape": "poster",
-      "description": "A platoon of Navy SEALs embarks on a dangerous mission in Ramadi, Iraq, with the chaos and brotherhood of war retold through their memories of the event.",
+      "description": "From the heights of notoriety to the depths of depravity, John Forbes Nash Jr. experiences it all. As a brilliant but socially awkward mathematician, he made a groundbreaking discovery early in his career and stands on the brink of international acclaim. But as the handsome and arrogant Nash accepts secret work in cryptography, he becomes entangled in a mysterious conspiracy. His life takes a nightmarish turn and he soon finds himself on a painful and harrowing journey of self-discovery.",
       "genres": [
-        "War",
-        "Action"
+        "Drama",
+        "Romance"
       ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt31434639"
+      "releaseInfo": "2001",
+      "imdb_id": "tt0268978"
     },
     {
       "id": "tt32432428",

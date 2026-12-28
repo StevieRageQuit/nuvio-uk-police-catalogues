@@ -276,18 +276,19 @@
       "imdb_id": "tt35707374"
     },
     {
-      "id": "tt31614143",
+      "id": "tt0106028",
       "type": "series",
-      "name": "The Murder of JonBenét Ramsey",
-      "poster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+      "name": "Homicide: Life on the Street",
+      "poster": "https://image.tmdb.org/t/p/w500/nb5310xlFjx5r9TnpKoaOTQsAlP.jpg",
       "posterShape": "poster",
-      "description": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+      "description": "An American police procedural chronicling the work of a fictional version of the Baltimore Police Department's Homicide Unit.",
       "genres": [
+        "Mystery",
         "Drama",
         "Crime"
       ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt31614143"
+      "releaseInfo": "1993",
+      "imdb_id": "tt0106028"
     }
   ]
 }

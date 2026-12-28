@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt1663202",
-      "type": "movie",
-      "name": "The Revenant",
-      "poster": "https://image.tmdb.org/t/p/w500/ji3ecJphATlVgWNY0B0RVXZizdf.jpg",
-      "posterShape": "poster",
-      "description": "In the 1820s, a frontiersman, Hugh Glass, sets out on a path of vengeance against those who left him for dead after a bear mauling.",
-      "genres": [
-        "Western",
-        "Drama",
-        "Adventure"
-      ],
-      "releaseInfo": "2015",
-      "imdb_id": "tt1663202"
-    },
-    {
       "id": "tt10794054",
       "type": "movie",
       "name": "The Weight",
@@ -116,6 +101,20 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt31434639"
+    },
+    {
+      "id": "tt0268978",
+      "type": "movie",
+      "name": "A Beautiful Mind",
+      "poster": "https://image.tmdb.org/t/p/w500/rEIg5yJdNOt9fmX4P8gU9LeNoTQ.jpg",
+      "posterShape": "poster",
+      "description": "From the heights of notoriety to the depths of depravity, John Forbes Nash Jr. experiences it all. As a brilliant but socially awkward mathematician, he made a groundbreaking discovery early in his career and stands on the brink of international acclaim. But as the handsome and arrogant Nash accepts secret work in cryptography, he becomes entangled in a mysterious conspiracy. His life takes a nightmarish turn and he soon finds himself on a painful and harrowing journey of self-discovery.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "releaseInfo": "2001",
+      "imdb_id": "tt0268978"
     },
     {
       "id": "tt32432428",
