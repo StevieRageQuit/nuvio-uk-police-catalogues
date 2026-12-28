@@ -1,20 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt3513548",
-      "type": "movie",
-      "name": "Richard Jewell",
-      "poster": "https://image.tmdb.org/t/p/w500/5Lgkm8jt4roAFPZQ52fKMhVmDaZ.jpg",
-      "posterShape": "poster",
-      "description": "Richard Jewell thinks quick, works fast, and saves hundreds, perhaps thousands, of lives after a domestic terrorist plants several pipe bombs and they explode during a concert, only to be falsely suspected of the crime by sloppy FBI work and sensational media coverage.",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt3513548"
-    },
-    {
       "id": "tt15398776",
       "type": "movie",
       "name": "Oppenheimer",
@@ -296,6 +282,21 @@
       ],
       "releaseInfo": "2019",
       "imdb_id": "tt8946378"
+    },
+    {
+      "id": "tt6499752",
+      "type": "movie",
+      "name": "Upgrade",
+      "poster": "https://image.tmdb.org/t/p/w500/woLGROUdPWdBnLVFKYdGD3kFkPY.jpg",
+      "posterShape": "poster",
+      "description": "A brutal mugging leaves Grey Trace paralyzed in the hospital and his beloved wife dead. A billionaire inventor soon offers Trace a cure — an artificial intelligence implant called STEM that will enhance his body. Now able to walk, Grey finds that he also has superhuman strength and agility — skills he uses to seek revenge against the thugs who destroyed his life.",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2018",
+      "imdb_id": "tt6499752"
     }
   ]
 }
