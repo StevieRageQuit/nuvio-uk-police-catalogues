@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt5164196",
+      "type": "series",
+      "name": "Lethal Weapon",
+      "poster": "https://image.tmdb.org/t/p/w500/grGOtTZ0OfNQoWnNtdJOiY1LB8e.jpg",
+      "posterShape": "poster",
+      "description": "A slightly unhinged former Navy SEAL lands a job as a police officer in Los Angeles where he's partnered with a veteran detective trying to keep maintain a low stress level in his life.",
+      "genres": [
+        "Action & Adventure",
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "releaseInfo": "2016",
+      "imdb_id": "tt5164196"
+    },
+    {
       "id": "tt2017109",
       "type": "series",
       "name": "Banshee",
@@ -57,33 +73,33 @@
       "imdb_id": "tt5853176"
     },
     {
-      "id": "tt29921437",
+      "id": "tt6486762",
       "type": "series",
-      "name": "Spartacus: House of Ashur",
-      "poster": "https://image.tmdb.org/t/p/w500/vNByuzy60v31nmUVPMA8oAtneUK.jpg",
+      "name": "The Continental: From the World of John Wick",
+      "poster": "https://image.tmdb.org/t/p/w500/2urdwqEL9FRkGMKAkhfvWTALG00.jpg",
       "posterShape": "poster",
-      "description": "In a world where he survived the events of Spartacus, Ashur clawed his way to power, owning the same ludus that once owned him. Allying with a fierce gladiatrix, Ashur ignites a new kind of spectacle that offends the elite.",
+      "description": "The origin behind the iconic hotel-for-assassins through the eyes and actions of a young Winston Scott, as he's dragged into the Hell-scape of 1970's New York City to face a past he thought he'd left behind. Winston charts a deadly course through the hotel's mysterious underworld in a harrowing attempt to seize the hotel where he will eventually take his future throne.",
       "genres": [
+        "Crime",
         "Drama",
         "Action & Adventure"
       ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt29921437"
+      "releaseInfo": "2023",
+      "imdb_id": "tt6486762"
     },
     {
-      "id": "tt0914387",
+      "id": "tt6866266",
       "type": "series",
-      "name": "Damages",
-      "poster": "https://image.tmdb.org/t/p/w500/bowEbW8Q3Oc02BvHBKTL5gWv9Nx.jpg",
+      "name": "Escape at Dannemora",
+      "poster": "https://image.tmdb.org/t/p/w500/odk6ccUtUJlGTzPApKS6s4CTTrK.jpg",
       "posterShape": "poster",
-      "description": "Damages is an American legal thriller television series created by the writing and production trio of Daniel Zelman and brothers Glenn and Todd A. Kessler. The plot revolves around the brilliant, ruthless lawyer Patty Hewes and her protégée, recent law school graduate Ellen Parsons. Each season features a major case that Hewes and her firm take on, while also examining a chapter of the complicated relationship between Ellen and Patty. The first two seasons center around the law firm Hewes & Associates. Later seasons center more on Patty and Ellen's relationship as Ellen begins to distance herself from Hewes & Associates and begins an independent career.",
+      "description": "The stranger-than-fiction account of a prison break in upstate New York in the summer of 2015, which spawned a massive manhunt for two convicted murderers who were aided in their escape by a married female prison employee with whom they both became sexually entangled.",
       "genres": [
-        "Mystery",
         "Drama",
         "Crime"
       ],
-      "releaseInfo": "2007",
-      "imdb_id": "tt0914387"
+      "releaseInfo": "2018",
+      "imdb_id": "tt6866266"
     },
     {
       "id": "tt10327830",
@@ -172,20 +188,6 @@
       "imdb_id": "tt5348176"
     },
     {
-      "id": "tt14269590",
-      "type": "series",
-      "name": "Poker Face",
-      "poster": "https://image.tmdb.org/t/p/w500/8Xm5dyMQC9whMJKnGdFugUAW73C.jpg",
-      "posterShape": "poster",
-      "description": "Follow Charlie Cale, a woman with an extraordinary ability to tell when someone is lying, as she hits the road and, at every stop, encounters a new cast of characters and crimes she can't help but solve.",
-      "genres": [
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt14269590"
-    },
-    {
       "id": "tt7335184",
       "type": "series",
       "name": "You",
@@ -199,6 +201,20 @@
       ],
       "releaseInfo": "2018",
       "imdb_id": "tt7335184"
+    },
+    {
+      "id": "tt14269590",
+      "type": "series",
+      "name": "Poker Face",
+      "poster": "https://image.tmdb.org/t/p/w500/8Xm5dyMQC9whMJKnGdFugUAW73C.jpg",
+      "posterShape": "poster",
+      "description": "Follow Charlie Cale, a woman with an extraordinary ability to tell when someone is lying, as she hits the road and, at every stop, encounters a new cast of characters and crimes she can't help but solve.",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2023",
+      "imdb_id": "tt14269590"
     },
     {
       "id": "tt6794990",
@@ -231,6 +247,20 @@
       "imdb_id": "tt31512256"
     },
     {
+      "id": "tt35707374",
+      "type": "series",
+      "name": "Memory of a Killer",
+      "poster": "https://image.tmdb.org/t/p/w500/3kpXrWW6gmlngwgSa52IhBpjPuz.jpg",
+      "posterShape": "poster",
+      "description": "Angelo Doyle lives two totally separate lives — fearsome NYC hitman and sleepy upstate Cooperstown photocopier salesman and father. Both of them are threatened when he is diagnosed with Alzheimer's, a disease he already lost his older brother to.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt35707374"
+    },
+    {
       "id": "tt27846061",
       "type": "series",
       "name": "Ludwig",
@@ -247,48 +277,18 @@
       "imdb_id": "tt27846061"
     },
     {
-      "id": "tt0773262",
+      "id": "tt31614143",
       "type": "series",
-      "name": "Dexter",
-      "poster": "https://image.tmdb.org/t/p/w500/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
+      "name": "The Murder of JonBenét Ramsey",
+      "poster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
       "posterShape": "poster",
-      "description": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice.",
+      "description": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
       "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "releaseInfo": "2006",
-      "imdb_id": "tt0773262"
-    },
-    {
-      "id": "tt35707374",
-      "type": "series",
-      "name": "Memory of a Killer",
-      "poster": "https://image.tmdb.org/t/p/w500/3kpXrWW6gmlngwgSa52IhBpjPuz.jpg",
-      "posterShape": "poster",
-      "description": "Angelo Doyle lives two totally separate lives — fearsome NYC hitman and sleepy upstate Cooperstown photocopier salesman and father. Both of them are threatened when he is diagnosed with Alzheimer's, a disease he already lost his older brother to.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt35707374"
-    },
-    {
-      "id": "tt0106028",
-      "type": "series",
-      "name": "Homicide: Life on the Street",
-      "poster": "https://image.tmdb.org/t/p/w500/nb5310xlFjx5r9TnpKoaOTQsAlP.jpg",
-      "posterShape": "poster",
-      "description": "An American police procedural chronicling the work of a fictional version of the Baltimore Police Department's Homicide Unit.",
-      "genres": [
-        "Mystery",
         "Drama",
         "Crime"
       ],
-      "releaseInfo": "1993",
-      "imdb_id": "tt0106028"
+      "releaseInfo": "2026",
+      "imdb_id": "tt31614143"
     }
   ]
 }
