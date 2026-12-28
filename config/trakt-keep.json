@@ -1,0 +1,10 @@
+{
+  "_about": "Films that stay in Ste's Trakt Suggested Movies row even when TMDB's lists stop pointing to them. One leaves once it is watched, or is on his Not Interested, watchlist or Loved list. position is where it goes when the row lacks it. Added 28 Dec 2026 at Ste's request.",
+  "stevieragequit": [
+    {
+      "imdb": "tt12263384",
+      "title": "Extraction 2",
+      "position": 14
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 """Focused contracts for watched exclusion, returning seasons and output quality."""
 
 from collections import Counter
+from dataclasses import replace
 from datetime import datetime, timedelta, timezone
 import unittest
 
@@ -202,6 +203,10 @@ class FixtureAPI:
         if self.failure:
             raise TimeoutError("fixture upstream failure")
         parts = path.strip("/").split("/")
+        if parts[0] == "find":
+            return {media + "_results": [self.raw(d) for (m, _), d in self.details.items()
+                                         if m == media and d["external_ids"]["imdb_id"] == parts[1]]
+                    for media in ("movie", "tv")}
         if parts[0] == "discover":
             media = parts[1]
             if self.is_for_you(params) and self.for_you[media] is not None:
@@ -371,6 +376,31 @@ class EndToEndContracts(unittest.TestCase):
             self.assertGreaterEqual(result["diagnostics"]["media"][kind]["not_interested"]["suppressed_count"], 1)
         with self.assertRaises(GenerationError):
             self.run_engine(dismissed="not a list")
+
+    def test_kept_film_returns_until_watched_or_listed(self):
+        def row(**kwargs):
+            return [m["id"] for m in self.run_engine(**kwargs)["catalogues"]["movie"]["payload"]["metas"]]
+        # 500 has details, but no source ever suggests it.
+        self.api.details[("movie", 500)] = self.api.detail(500)
+        self.api.for_you_only = self.api.for_you_only | {("movie", 500)}
+        plain = row()
+        self.assertNotIn("tt500", plain)
+        keep = [{"imdb": "tt500", "position": 2}]
+        kept = row(keep_films=keep)
+        self.assertEqual(kept[1], "tt500")
+        self.assertEqual([i for i in kept if i != "tt500"], plain, "Other films keep their order")
+        self.assertEqual(row(keep_films=[{"imdb": "tt500", "position": None}])[-1], "tt500")
+        # Already suggested: left where it ranks, and never twice.
+        self.assertEqual(row(keep_films=[{"imdb": plain[-1], "position": 1}]), plain)
+        # A full row makes room instead of growing.
+        self.config = replace(self.config, catalogue_limit=len(plain))
+        full = row(keep_films=keep)
+        self.assertEqual((len(full), full[1]), (len(plain), "tt500"))
+        listed = [{"type": "movie", "movie": {"title": "Movie 500", "ids": {"imdb": "tt500", "tmdb": 500}}}]
+        for name in ("dismissed", "watchlist", "loved"):
+            self.assertNotIn("tt500", row(keep_films=keep, **{name: listed}), name)
+        self.inputs[0].append({"movie": listed[0]["movie"], "plays": 1, "last_watched_at": "2026-10-17T00:00:00Z"})
+        self.assertNotIn("tt500", row(keep_films=keep), "Watched films leave")
 
     def test_not_interested_is_a_mild_dislike_of_similar_titles_only(self):
         # A dismissed film, never a candidate: police keyword (2), its own cast.

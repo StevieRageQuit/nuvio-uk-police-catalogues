@@ -16,7 +16,7 @@ import urllib.error
 from trakt_suggested_runtime.publisher import (
     CATALOGUES, INPUT_FILES, SNAPSHOT_FILES, JsonHttpClient, JsonResponse, MdbListClient, MissingSource, RefreshError,
     SourceError, SourceFailures, TmdbClient, TraktClient, atomic_json, capped_sources,
-    load_trakt_snapshot, merge_histories, drop_not_mine, load_not_mine, undate_marked,
+    load_trakt_snapshot, merge_histories, drop_not_mine, load_not_mine, load_keep, undate_marked,
     generate_and_publish, listed_titles, load_history_snapshots, main, manifest,
     pagination_offsets, publish_result, read_page, validate_output,
     write_catalog_pages,
@@ -941,6 +941,19 @@ class TraktSnapshotContracts(unittest.TestCase):
             path.write_text(json.dumps({"someone": [{"title": "no id"}]}), encoding="utf-8")
             with self.assertRaises(RefreshError):
                 load_not_mine(path, "someone")
+
+    def test_keep_list_is_read_per_user_and_rejects_bad_rows(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "keep.json"
+            def write(rows):
+                path.write_text(json.dumps({"someone": rows}), encoding="utf-8")
+            write([{"imdb": "tt9", "title": "Film", "position": 14}, {"imdb": "tt8"}])
+            self.assertEqual(load_keep(path, "someone"), [{"imdb": "tt9", "position": 14}, {"imdb": "tt8", "position": None}])
+            self.assertEqual(load_keep(path, "else"), [])
+            for bad in ([{"title": "no id"}], [{"imdb": "tt9", "position": 0}], [{"imdb": "tt9"}, {"imdb": "tt9"}]):
+                write(bad)
+                with self.assertRaises(RefreshError):
+                    load_keep(path, "someone")
 
     def test_bulk_marked_dates_become_undated_and_real_watches_keep_theirs(self):
         films = [self.movie(n, "2026-12-11T18:31:00.000Z") for n in range(1, 4)] + [self.movie(9, "2026-12-01T21:10:00.000Z")]

@@ -1184,6 +1184,7 @@ def generate_catalogues(
     loved: Sequence[Mapping] | None = None,
     trakt_lookup: Callable[[str, Mapping | None], Any] | None = None,
     rt_lookup: Callable[[str, Any, Any], Mapping | None] | None = None,
+    keep_films: Sequence[Mapping] = (),
 ) -> dict:
     """Generate three catalogues: suggested series, suggested movies, upcoming episodes.
 
@@ -1208,6 +1209,9 @@ def generate_catalogues(
     {"tomatometer", "popcornmeter"} (0-100, None when missing; a runtime may
     stand in other critic and audience scores) or None; the best-scoring
     candidates gain a bounded bonus for high scores.
+    keep_films holds {"imdb", "position"} rows: films the viewer asked to keep. One
+    the finished film row lacks is put back at its position (default: the end)
+    until it is watched, or on the Not Interested, watchlist or Loved list.
 
     Raises GenerationError for missing/insufficient input profile or output.
     Never catch that error by publishing {"metas": []}; retain the old files.
@@ -1853,10 +1857,33 @@ def generate_catalogues(
         for card in ordered:
             unique.setdefault(card["id"], card)
         ordered = list(unique.values())
+        # Films the viewer asked to keep: added after scoring, so they change no
+        # other title's score. TMDB's lists vary by the day and can drop a film.
+        kept_films = []
+        for entry in (keep_films if kind == "movie" else ()):
+            imdb = entry["imdb"]
+            if (any(c.get("imdb_id") == imdb for c in ordered)
+                    or imdb in watched_imdb | dismissed_imdb | listed_imdb | loved_imdb):
+                continue
+            tid = w._int(runner._call("resolve", imdb, media))
+            if not tid or tid in watched_tmdb | dismissed_tmdb | listed_tmdb | loved_tmdb:
+                continue
+            detail = runner._details(tid, media)
+            poster = _safe_poster(detail.get("poster_path")) if detail else None
+            card = runner._card(detail, detail) if poster else {}
+            if card.get("imdb_id") != imdb or not card.get("title") or not card.get("id"):
+                continue
+            card.update(poster=poster, candidate_sources=["keep_list"])
+            kept_films.append((entry.get("position"), card))
+        if kept_films:
+            ordered = ordered[:(taste.film_row_limit or config.catalogue_limit) - len(kept_films)]
+            for position, card in sorted(kept_films, key=lambda k: (k[0] is None, k[0] or 0)):
+                ordered.insert(len(ordered) if position is None else position - 1, card)
         diagnostics = {"policy": asdict(policy), "profile_coverage": coverage,
                        "profile_input_count": len(items), "profile_processed_count": len(audit["processed"]),
                        "candidate_count": len(candidates), "enriched_count": len(selected),
                        "eligible_discovery_count": len(cards), "returning_count": len(returners),
+                       "keep_list_added": [c["id"] for _, c in kept_films],
                        "on_upcoming_suppressed_count": upcoming_suppressed if kind == "series" else 0,
                        "primary_crime_prefix_count": primary_prefix_count,
                        "for_you": {"returned_count": len(for_you_rank),

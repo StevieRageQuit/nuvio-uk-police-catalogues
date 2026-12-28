@@ -738,6 +738,10 @@ def merge_histories(public: Mapping[str, Any], snapshot: Mapping[str, Any]) -> d
     return merged
 
 
+# Kept films take places from suggestions, so the list stays short.
+MAX_KEEP = 20
+
+
 def load_not_mine(path: Path, username: str) -> set[str]:
     """IMDb IDs of titles someone else watched on this account (config/trakt-not-mine.json)."""
     try:
@@ -749,6 +753,23 @@ def load_not_mine(path: Path, username: str) -> set[str]:
                                             for e in entries):
         raise RefreshError("The not-mine title list is invalid")
     return {e["imdb"] for e in entries}
+
+
+def load_keep(path: Path, username: str) -> list[dict]:
+    """Films that stay in the Suggested row until watched or listed (config/trakt-keep.json)."""
+    try:
+        data = json.loads(path.read_text(encoding="utf-8-sig"))
+    except (OSError, ValueError) as error:
+        raise RefreshError("The keep list is missing or invalid") from error
+    entries = data.get(username, []) if isinstance(data, dict) else None
+    if not isinstance(entries, list) or any(
+            not isinstance(e, dict) or not re.fullmatch(r"tt[0-9]+", str(e.get("imdb", "")))
+            or not (e.get("position") is None or (type(e["position"]) is int and e["position"] >= 1))
+            for e in entries):
+        raise RefreshError("The keep list is invalid")
+    if len(entries) > MAX_KEEP or len({e["imdb"] for e in entries}) != len(entries):
+        raise RefreshError("The keep list is too long or repeats a film")
+    return [{"imdb": e["imdb"], "position": e.get("position")} for e in entries]
 
 
 def drop_not_mine(histories: Mapping[str, Any], imdb_ids: set[str]) -> tuple[dict[str, Any], int]:
@@ -995,6 +1016,7 @@ def generate_and_publish(
     now: datetime | None = None, addon_id: str = DEFAULT_ADDON_ID,
     private_diagnostics: Path | None = None, profile: str | None = None,
     trakt_lookup: Callable | None = None, rt_lookup: Callable | None = None,
+    keep_films: list[dict] | None = None,
 ) -> dict[str, int]:
     if generator is None:
         from trakt_suggested_engine import generate_catalogues
@@ -1025,6 +1047,8 @@ def generate_and_publish(
         extra["trakt_lookup"] = trakt_lookup
     if rt_lookup is not None:
         extra["rt_lookup"] = rt_lookup
+    if keep_films:
+        extra["keep_films"] = keep_films
     if profile is not None:
         extra["config"] = EngineConfig(profile=profile)
     result = generator(
@@ -1075,6 +1099,8 @@ def main(argv: list[str] | None = None) -> int:
                         help="Treat bulk-marked watch dates as undated in the taste profile")
     parser.add_argument("--not-mine", type=Path,
                         help="JSON of titles someone else watched on the account, per Trakt username")
+    parser.add_argument("--keep", type=Path,
+                        help="JSON of films to keep in the Suggested row, per Trakt username")
     parser.add_argument("--validate-only", action="store_true")
     args = parser.parse_args(argv)
     failures = SourceFailures()
@@ -1142,6 +1168,9 @@ def main(argv: list[str] | None = None) -> int:
         if args.not_mine:
             histories, dropped = drop_not_mine(histories, load_not_mine(args.not_mine, username))
             snapshot_note += f", not mine {dropped}"
+        keep_films = load_keep(args.keep, username) if args.keep else []
+        if args.keep:
+            snapshot_note += f", keep list {len(keep_films)}"
         if snapshot is None:
             if capped and in_actions:
                 print("::warning title=Trakt public reads look capped::" + ", ".join(capped) +
@@ -1151,6 +1180,7 @@ def main(argv: list[str] | None = None) -> int:
                 histories, tmdb, trakt.seasons, args.output, failures=failures,
                 now=datetime.now(timezone.utc), addon_id=args.addon_id, private_diagnostics=args.private_diagnostics,
                 profile=profile, trakt_lookup=trakt.title_lookup, rt_lookup=mdblist,
+                keep_films=keep_films,
             )
         finally:
             if mdblist:
