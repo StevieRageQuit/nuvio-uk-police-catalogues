@@ -152,20 +152,6 @@
       "imdb_id": "tt5013056"
     },
     {
-      "id": "tt36413910",
-      "type": "movie",
-      "name": "The Mosquito Bowl",
-      "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "posterShape": "poster",
-      "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
-      "genres": [
-        "War",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt36413910"
-    },
-    {
       "id": "tt36042156",
       "type": "movie",
       "name": "The Punisher: One Last Kill",
@@ -179,6 +165,20 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt36042156"
+    },
+    {
+      "id": "tt36413910",
+      "type": "movie",
+      "name": "The Mosquito Bowl",
+      "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "posterShape": "poster",
+      "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
+      "genres": [
+        "War",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt36413910"
     },
     {
       "id": "tt1631867",
