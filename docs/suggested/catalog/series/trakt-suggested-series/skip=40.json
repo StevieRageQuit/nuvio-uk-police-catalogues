@@ -72,20 +72,6 @@
       "imdb_id": "tt6486762"
     },
     {
-      "id": "tt3516878",
-      "type": "series",
-      "name": "Secrets and Lies",
-      "poster": "https://image.tmdb.org/t/p/w500/y1HaNebKAtwHOSpC3T3NTChoKtJ.jpg",
-      "posterShape": "poster",
-      "description": "Detective Andrea Cornell is a tough, thorough Homicide Detective who leaves no stone unturned. Her unwavering dedication to her job makes her the most formidable opponent - or a highly valuable ally.",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "2015",
-      "imdb_id": "tt3516878"
-    },
-    {
       "id": "tt10327830",
       "type": "series",
       "name": "For Life",
@@ -288,6 +274,20 @@
       ],
       "releaseInfo": "2006",
       "imdb_id": "tt0773262"
+    },
+    {
+      "id": "tt35707374",
+      "type": "series",
+      "name": "Memory of a Killer",
+      "poster": "https://image.tmdb.org/t/p/w500/3kpXrWW6gmlngwgSa52IhBpjPuz.jpg",
+      "posterShape": "poster",
+      "description": "Angelo Doyle lives two totally separate lives — fearsome NYC hitman and sleepy upstate Cooperstown photocopier salesman and father. Both of them are threatened when he is diagnosed with Alzheimer's, a disease he already lost his older brother to.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt35707374"
     }
   ]
 }
