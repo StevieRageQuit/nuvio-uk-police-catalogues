@@ -1849,7 +1849,7 @@
         "id": 273233,
         "name": "Crimewatch Caught",
         "first_air_date": "2024-10-21",
-        "last_air_date": "2025-11-07",
+        "last_air_date": "2026-11-06",
         "poster_path": "/pL6oQunbzxvX9T15CsGbXwy4q9Z.jpg",
         "backdrop_path": "/5tLwcTtYiRLBIh69iQdPghcwRkJ.jpg",
         "overview": "From the team behind Crimewatch, this brand new series tells the most dramatic and heartbreaking stories of how detectives have solved their most complex cases.",
@@ -3119,7 +3119,7 @@
           }
         ],
         "external_ids": {
-          "imdb_id": null
+          "imdb_id": "tt53800820"
         },
         "last_episode_to_air": {
           "air_date": "2026-11-29"
