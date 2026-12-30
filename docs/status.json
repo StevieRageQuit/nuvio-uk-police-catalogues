@@ -1,5 +1,5 @@
 {
-  "updatedAtUtc": "2026-12-30T06:55:08+00:00",
+  "updatedAtUtc": "2026-12-30T14:32:48+00:00",
   "counts": {
     "on-duty": 35,
     "police-investigations": 43,
@@ -13,7 +13,7 @@
   },
   "reviewCandidates": 0,
   "scanPages": 249,
-  "screenedCandidates": 419,
+  "screenedCandidates": 417,
   "firstAirCutoff": "2021-12-30",
   "oldSeriesLastAirCutoff": "2024-12-28",
   "discoveryPolicy": "Every new programme waits in the review queue for approval; nothing is added automatically.",
