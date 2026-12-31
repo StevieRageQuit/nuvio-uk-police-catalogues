@@ -1,18 +1,28 @@
 {
   "schema": 1,
-  "candidates": [],
-  "notOnTmdb": [
+  "candidates": [
     {
-      "tvmazeId": 96631,
-      "name": "The Pembrokeshire Murderer: Do We Know the Truth?",
+      "tmdbId": 347578,
+      "name": "The Pembrokeshire Murderer: Do We Know The Truth?",
+      "category": "true-crime",
+      "score": 9,
+      "firstAir": "2026-12-30",
+      "lastAir": "2026-12-30",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "observations": 1,
+      "status": "pending",
+      "eligibleForAuto": true,
+      "needsArtwork": false,
       "network": "Sky Documentaries",
-      "premiered": "2026-12-30",
-      "lastAired": "2026-12-30",
-      "imdb": null,
-      "tvdb": null,
-      "overview": "The Pembrokeshire Murderer: Do We Know the Truth? re-examines evidence from this landmark investigation and asks important questions about a case that was closed in 2011.The series brings together previously unseen material and archive, fir",
-      "url": "https://www.tvmaze.com/shows/96631/the-pembrokeshire-murderer-do-we-know-the-truth"
-    },
+      "imdbId": null,
+      "episodes": 3,
+      "seasons": 1,
+      "overview": "A three-part true crime documentary revisits one of Wales' most notorious murder investigations. Watch The Pembrokeshire Murderer: Do We Know The Truth?",
+      "source": "tvmaze"
+    }
+  ],
+  "notOnTmdb": [
     {
       "tvmazeId": 88740,
       "name": "Don't Open the Door",
