@@ -281,19 +281,18 @@
       "imdb_id": "tt38058097"
     },
     {
-      "id": "tt31378509",
+      "id": "tt36408401",
       "type": "movie",
-      "name": "Dune: Part Three",
-      "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "posterShape": "poster",
-      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "genres": [
-        "Science Fiction",
-        "Drama",
-        "Action"
+        "Comedy",
+        "Crime"
       ],
       "releaseInfo": "2026",
-      "imdb_id": "tt31378509"
+      "imdb_id": "tt36408401"
     }
   ]
 }
