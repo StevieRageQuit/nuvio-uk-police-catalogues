@@ -944,6 +944,13 @@ class SteProfile:
     loved_seed_kinds = frozenset({"series", "movie"})
     loved_vote_weight = .10
     loved_vote_cap = 3
+    # His own scores (Ste, 1 January 2027; None = off): a watched show rated this high
+    # joins the Loved list; a film only counts as strongly in the taste profile, as one
+    # favourite's lookalikes took over the row. Any title rated this low, watched or
+    # not, joins the Not Interested list unless it is Loved, and seeds nothing.
+    # Scores between leave the title to its viewing.
+    rating_loved_minimum = 9
+    rating_disliked_maximum = 4
     # One Loved show's recommendation list alone is noisy: a title nothing but
     # Loved seeds found needs this many Loved votes (Ste, 27 October 2026).
     loved_only_min_votes = 2
@@ -1022,6 +1029,11 @@ class SteProfile:
         """Sort key for a themed history seed; None when the title is not themed."""
         return theme["organised_crime"] if theme["gangster_priority"] else None
 
+    def disliked(self, item: Mapping) -> bool:
+        """Rated low by him; the Loved list wins over a low score."""
+        return (self.rating_disliked_maximum is not None and not item.get("loved")
+                and item.get("rating") is not None and item["rating"] <= self.rating_disliked_maximum)
+
     def evidence(self, item: Mapping, now: datetime) -> float:
         """Taste evidence for one history item: watched, then watchlist, then ratings.
 
@@ -1031,11 +1043,18 @@ class SteProfile:
         REWATCH_BONUS and binge_bonus unless dropped). The watchlist adds
         WATCHLIST_EVIDENCE elsewhere. A title rated but not watched counts
         least: 0.4 loved, 0.3 liked, 0.2 otherwise. Decay is Watchly's. A title
-        on the Loved list counts LOVED_EVIDENCE and does not fade.
+        on the Loved list, or a film rated as high, counts LOVED_EVIDENCE
+        and does not fade. One he rated low counts nothing here: it joins the Not
+        Interested list, which counts against it.
         """
         if item.get("loved"):
             return LOVED_EVIDENCE
+        if self.disliked(item):
+            return 0.
         plays = w._num(item.get("watch_count"), 1)
+        if (self.rating_loved_minimum is not None and item.get("type") == "movie" and plays >= 1
+                and w._num(item.get("rating")) >= self.rating_loved_minimum):
+            return LOVED_EVIDENCE
         viewing = item.get("viewing")
         if viewing:
             base = VIEWING_EVIDENCE[viewing["pattern"]]
@@ -1056,8 +1075,9 @@ class SteProfile:
         ratings: a Loved or rewatched show is "loved", and a dropped or
         rated-only show is no seed.
         """
+        items = [i for i in items if not self.disliked(i)]
         if kind != "series" or not self.series_viewing:
-            return list(items)
+            return items
         return [dict(i, rating=None) for i in items
                 if i.get("loved") or (i.get("viewing") and i["viewing"]["pattern"] != "dropped")]
 
@@ -1249,6 +1269,16 @@ def generate_catalogues(
     loved = () if loved is None or not taste.uses_loved_list else loved
     if not isinstance(loved, (list, tuple)):
         raise GenerationError("Invalid list input: loved")
+    if taste.rating_loved_minimum is not None:
+        listed, watched = dismissed_ids(loved, "series")[0], dismissed_ids(watched_shows, "series")[0]
+        loved = [*loved, *(r for r in rated_shows if w._num(r.get("rating")) >= taste.rating_loved_minimum
+                           and dismissed_ids([r], "series")[0] & watched - listed)]
+    if taste.rating_disliked_maximum is not None:
+        for kind, rows in (("movie", rated_movies), ("series", rated_shows)):
+            settled = dismissed_ids([*dismissed, *loved], kind)[0]
+            dismissed = [*dismissed, *(r for r in rows if r.get("rating") is not None
+                                       and w._num(r["rating"]) <= taste.rating_disliked_maximum
+                                       and not dismissed_ids([r], kind)[0] & settled)]
     if not watched_movies or not watched_shows:
         raise GenerationError("Both movie and series watched histories are required; retain existing catalogues")
     history = w.history_from_trakt(watched_movies, watched_shows, rated_movies, rated_shows)

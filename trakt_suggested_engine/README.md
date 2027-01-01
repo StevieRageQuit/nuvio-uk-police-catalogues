@@ -260,6 +260,18 @@ nothing.
 - **New & Upcoming** was unchanged.
 - **The floor:** 7.0 was chosen over 6.8, which would have kept Mutiny, Normal, Shelter, Fuze and Shantaram.
 
+## Scores in place of the two lists (Ste, since 1 January 2027)
+
+Ste scores titles in Nuvio, which saves to Trakt, rather than adding to the Loved
+and Not Interested lists. Both lists are still read, so nothing had to be re-scored.
+
+- **9 or 10** (`rating_loved_minimum`): a watched show joins the Loved list. A watched film
+  counts as strongly (2.0, not fading) in the taste profile but doesn't seed or vote: in
+  the first preview one favourite's lookalikes took over the film row.
+- **1 to 4** (`rating_disliked_maximum`): the title joins Not Interested, watched or not, so it
+  leaves every row, New & Upcoming included, and seeds nothing. The Loved list wins.
+- **5 to 8**: the viewing decides, as before.
+
 ## Series taste from the Loved list (Ste, since 27 October 2026)
 
 Four of Ste's 16 Loved shows could never have been suggested: Suits,

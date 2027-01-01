@@ -965,10 +965,18 @@ class ViewingContracts(unittest.TestCase):
                  {"imdb_id": "tt3", "viewing": {"pattern": "finished"}, "rating": 3},
                  {"imdb_id": "tt4", "loved": True, "rating": 2}]
         pool = PROFILES["ste"].seed_pool(items, "series")
-        self.assertEqual([i["imdb_id"] for i in pool], ["tt3", "tt4"])
+        self.assertEqual([i["imdb_id"] for i in pool], ["tt4"], "a low score seeds nothing unless Loved")
         self.assertTrue(all(i["rating"] is None for i in pool))
-        self.assertEqual(w._bucket(pool[1]), "loved")
-        self.assertEqual(len(PROFILES["ste"].seed_pool(items, "movie")), 4)
+        self.assertEqual(w._bucket(pool[0]), "loved")
+        self.assertEqual(len(PROFILES["ste"].seed_pool(items, "movie")), 3)
+
+    def test_low_scores_leave_the_viewing_evidence_to_the_dismissal(self):
+        ste = PROFILES["ste"]
+        for last in (NOW.isoformat(), "2020-01-01T00:00:00Z"):
+            watched = {"watch_count": 2, "completion": 1., "last_watched": last}
+            self.assertEqual(ste.evidence(dict(watched, rating=4), NOW), 0.)
+            self.assertEqual(ste.evidence(dict(watched, rating=1, loved=True), NOW), LOVED_EVIDENCE)
+        self.assertEqual(ste.evidence(dict(watched, rating=5), NOW), ste.evidence(watched, NOW))
 
 
 class TrustedSignalContracts(unittest.TestCase):
@@ -1135,6 +1143,55 @@ class SeriesTasteContracts(unittest.TestCase):
         four, none = scores((600, 606, 607, 608), .05), scores((600, 606, 607, 608), 0.)
         self.assertEqual(four["Movie 203"]["loved_votes"], 4)
         self.assertAlmostEqual(four["Movie 203"]["score"] - none["Movie 203"]["score"], .15, places=3)
+
+    def test_a_low_score_hides_like_not_interested_unless_loved(self):
+        before = self.run_engine()
+        metas = before["catalogues"]["movie"]["payload"]["metas"]
+        imdb = metas[0]["id"]
+        film = {"ids": {"imdb": imdb, "tmdb": int(imdb[2:])}, "title": "Unwatched"}
+        listed = [{"type": "movie", "movie": film, "listed_at": "2026-10-17T00:00:00Z"}]
+
+        def ids(result):
+            return [m["id"] for m in result["catalogues"]["movie"]["payload"]["metas"]]
+
+        by_list = ids(self.run_engine(dismissed=listed))
+        self.assertNotIn(imdb, by_list)
+        for rating, hidden in ((4, True), (1, True), (5, False)):
+            self.inputs[2] = [{"movie": film, "rating": rating, "rated_at": "2026-10-17T00:00:00Z"}]
+            result = self.run_engine()
+            self.assertEqual(imdb not in ids(result), hidden, rating)
+            self.assertEqual(result["diagnostics"]["input_counts"]["not_interested"], int(hidden))
+        self.inputs[2][0]["rating"] = 1
+        self.assertEqual(self.run_engine(dismissed=listed)["diagnostics"]["input_counts"]["not_interested"], 1,
+                         "a title on both counts once")
+        self.assertEqual(self.run_engine(loved=listed)["diagnostics"]["input_counts"]["not_interested"], 0,
+                         "Loved wins")
+
+    def test_a_watched_show_rated_low_leaves_new_and_upcoming(self):
+        show = self.inputs[1][0]["show"]
+        imdb = show["ids"]["imdb"]
+        for rating, count in ((5, 0), (4, 1)):
+            self.inputs[3] = [{"show": show, "rating": rating, "rated_at": "2026-10-17T00:00:00Z"}]
+            result = self.run_engine()
+            self.assertEqual(result["diagnostics"]["input_counts"]["not_interested"], count)
+        upcoming = result["catalogues"]["upcoming"]["payload"]["metas"]
+        self.assertNotIn(imdb, [m["id"] for m in upcoming])
+
+    def test_a_film_rated_nine_shapes_taste_without_seeding_or_voting(self):
+        film = {"ids": {"tmdb": 1, "imdb": "tt1"}, "title": "Seen"}
+        self.inputs[2] = [{"movie": film, "rating": 9, "rated_at": "2026-10-17T00:00:00Z"}]
+        diagnostics = self.run_engine(loved=[])["diagnostics"]
+        self.assertEqual(diagnostics["media"]["movie"]["loved_seeds"]["titles"], [])
+        ste = PROFILES["ste"]
+        seen = {"type": "movie", "watch_count": 1, "completion": 1., "last_watched": "2020-01-01T00:00:00Z"}
+        self.assertEqual(ste.evidence(dict(seen, rating=9), NOW), LOVED_EVIDENCE)
+        self.assertEqual(ste.evidence(dict(seen, rating=8), NOW), ste.evidence(seen, NOW))
+
+    def test_a_watched_show_rated_nine_counts_as_loved_once(self):
+        show = self.inputs[1][0]["show"]
+        for rating, loved, expected in ((8, [], 0), (9, [], 1), (9, [{"type": "show", "show": show}], 1)):
+            self.inputs[3] = [{"show": show, "rating": rating, "rated_at": "2026-10-17T00:00:00Z"}]
+            self.assertEqual(self.run_engine(loved=loved)["diagnostics"]["input_counts"]["loved"], expected)
 
     def test_a_loved_film_seeds_films_and_votes_for_them(self):
         self.api.details[("movie", 109)] = self.api.detail(109)
