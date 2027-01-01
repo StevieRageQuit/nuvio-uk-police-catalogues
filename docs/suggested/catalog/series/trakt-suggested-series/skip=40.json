@@ -1,6 +1,36 @@
 {
   "metas": [
     {
+      "id": "tt7491982",
+      "type": "series",
+      "name": "FBI",
+      "poster": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
+      "posterShape": "poster",
+      "description": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe.",
+      "genres": [
+        "Crime",
+        "Action & Adventure",
+        "Drama"
+      ],
+      "releaseInfo": "2018",
+      "imdb_id": "tt7491982"
+    },
+    {
+      "id": "tt2953250",
+      "type": "series",
+      "name": "Shining Girls",
+      "poster": "https://image.tmdb.org/t/p/w500/qmN97JxhZHgCThRqgzaiSF7C2mj.jpg",
+      "posterShape": "poster",
+      "description": "Years after a brutal attack left her in a constantly shifting reality, Kirby Mazrachi learns that a recent murder is linked to her assault. She teams with veteran reporter Dan Velazquez to understand her ever-changing present—and confront her past.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Crime"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt2953250"
+    },
+    {
       "id": "tt2017109",
       "type": "series",
       "name": "Banshee",
@@ -27,6 +57,20 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt37063558"
+    },
+    {
+      "id": "tt30796986",
+      "type": "series",
+      "name": "NCIS: Origins",
+      "poster": "https://image.tmdb.org/t/p/w500/rntvbFEFReEHTkFwbSHhsLwilpO.jpg",
+      "posterShape": "poster",
+      "description": "In 1991, years prior to the events of NCIS, Leroy Jethro Gibbs starts his career as a newly minted special agent at the fledgling NCIS Camp Pendleton office, where he forges his place on a gritty, ragtag team led by NCIS legend Mike Franks.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt30796986"
     },
     {
       "id": "tt8550800",
@@ -142,20 +186,6 @@
       "imdb_id": "tt3340712"
     },
     {
-      "id": "tt6964748",
-      "type": "series",
-      "name": "Alex Rider",
-      "poster": "https://image.tmdb.org/t/p/w500/7VkzkvA0XckUClWrlkt4fnmTrkL.jpg",
-      "posterShape": "poster",
-      "description": "Alex Rider is an ordinary teenager enlisted to work on behalf of MI6, where he uses skills he didn't know he had to become an extraordinary spy.",
-      "genres": [
-        "Drama",
-        "Action & Adventure"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt6964748"
-    },
-    {
       "id": "tt5348176",
       "type": "series",
       "name": "Barry",
@@ -171,19 +201,46 @@
       "imdb_id": "tt5348176"
     },
     {
-      "id": "tt6794990",
+      "id": "tt6932244",
       "type": "series",
-      "name": "Absentia",
-      "poster": "https://image.tmdb.org/t/p/w500/t3yVaAlmCLBwbqTrKGcWHwuCmkh.jpg",
+      "name": "Hanna",
+      "poster": "https://image.tmdb.org/t/p/w500/iYUtjx1EN4SVTgxd2TB4cZTGSQb.jpg",
       "posterShape": "poster",
-      "description": "A missing FBI agent reappears six years after being declared dead.",
+      "description": "Follow the journey of an extraordinary young girl as she evades the relentless pursuit of an off-book CIA agent and tries to unearth the truth behind who she is.",
       "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
+        "Action & Adventure",
+        "Drama"
       ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt6794990"
+      "releaseInfo": "2019",
+      "imdb_id": "tt6932244"
+    },
+    {
+      "id": "tt9698480",
+      "type": "series",
+      "name": "The Stranger",
+      "poster": "https://image.tmdb.org/t/p/w500/qKtjZ6f8ip6M7pYiDcVs0QXUAly.jpg",
+      "posterShape": "poster",
+      "description": "When a stranger makes a shocking claim about his wife, Adam Price's life upends as he becomes entangled in a web of secrets.",
+      "genres": [
+        "Mystery",
+        "Crime"
+      ],
+      "releaseInfo": "2020",
+      "imdb_id": "tt9698480"
+    },
+    {
+      "id": "tt1592154",
+      "type": "series",
+      "name": "Nikita",
+      "poster": "https://image.tmdb.org/t/p/w500/762vNuJRCKv4Dw27cSza77YTvJz.jpg",
+      "posterShape": "poster",
+      "description": "Nikita will stop at nothing to expose and destroy Division, the secret U.S. agency who trained her as a spy and assassin.",
+      "genres": [
+        "Drama",
+        "Action & Adventure"
+      ],
+      "releaseInfo": "2010",
+      "imdb_id": "tt1592154"
     },
     {
       "id": "tt7335184",
@@ -201,32 +258,19 @@
       "imdb_id": "tt7335184"
     },
     {
-      "id": "tt9698480",
+      "id": "tt6794990",
       "type": "series",
-      "name": "The Stranger",
-      "poster": "https://image.tmdb.org/t/p/w500/qKtjZ6f8ip6M7pYiDcVs0QXUAly.jpg",
+      "name": "Absentia",
+      "poster": "https://image.tmdb.org/t/p/w500/t3yVaAlmCLBwbqTrKGcWHwuCmkh.jpg",
       "posterShape": "poster",
-      "description": "When a stranger makes a shocking claim about his wife, Adam Price's life upends as he becomes entangled in a web of secrets.",
-      "genres": [
-        "Mystery",
-        "Crime"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt9698480"
-    },
-    {
-      "id": "tt14269590",
-      "type": "series",
-      "name": "Poker Face",
-      "poster": "https://image.tmdb.org/t/p/w500/8Xm5dyMQC9whMJKnGdFugUAW73C.jpg",
-      "posterShape": "poster",
-      "description": "Follow Charlie Cale, a woman with an extraordinary ability to tell when someone is lying, as she hits the road and, at every stop, encounters a new cast of characters and crimes she can't help but solve.",
+      "description": "A missing FBI agent reappears six years after being declared dead.",
       "genres": [
         "Crime",
+        "Drama",
         "Mystery"
       ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt14269590"
+      "releaseInfo": "2017",
+      "imdb_id": "tt6794990"
     },
     {
       "id": "tt31512256",
@@ -242,51 +286,6 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt31512256"
-    },
-    {
-      "id": "tt27846061",
-      "type": "series",
-      "name": "Ludwig",
-      "poster": "https://image.tmdb.org/t/p/w500/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
-      "posterShape": "poster",
-      "description": "John Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his brother's identity in a quest to discover his whereabouts.",
-      "genres": [
-        "Mystery",
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt27846061"
-    },
-    {
-      "id": "tt0773262",
-      "type": "series",
-      "name": "Dexter",
-      "poster": "https://image.tmdb.org/t/p/w500/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
-      "posterShape": "poster",
-      "description": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "releaseInfo": "2006",
-      "imdb_id": "tt0773262"
-    },
-    {
-      "id": "tt35707374",
-      "type": "series",
-      "name": "Memory of a Killer",
-      "poster": "https://image.tmdb.org/t/p/w500/3kpXrWW6gmlngwgSa52IhBpjPuz.jpg",
-      "posterShape": "poster",
-      "description": "Angelo Doyle lives two totally separate lives — fearsome NYC hitman and sleepy upstate Cooperstown photocopier salesman and father. Both of them are threatened when he is diagnosed with Alzheimer's, a disease he already lost his older brother to.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt35707374"
     }
   ]
 }

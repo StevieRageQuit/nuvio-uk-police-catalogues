@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt18923754",
+      "type": "series",
+      "name": "Daredevil: Born Again",
+      "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
+      "posterShape": "poster",
+      "description": "Matt Murdock, a blind lawyer with heightened abilities, is fighting for justice through his bustling law firm, while former mob boss Wilson Fisk pursues his own political endeavors in New York. When their past identities begin to emerge, both men find themselves on an inevitable collision course.",
+      "genres": [
+        "Drama",
+        "Action & Adventure",
+        "Crime"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt18923754"
+    },
+    {
       "id": "tt0903747",
       "type": "series",
       "name": "Breaking Bad",
@@ -87,6 +102,22 @@
       "imdb_id": "tt34771210"
     },
     {
+      "id": "tt5164196",
+      "type": "series",
+      "name": "Lethal Weapon",
+      "poster": "https://image.tmdb.org/t/p/w500/grGOtTZ0OfNQoWnNtdJOiY1LB8e.jpg",
+      "posterShape": "poster",
+      "description": "A slightly unhinged former Navy SEAL lands a job as a police officer in Los Angeles where he's partnered with a veteran detective trying to keep maintain a low stress level in his life.",
+      "genres": [
+        "Action & Adventure",
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "releaseInfo": "2016",
+      "imdb_id": "tt5164196"
+    },
+    {
       "id": "tt32559610",
       "type": "series",
       "name": "Countdown",
@@ -116,20 +147,6 @@
       "imdb_id": "tt33035373"
     },
     {
-      "id": "tt17677860",
-      "type": "series",
-      "name": "Presumed Innocent",
-      "poster": "https://image.tmdb.org/t/p/w500/7MXg0BxuSRWz2yKc03M40du2mrc.jpg",
-      "posterShape": "poster",
-      "description": "A horrific murder upends the Chicago Prosecuting Attorney's Office when one of its own is suspected of the crime—leaving the accused fighting to keep his family together.",
-      "genres": [
-        "Drama",
-        "Mystery"
-      ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt17677860"
-    },
-    {
       "id": "tt10405370",
       "type": "series",
       "name": "SAS Rogue Heroes",
@@ -143,6 +160,20 @@
       ],
       "releaseInfo": "2022",
       "imdb_id": "tt10405370"
+    },
+    {
+      "id": "tt17677860",
+      "type": "series",
+      "name": "Presumed Innocent",
+      "poster": "https://image.tmdb.org/t/p/w500/7MXg0BxuSRWz2yKc03M40du2mrc.jpg",
+      "posterShape": "poster",
+      "description": "A horrific murder upends the Chicago Prosecuting Attorney's Office when one of its own is suspected of the crime—leaving the accused fighting to keep his family together.",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt17677860"
     },
     {
       "id": "tt14582876",
@@ -234,6 +265,20 @@
       "imdb_id": "tt10155688"
     },
     {
+      "id": "tt6964748",
+      "type": "series",
+      "name": "Alex Rider",
+      "poster": "https://image.tmdb.org/t/p/w500/7VkzkvA0XckUClWrlkt4fnmTrkL.jpg",
+      "posterShape": "poster",
+      "description": "Alex Rider is an ordinary teenager enlisted to work on behalf of MI6, where he uses skills he didn't know he had to become an extraordinary spy.",
+      "genres": [
+        "Drama",
+        "Action & Adventure"
+      ],
+      "releaseInfo": "2020",
+      "imdb_id": "tt6964748"
+    },
+    {
       "id": "tt4258440",
       "type": "series",
       "name": "River",
@@ -247,52 +292,6 @@
       ],
       "releaseInfo": "2015",
       "imdb_id": "tt4258440"
-    },
-    {
-      "id": "tt7491982",
-      "type": "series",
-      "name": "FBI",
-      "poster": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
-      "posterShape": "poster",
-      "description": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe.",
-      "genres": [
-        "Crime",
-        "Action & Adventure",
-        "Drama"
-      ],
-      "releaseInfo": "2018",
-      "imdb_id": "tt7491982"
-    },
-    {
-      "id": "tt5164196",
-      "type": "series",
-      "name": "Lethal Weapon",
-      "poster": "https://image.tmdb.org/t/p/w500/grGOtTZ0OfNQoWnNtdJOiY1LB8e.jpg",
-      "posterShape": "poster",
-      "description": "A slightly unhinged former Navy SEAL lands a job as a police officer in Los Angeles where he's partnered with a veteran detective trying to keep maintain a low stress level in his life.",
-      "genres": [
-        "Action & Adventure",
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "releaseInfo": "2016",
-      "imdb_id": "tt5164196"
-    },
-    {
-      "id": "tt2953250",
-      "type": "series",
-      "name": "Shining Girls",
-      "poster": "https://image.tmdb.org/t/p/w500/qmN97JxhZHgCThRqgzaiSF7C2mj.jpg",
-      "posterShape": "poster",
-      "description": "Years after a brutal attack left her in a constantly shifting reality, Kirby Mazrachi learns that a recent murder is linked to her assault. She teams with veteran reporter Dan Velazquez to understand her ever-changing present—and confront her past.",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Crime"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt2953250"
     }
   ]
 }
