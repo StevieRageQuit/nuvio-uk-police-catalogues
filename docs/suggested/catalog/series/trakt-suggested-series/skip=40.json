@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tt5853176",
+      "type": "series",
+      "name": "The Good Fight",
+      "poster": "https://image.tmdb.org/t/p/w500/8qoOHOfbUbrCcHZnDVxGcwOWinV.jpg",
+      "posterShape": "poster",
+      "description": "Picking up one year after the events of the final broadcast episode of \"The Good Wife\", an enormous financial scam has destroyed the reputation of a young lawyer, Maia Rindell, while simultaneously wiping out her mentor and godmother Diane Lockhart's savings. Forced out of her law firm, now called \"Lockhart, Deckler, Gussman, Lee, Lyman, Gilbert, Lurie, Kagan, Tannebaum & Associates\", they join Lucca Quinn at one of Chicago's preeminent law firms.",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2017",
+      "imdb_id": "tt5853176"
+    },
+    {
       "id": "tt6964748",
       "type": "series",
       "name": "Alex Rider",
@@ -13,19 +26,6 @@
       ],
       "releaseInfo": "2020",
       "imdb_id": "tt6964748"
-    },
-    {
-      "id": "tt5853176",
-      "type": "series",
-      "name": "The Good Fight",
-      "poster": "https://image.tmdb.org/t/p/w500/8qoOHOfbUbrCcHZnDVxGcwOWinV.jpg",
-      "posterShape": "poster",
-      "description": "Picking up one year after the events of the final broadcast episode of \"The Good Wife\", an enormous financial scam has destroyed the reputation of a young lawyer, Maia Rindell, while simultaneously wiping out her mentor and godmother Diane Lockhart's savings. Forced out of her law firm, now called \"Lockhart, Deckler, Gussman, Lee, Lyman, Gilbert, Lurie, Kagan, Tannebaum & Associates\", they join Lucca Quinn at one of Chicago's preeminent law firms.",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt5853176"
     },
     {
       "id": "tt6866266",
@@ -100,6 +100,20 @@
       "imdb_id": "tt37063558"
     },
     {
+      "id": "tt10327830",
+      "type": "series",
+      "name": "For Life",
+      "poster": "https://image.tmdb.org/t/p/w500/2WeCMpWSrOOJNXoruq5bq8qmKEx.jpg",
+      "posterShape": "poster",
+      "description": "A prisoner becomes a lawyer, litigating cases for other inmates while fighting to overturn his own life sentence for a crime he didn’t commit.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2020",
+      "imdb_id": "tt10327830"
+    },
+    {
       "id": "tt5348176",
       "type": "series",
       "name": "Barry",
@@ -113,20 +127,6 @@
       ],
       "releaseInfo": "2018",
       "imdb_id": "tt5348176"
-    },
-    {
-      "id": "tt10327830",
-      "type": "series",
-      "name": "For Life",
-      "poster": "https://image.tmdb.org/t/p/w500/2WeCMpWSrOOJNXoruq5bq8qmKEx.jpg",
-      "posterShape": "poster",
-      "description": "A prisoner becomes a lawyer, litigating cases for other inmates while fighting to overturn his own life sentence for a crime he didn’t commit.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt10327830"
     },
     {
       "id": "tt6932244",
@@ -143,18 +143,18 @@
       "imdb_id": "tt6932244"
     },
     {
-      "id": "tt1592154",
+      "id": "tt3340712",
       "type": "series",
-      "name": "Nikita",
-      "poster": "https://image.tmdb.org/t/p/w500/762vNuJRCKv4Dw27cSza77YTvJz.jpg",
+      "name": "19-2",
+      "poster": "https://image.tmdb.org/t/p/w500/3UVgpebTCmlW8URV1Y7KlN1mWJl.jpg",
       "posterShape": "poster",
-      "description": "Nikita will stop at nothing to expose and destroy Division, the secret U.S. agency who trained her as a spy and assassin.",
+      "description": "The day-to-day life of two unwilling partners of the Montreal Police Department, Officers Nick Barron and Ben Chartier. These two beat cops patrol the urban sprawl of downtown's 19th district, in cruiser No. 2. 19-2 is about the tensions and bonds that develop between two incompatible men of very different temperaments and life experiences. Over time, Nick and Ben's mistrust and antagonism for each other give way to moments of mutual respect and a wavering chance at a true partnership.",
       "genres": [
-        "Drama",
-        "Action & Adventure"
+        "Crime",
+        "Drama"
       ],
-      "releaseInfo": "2010",
-      "imdb_id": "tt1592154"
+      "releaseInfo": "2014",
+      "imdb_id": "tt3340712"
     },
     {
       "id": "tt7335184",
@@ -172,6 +172,20 @@
       "imdb_id": "tt7335184"
     },
     {
+      "id": "tt1592154",
+      "type": "series",
+      "name": "Nikita",
+      "poster": "https://image.tmdb.org/t/p/w500/762vNuJRCKv4Dw27cSza77YTvJz.jpg",
+      "posterShape": "poster",
+      "description": "Nikita will stop at nothing to expose and destroy Division, the secret U.S. agency who trained her as a spy and assassin.",
+      "genres": [
+        "Drama",
+        "Action & Adventure"
+      ],
+      "releaseInfo": "2010",
+      "imdb_id": "tt1592154"
+    },
+    {
       "id": "tt5193358",
       "type": "series",
       "name": "Wanted",
@@ -184,20 +198,6 @@
       ],
       "releaseInfo": "2016",
       "imdb_id": "tt5193358"
-    },
-    {
-      "id": "tt3340712",
-      "type": "series",
-      "name": "19-2",
-      "poster": "https://image.tmdb.org/t/p/w500/3UVgpebTCmlW8URV1Y7KlN1mWJl.jpg",
-      "posterShape": "poster",
-      "description": "The day-to-day life of two unwilling partners of the Montreal Police Department, Officers Nick Barron and Ben Chartier. These two beat cops patrol the urban sprawl of downtown's 19th district, in cruiser No. 2. 19-2 is about the tensions and bonds that develop between two incompatible men of very different temperaments and life experiences. Over time, Nick and Ben's mistrust and antagonism for each other give way to moments of mutual respect and a wavering chance at a true partnership.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2014",
-      "imdb_id": "tt3340712"
     },
     {
       "id": "tt32268630",
@@ -229,21 +229,6 @@
       "imdb_id": "tt6794990"
     },
     {
-      "id": "tt6037988",
-      "type": "series",
-      "name": "Last Seen",
-      "poster": "https://image.tmdb.org/t/p/w500/vozJZjHv0Yyv4PjoOxF5tVMUGFI.jpg",
-      "posterShape": "poster",
-      "description": "When emergency dispatcher Ian Ridley receives a frantic call from a teenager he believes could be his long-missing daughter, he stops at nothing to find her.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt6037988"
-    },
-    {
       "id": "tt31512256",
       "type": "series",
       "name": "NCIS: Tony & Ziva",
@@ -259,19 +244,19 @@
       "imdb_id": "tt31512256"
     },
     {
-      "id": "tt9054904",
+      "id": "tt6037988",
       "type": "series",
-      "name": "Why Women Kill",
-      "poster": "https://image.tmdb.org/t/p/w500/fI3E1G5N8oimMeyYn5UzWRT2cST.jpg",
+      "name": "Last Seen",
+      "poster": "https://image.tmdb.org/t/p/w500/vozJZjHv0Yyv4PjoOxF5tVMUGFI.jpg",
       "posterShape": "poster",
-      "description": "Three women living in three different decades: a housewife in the '60s, a socialite in the '80s and a lawyer in 2018, deal with infidelity in their marriages.",
+      "description": "When emergency dispatcher Ian Ridley receives a frantic call from a teenager he believes could be his long-missing daughter, he stops at nothing to find her.",
       "genres": [
-        "Comedy",
         "Crime",
-        "Drama"
+        "Drama",
+        "Mystery"
       ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt9054904"
+      "releaseInfo": "2026",
+      "imdb_id": "tt6037988"
     },
     {
       "id": "tt14269590",
@@ -286,6 +271,21 @@
       ],
       "releaseInfo": "2023",
       "imdb_id": "tt14269590"
+    },
+    {
+      "id": "tt9054904",
+      "type": "series",
+      "name": "Why Women Kill",
+      "poster": "https://image.tmdb.org/t/p/w500/fI3E1G5N8oimMeyYn5UzWRT2cST.jpg",
+      "posterShape": "poster",
+      "description": "Three women living in three different decades: a housewife in the '60s, a socialite in the '80s and a lawyer in 2018, deal with infidelity in their marriages.",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2019",
+      "imdb_id": "tt9054904"
     }
   ]
 }
