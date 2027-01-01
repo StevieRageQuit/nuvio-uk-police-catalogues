@@ -232,6 +232,20 @@
       "imdb_id": "tt27331527"
     },
     {
+      "id": "tt31614143",
+      "type": "series",
+      "name": "The Murder of JonBenét Ramsey",
+      "poster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+      "posterShape": "poster",
+      "description": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt31614143"
+    },
+    {
       "id": "tt0092312",
       "type": "series",
       "name": "21 Jump Street",
@@ -260,20 +274,6 @@
       ],
       "releaseInfo": "2015",
       "imdb_id": "tt4179452"
-    },
-    {
-      "id": "tt17491088",
-      "type": "series",
-      "name": "The Diplomat",
-      "poster": "https://image.tmdb.org/t/p/w500/cUy0ZYme43lop08nOtbQLWL0dX.jpg",
-      "posterShape": "poster",
-      "description": "Amid an international crisis, a US diplomat contends with her high-profile job as ambassador to the UK and her strained marriage to a political star.",
-      "genres": [
-        "Drama",
-        "War & Politics"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt17491088"
     },
     {
       "id": "tt8068860",
