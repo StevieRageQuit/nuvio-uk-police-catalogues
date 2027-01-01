@@ -4,6 +4,7 @@ from collections import Counter
 from dataclasses import replace
 from datetime import datetime, timedelta, timezone
 import unittest
+from unittest.mock import patch
 
 from . import watchly_base as w
 from .engine import (
@@ -288,7 +289,7 @@ class EndToEndContracts(unittest.TestCase):
         self.assertEqual(movies["name"], "Trakt Suggested Movies")
         movie_ids = {m["id"] for m in movies["payload"]["metas"]}
         self.assertNotIn("tt1", movie_ids)
-        self.assertIn("tt100", movie_ids, "Ratings alone must not mark a film watched")
+        self.assertNotIn("tt100", movie_ids, "A film he scored is one he has seen")
         self.assertNotIn("tt101", movie_ids, "Original-language filter must survive enrichment")
         self.assertNotIn("tt102", movie_ids, "Horror exclusion must survive enrichment")
         self.assertNotIn("tt103", movie_ids, "Existing no-adult rule must remain true")
@@ -694,6 +695,7 @@ class ForYouContracts(EndToEndContracts):
         # has the highest raw score and would otherwise take one of the 5 slots.
         self.api.details[("movie", 300)].update(vote_average=9.5, vote_count=5000)
         for_you_only = {n for m, n in self.api.for_you_only if m == "movie"}
+        self.inputs = [*self.inputs[:2], [], *self.inputs[3:]]      # a scored film would leave only 5
         def enriched_films(pages):
             self.api.calls.clear()
             self.config = EngineConfig(catalogue_limit=5, candidate_enrichment_limit=5, minimum_items=3,
@@ -837,22 +839,22 @@ class WatchlistContracts(unittest.TestCase):
 
 
 class EvidenceOrderContracts(unittest.TestCase):
-    """Ste: watched counts most, then the watchlist, then ratings."""
+    """Ste: his score first, then what he watched, then the watchlist."""
 
     def evidence(self, profile, **item):
         return PROFILES[profile].evidence(dict({"last_watched": NOW.isoformat()}, **item), NOW)
 
-    def test_watched_beats_the_watchlist_which_beats_ratings(self):
+    def test_a_score_beats_watching_which_beats_the_watchlist(self):
         watched = self.evidence("ste", watch_count=1, completion=1.0)
-        loved_watched = self.evidence("ste", watch_count=1, completion=1.0, rating=10)
-        rated_only = self.evidence("ste", watch_count=0, completion=0.0, rating=10)
+        scored = [self.evidence("ste", watch_count=1, completion=1.0, rating=n) for n in range(5, 11)]
+        unwatched = [self.evidence("ste", watch_count=0, completion=0., rating=n, last_watched="2020-01-01T00:00:00Z")
+                     for n in range(5, 11)]
         from .engine import WATCHLIST_EVIDENCE
         self.assertEqual(watched, 1.0)
-        self.assertEqual(loved_watched, watched)
+        self.assertEqual(scored, [.25, .5, 1., 1.5, 1.75, 2.], "every step up the stars counts for more")
+        self.assertEqual(unwatched, scored, "a score counts the same unwatched, and does not fade")
         self.assertEqual(self.evidence("ste", watch_count=2, completion=1.0), 2.5)
         self.assertGreater(watched, WATCHLIST_EVIDENCE)
-        self.assertGreater(WATCHLIST_EVIDENCE, rated_only)
-        self.assertEqual(rated_only, 0.4)
 
     def test_watchlist_titles_count_as_a_like_that_does_not_fade(self):
         detail = {"keywords": {"results": [{"id": 7, "name": "heist"}]},
@@ -959,16 +961,16 @@ class ViewingContracts(unittest.TestCase):
         self.assertEqual(evidence("dropped", loved=True, last_watched="2020-01-01T00:00:00Z"), LOVED_EVIDENCE)
         self.assertEqual(ste.evidence({"loved": True, "watch_count": 0, "completion": 0.}, NOW), LOVED_EVIDENCE)
 
-    def test_ste_seeds_follow_viewing_not_ratings(self):
-        items = [{"imdb_id": "tt1", "rating": 10, "watch_count": 0},
+    def test_ste_seeds_follow_scores_then_viewing(self):
+        items = [{"imdb_id": "tt1", "rating": 7, "watch_count": 0},
+                 {"imdb_id": "tt5", "rating": 6, "watch_count": 0},
                  {"imdb_id": "tt2", "viewing": {"pattern": "dropped"}},
                  {"imdb_id": "tt3", "viewing": {"pattern": "finished"}, "rating": 3},
                  {"imdb_id": "tt4", "loved": True, "rating": 2}]
         pool = PROFILES["ste"].seed_pool(items, "series")
-        self.assertEqual([i["imdb_id"] for i in pool], ["tt4"], "a low score seeds nothing unless Loved")
-        self.assertTrue(all(i["rating"] is None for i in pool))
-        self.assertEqual(w._bucket(pool[0]), "loved")
-        self.assertEqual(len(PROFILES["ste"].seed_pool(items, "movie")), 3)
+        self.assertEqual([i["imdb_id"] for i in pool], ["tt1", "tt4"], "a low score seeds nothing unless Loved")
+        self.assertEqual([w._bucket(i) for i in pool], ["liked", "loved"])
+        self.assertEqual(len(PROFILES["ste"].seed_pool(items, "movie")), 4)
 
     def test_low_scores_leave_the_viewing_evidence_to_the_dismissal(self):
         ste = PROFILES["ste"]
@@ -976,7 +978,6 @@ class ViewingContracts(unittest.TestCase):
             watched = {"watch_count": 2, "completion": 1., "last_watched": last}
             self.assertEqual(ste.evidence(dict(watched, rating=4), NOW), 0.)
             self.assertEqual(ste.evidence(dict(watched, rating=1, loved=True), NOW), LOVED_EVIDENCE)
-        self.assertEqual(ste.evidence(dict(watched, rating=5), NOW), ste.evidence(watched, NOW))
 
 
 class TrustedSignalContracts(unittest.TestCase):
@@ -1156,11 +1157,11 @@ class SeriesTasteContracts(unittest.TestCase):
 
         by_list = ids(self.run_engine(dismissed=listed))
         self.assertNotIn(imdb, by_list)
-        for rating, hidden in ((4, True), (1, True), (5, False)):
+        for rating, disliked in ((4, 1), (1, 1), (5, 0)):
             self.inputs[2] = [{"movie": film, "rating": rating, "rated_at": "2026-10-17T00:00:00Z"}]
             result = self.run_engine()
-            self.assertEqual(imdb not in ids(result), hidden, rating)
-            self.assertEqual(result["diagnostics"]["input_counts"]["not_interested"], int(hidden))
+            self.assertNotIn(imdb, ids(result), "any score takes a title out of Suggested")
+            self.assertEqual(result["diagnostics"]["input_counts"]["not_interested"], disliked)
         self.inputs[2][0]["rating"] = 1
         self.assertEqual(self.run_engine(dismissed=listed)["diagnostics"]["input_counts"]["not_interested"], 1,
                          "a title on both counts once")
@@ -1177,24 +1178,24 @@ class SeriesTasteContracts(unittest.TestCase):
         upcoming = result["catalogues"]["upcoming"]["payload"]["metas"]
         self.assertNotIn(imdb, [m["id"] for m in upcoming])
 
-    def test_a_film_rated_nine_shapes_taste_without_seeding_or_voting(self):
+    def test_whether_a_film_rated_nine_seeds_follows_the_profile(self):
         film = {"ids": {"tmdb": 1, "imdb": "tt1"}, "title": "Seen"}
         self.inputs[2] = [{"movie": film, "rating": 9, "rated_at": "2026-10-17T00:00:00Z"}]
-        diagnostics = self.run_engine(loved=[])["diagnostics"]
-        self.assertEqual(diagnostics["media"]["movie"]["loved_seeds"]["titles"], [])
-        ste = PROFILES["ste"]
-        seen = {"type": "movie", "watch_count": 1, "completion": 1., "last_watched": "2020-01-01T00:00:00Z"}
-        self.assertEqual(ste.evidence(dict(seen, rating=9), NOW), LOVED_EVIDENCE)
-        self.assertEqual(ste.evidence(dict(seen, rating=8), NOW), ste.evidence(seen, NOW))
+        for kinds, seeds in ((frozenset({"series", "movie"}), ["Movie 1"]), (frozenset({"series"}), [])):
+            with patch.object(PROFILES["ste"], "rating_loved_kinds", kinds, create=True):
+                diagnostics = self.run_engine()["diagnostics"]
+            self.assertEqual(diagnostics["media"]["movie"]["loved_seeds"]["titles"], seeds)
 
     def test_a_watched_show_rated_nine_counts_as_loved_once(self):
         show = self.inputs[1][0]["show"]
+        self.inputs[2] = []
         for rating, loved, expected in ((8, [], 0), (9, [], 1), (9, [{"type": "show", "show": show}], 1)):
             self.inputs[3] = [{"show": show, "rating": rating, "rated_at": "2026-10-17T00:00:00Z"}]
             self.assertEqual(self.run_engine(loved=loved)["diagnostics"]["input_counts"]["loved"], expected)
 
     def test_a_loved_film_seeds_films_and_votes_for_them(self):
         self.api.details[("movie", 109)] = self.api.detail(109)
+        self.inputs[2] = []
         loved = [{"type": "movie", "movie": {"ids": {"tmdb": 109, "imdb": "tt109"}}}]
         result = self.run_engine(loved=loved)
         films = result["diagnostics"]["media"]["movie"]["loved_seeds"]
@@ -1203,7 +1204,7 @@ class SeriesTasteContracts(unittest.TestCase):
         self.assertNotIn("tt109", self.ids(result, "movie"), "A Loved film is not suggested")
         self.assertEqual(result["diagnostics"]["media"]["series"]["loved_seeds"]["titles"], [])
 
-    def test_a_single_vote_film_needs_a_tomatometer_of_80(self):
+    def test_a_single_vote_film_stays_only_where_the_profile_allows_it_and_critics_agree(self):
         self.api.details[("movie", 600)] = self.api.detail(600)
         self.api.details[("movie", 701)] = self.api.detail(701)
         self.api.for_you_only.add(("movie", 701))      # only the Loved film's recommendations return it
@@ -1217,6 +1218,10 @@ class SeriesTasteContracts(unittest.TestCase):
             lookup = None if critics == "no lookup" else (
                 lambda kind, tmdb_id, imdb_id: {"tomatometer": critics if imdb_id == "tt701" else 90., "popcornmeter": None})
             return generate_catalogues(*self.inputs, fetch, now=NOW, config=self.config, loved=loved, rt_lookup=lookup)
+        self.assertNotIn("tt701", self.ids(run(85.), "movie"), "Ste's films need two votes")
+        allowed = patch.object(PROFILES["ste"], "rt_single_vote_kinds", frozenset({"movie"}), create=True)
+        allowed.start()
+        self.addCleanup(allowed.stop)
         self.assertIn("tt701", self.ids(run(85.), "movie"))
         low = run(70.)
         self.assertNotIn("tt701", self.ids(low, "movie"))

@@ -26,6 +26,14 @@ Environment variables:
   or empty keeps the engine default (`ste`, the only one); an unknown name
   fails the refresh and keeps the previous catalogues.
 
+## Starting scores
+
+`--starting-scores config/trakt-starting-scores.json` holds the titles of Ste's two
+old lists as scores of 10 and 1. Each stands until he scores the title, and a low one
+is ignored once he saves the title in Nuvio. A missing or broken file fails the refresh.
+His refresh sets `TRAKT_DISMISS_LIST` and `TRAKT_LOVED_LIST` empty, so the two list
+sections below describe options it no longer uses.
+
 ## Not Interested list
 
 To dismiss a title, add it to a **public** Trakt list named "Not Interested"

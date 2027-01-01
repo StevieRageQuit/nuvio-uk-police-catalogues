@@ -172,6 +172,10 @@ WATCHLIST_EVIDENCE = 0.5
 # A title on the "Loved" Trakt list is the strongest like, and does not fade
 # either: it stays on the list only while it is still loved.
 LOVED_EVIDENCE = 2.0
+# What a score of his says about taste (Ste, 1 January 2027): Nuvio's five stars in
+# halves, saved as 1-10. It does not fade and outranks what the viewing suggests.
+# Lower scores join Not Interested (rating_disliked_maximum).
+SCORE_EVIDENCE = {5: .25, 6: .5, 7: 1., 8: 1.5, 9: 1.75, 10: LOVED_EVIDENCE}
 
 # Series evidence from how much of a show was watched (Ste, 27 October 2026).
 # Trakt's show "plays" count every episode play, so they cannot tell a show
@@ -944,12 +948,11 @@ class SteProfile:
     loved_seed_kinds = frozenset({"series", "movie"})
     loved_vote_weight = .10
     loved_vote_cap = 3
-    # His own scores (Ste, 1 January 2027; None = off): a watched show rated this high
-    # joins the Loved list; a film only counts as strongly in the taste profile, as one
-    # favourite's lookalikes took over the row. Any title rated this low, watched or
-    # not, joins the Not Interested list unless it is Loved, and seeds nothing.
-    # Scores between leave the title to its viewing.
+    # His own scores (Ste, 1 January 2027; None = off). A title rated this high joins the
+    # Loved list (rating_loved_kinds), one rated this low the Not Interested list, watched
+    # or not. Every score in between counts by SCORE_EVIDENCE.
     rating_loved_minimum = 9
+    rating_loved_kinds = frozenset({"series", "movie"})
     rating_disliked_maximum = 4
     # One Loved show's recommendation list alone is noisy: a title nothing but
     # Loved seeds found needs this many Loved votes (Ste, 27 October 2026).
@@ -960,7 +963,9 @@ class SteProfile:
     # 80 until 11 December 2026, then 75 to fill the films row (Greyhound 77).
     # Series too from 12 December 2026: 29 of 56 one-vote shows passed, bringing
     # back MINDHUNTER and Mare of Easttown; procedurals such as Hawaii Five-0 66 fail.
-    rt_single_vote_kinds = frozenset({"movie", "series"})
+    # Films need two again from 1 January 2027: with every 9 and 10 voting, one
+    # favourite's lookalikes took over the row.
+    rt_single_vote_kinds = frozenset({"series"})
     rt_single_vote_minimum = 75.
     # Films looked up on Rotten Tomatoes, and an optional floor: with it, a film
     # stays only when it was looked up and neither known score (critics,
@@ -1041,20 +1046,18 @@ class SteProfile:
         watched title, 2.5 when rewatched, whatever its rating. A series with a
         viewing pattern counts by it instead (VIEWING_EVIDENCE, plus
         REWATCH_BONUS and binge_bonus unless dropped). The watchlist adds
-        WATCHLIST_EVIDENCE elsewhere. A title rated but not watched counts
-        least: 0.4 loved, 0.3 liked, 0.2 otherwise. Decay is Watchly's. A title
-        on the Loved list, or a film rated as high, counts LOVED_EVIDENCE
-        and does not fade. One he rated low counts nothing here: it joins the Not
-        Interested list, which counts against it.
+        WATCHLIST_EVIDENCE elsewhere. Decay is Watchly's. A score of his replaces
+        all that with SCORE_EVIDENCE, watched or not, and does not fade. One he rated
+        low counts nothing here: it joins the Not Interested list, which counts
+        against it. A title on a Loved list counts LOVED_EVIDENCE unless scored 5 or more.
         """
-        if item.get("loved"):
-            return LOVED_EVIDENCE
         if self.disliked(item):
             return 0.
-        plays = w._num(item.get("watch_count"), 1)
-        if (self.rating_loved_minimum is not None and item.get("type") == "movie" and plays >= 1
-                and w._num(item.get("rating")) >= self.rating_loved_minimum):
+        if self.rating_loved_minimum is not None and round(w._num(item.get("rating"))) in SCORE_EVIDENCE:
+            return SCORE_EVIDENCE[round(item["rating"])]
+        if item.get("loved"):
             return LOVED_EVIDENCE
+        plays = w._num(item.get("watch_count"), 1)
         viewing = item.get("viewing")
         if viewing:
             base = VIEWING_EVIDENCE[viewing["pattern"]]
@@ -1071,15 +1074,15 @@ class SteProfile:
     def seed_pool(self, items: Sequence[Mapping], kind: str) -> list[dict]:
         """History items Watchly samples seeds from.
 
-        With viewing patterns, Ste's series seeds follow viewing, not old
-        ratings: a Loved or rewatched show is "loved", and a dropped or
-        rated-only show is no seed.
+        With viewing patterns, Ste's series seeds follow his scores, then viewing:
+        a Loved or rewatched show is "loved", and a dropped or unwatched show is a
+        seed only when he rated it 7 or more.
         """
         items = [i for i in items if not self.disliked(i)]
         if kind != "series" or not self.series_viewing:
             return items
-        return [dict(i, rating=None) for i in items
-                if i.get("loved") or (i.get("viewing") and i["viewing"]["pattern"] != "dropped")]
+        return [i for i in items if i.get("loved") or w._num(i.get("rating")) >= 7
+                or (i.get("viewing") and i["viewing"]["pattern"] != "dropped")]
 
     def raw_bonus(self, theme: Mapping, kind: str) -> float:
         return .25 * theme["priority_organised_crime"] + .08 * theme["investigation"] if kind == "series" else 0.
@@ -1270,9 +1273,11 @@ def generate_catalogues(
     if not isinstance(loved, (list, tuple)):
         raise GenerationError("Invalid list input: loved")
     if taste.rating_loved_minimum is not None:
-        listed, watched = dismissed_ids(loved, "series")[0], dismissed_ids(watched_shows, "series")[0]
-        loved = [*loved, *(r for r in rated_shows if w._num(r.get("rating")) >= taste.rating_loved_minimum
-                           and dismissed_ids([r], "series")[0] & watched - listed)]
+        for kind, rows in (("movie", rated_movies), ("series", rated_shows)):
+            listed = dismissed_ids(loved, kind)[0]
+            loved = [*loved, *(r for r in rows if kind in taste.rating_loved_kinds
+                               and w._num(r.get("rating")) >= taste.rating_loved_minimum
+                               and not dismissed_ids([r], kind)[0] & listed)]
     if taste.rating_disliked_maximum is not None:
         for kind, rows in (("movie", rated_movies), ("series", rated_shows)):
             settled = dismissed_ids([*dismissed, *loved], kind)[0]
@@ -1282,6 +1287,10 @@ def generate_catalogues(
     if not watched_movies or not watched_shows:
         raise GenerationError("Both movie and series watched histories are required; retain existing catalogues")
     history = w.history_from_trakt(watched_movies, watched_shows, rated_movies, rated_shows)
+    if taste.rating_disliked_maximum is not None:
+        # An unwatched title he rated low counts through Not Interested alone.
+        history = [i for i in history if not (i.get("rated_without_watched")
+                                              and i["rating"] <= taste.rating_disliked_maximum)]
     # Place keywords leave every TMDB detail before profile, matching or themes see it.
     places_dropped = Counter()
     fetch = without_place_keywords(tmdb_fetch, places_dropped) if taste.drop_place_keywords else tmdb_fetch
@@ -1309,6 +1318,11 @@ def generate_catalogues(
         for item in items:
             if item["imdb_id"] in loved_imdb or w._int(item.get("tmdb_id")) in loved_tmdb:
                 item["loved"] = True
+        if taste.rating_loved_minimum is not None:
+            # A title he scored is one he has seen, even where Trakt has no play of it:
+            # kept out of Suggested as a Loved one is, still allowed on New & Upcoming.
+            scored_imdb, scored_tmdb = dismissed_ids(rated_shows if kind == "series" else rated_movies, kind)
+            loved_imdb, loved_tmdb = loved_imdb | scored_imdb, loved_tmdb | scored_tmdb
         viewing_diagnostics = []
         if kind == "series" and viewing_states:
             # The profile reads the same TMDB details from the runner's cache.

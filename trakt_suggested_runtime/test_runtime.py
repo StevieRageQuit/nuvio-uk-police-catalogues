@@ -16,7 +16,7 @@ import urllib.error
 from trakt_suggested_runtime.publisher import (
     CATALOGUES, INPUT_FILES, SNAPSHOT_FILES, JsonHttpClient, JsonResponse, MdbListClient, MissingSource, RefreshError,
     SourceError, SourceFailures, TmdbClient, TraktClient, atomic_json, capped_sources,
-    load_nuvio_library, load_trakt_snapshot, merge_histories, use_nuvio_library, drop_not_mine, load_not_mine, load_keep, undate_marked,
+    load_nuvio_library, load_trakt_snapshot, merge_histories, use_nuvio_library, drop_not_mine, load_not_mine, load_keep, undate_marked, add_starting_scores, load_starting_scores,
     generate_and_publish, listed_titles, load_history_snapshots, main, manifest,
     pagination_offsets, publish_result, read_page, validate_output,
     write_catalog_pages,
@@ -1011,6 +1011,32 @@ class TraktSnapshotContracts(unittest.TestCase):
             (folder / "manifest.json").unlink()
             with self.assertRaisesRegex(RefreshError, "manifest"):
                 load_trakt_snapshot(folder, self.NOW)
+
+
+class StartingScoreContracts(unittest.TestCase):
+    """The old Loved and Not Interested lists, kept as scores (Ste, 1 January 2027)."""
+
+    def test_his_own_score_wins_and_a_saved_title_drops_its_low_one(self):
+        entries = [{"type": "movie", "title": t, "imdb": i, "tmdb": n, "rating": r, "rated_at": None}
+                   for t, i, n, r in (("Scored", "tt1", 1, 10), ("Saved", "tt2", 2, 1), ("Plain", "tt3", 3, 1))]
+        entries.append({"type": "show", "title": "Show", "imdb": "tt1", "rating": 10})
+        before = {"rated_movies": [{"rating": 7, "movie": {"ids": {"imdb": "tt1"}}}], "rated_shows": [],
+                  "watchlist": [{"type": "movie", "movie": {"ids": {"imdb": "tt2"}}}]}
+        out, used = add_starting_scores(before, entries)
+        self.assertEqual(used, 2)
+        self.assertEqual([(r["movie"]["ids"]["imdb"], r["rating"]) for r in out["rated_movies"]], [("tt1", 7), ("tt3", 1)])
+        self.assertEqual(out["rated_shows"][0]["show"]["ids"], {"imdb": "tt1"})
+        self.assertEqual(len(before["rated_movies"]), 1, "the input is left alone")
+
+    def test_the_real_file_loads_and_a_broken_one_stops_the_run(self):
+        real = Path(__file__).resolve().parents[1] / "config" / "trakt-starting-scores.json"
+        self.assertEqual(len(load_starting_scores(real, "stevieragequit")), 276)
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "scores.json"
+            for text in ("", "[]", '{"x": [{"type": "movie", "imdb": "tt1", "rating": 11}]}'):
+                path.write_text(text, encoding="utf8")
+                with self.assertRaises(RefreshError):
+                    load_starting_scores(path, "x")
 
 
 if __name__ == "__main__":

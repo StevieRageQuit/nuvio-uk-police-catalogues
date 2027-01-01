@@ -61,12 +61,15 @@ jobs:
         env:
           TRAKT_USERNAME: ${{ secrets.TRAKT_USERNAME || vars.TRAKT_USERNAME }}
           TRAKT_CLIENT_ID: ${{ secrets.TRAKT_CLIENT_ID }}
+          # Scores replaced both lists (1 January 2027); empty turns each off.
+          TRAKT_DISMISS_LIST: ''
+          TRAKT_LOVED_LIST: ''
           TMDB_ACCESS_TOKEN: ${{ secrets.TMDB_ACCESS_TOKEN }}
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           MDBLIST_API_KEY: ${{ secrets.MDBLIST_API_KEY }}
         run: |
           mkdir -p .mdblist-cache .tmdb-list-cache
-          python -m trakt_suggested_runtime --cache-dir "$RUNNER_TEMP/trakt-suggested-tmdb" --timeout-minutes 25 --mdblist-cache .mdblist-cache/answers.json --tmdb-list-cache .tmdb-list-cache --trakt-snapshot-dir "$RUNNER_TEMP/trakt-snapshot/snapshot" --nuvio-library "$RUNNER_TEMP/trakt-snapshot/snapshot/nuvio_library.json" --not-mine config/trakt-not-mine.json --keep config/trakt-keep.json --undate-marked
+          python -m trakt_suggested_runtime --cache-dir "$RUNNER_TEMP/trakt-suggested-tmdb" --timeout-minutes 25 --mdblist-cache .mdblist-cache/answers.json --tmdb-list-cache .tmdb-list-cache --trakt-snapshot-dir "$RUNNER_TEMP/trakt-snapshot/snapshot" --nuvio-library "$RUNNER_TEMP/trakt-snapshot/snapshot/nuvio_library.json" --not-mine config/trakt-not-mine.json --starting-scores config/trakt-starting-scores.json --keep config/trakt-keep.json --undate-marked
       - name: Keep the Rotten Tomatoes answers for the next run
         if: always() && hashFiles('.mdblist-cache/answers.json') != ''
         uses: actions/cache/save@v6

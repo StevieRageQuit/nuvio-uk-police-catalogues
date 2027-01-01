@@ -808,6 +808,37 @@ def load_not_mine(path: Path, username: str) -> set[str]:
     return {e["imdb"] for e in entries}
 
 
+def load_starting_scores(path: Path, username: str) -> list[dict]:
+    """Scores that stand until the viewer gives one (config/trakt-starting-scores.json)."""
+    try:
+        data = json.loads(path.read_text(encoding="utf-8-sig"))
+    except (OSError, ValueError) as error:
+        raise RefreshError("The starting scores are missing or invalid") from error
+    entries = data.get(username, []) if isinstance(data, dict) else None
+    if not isinstance(entries, list) or any(
+            not isinstance(e, dict) or e.get("type") not in ("movie", "show")
+            or type(e.get("rating")) is not int or not 1 <= e["rating"] <= 10
+            or not re.fullmatch(r"tt[0-9]+", str(e.get("imdb", ""))) for e in entries):
+        raise RefreshError("The starting scores are invalid")
+    return entries
+
+
+def add_starting_scores(histories: Mapping[str, Any], entries: list[dict]) -> tuple[dict[str, Any], int]:
+    """Add each starting score unless the viewer scored the title since, or a low one he has now saved."""
+    out, used = dict(histories), 0
+    for kind, name in (("movie", "rated_movies"), ("show", "rated_shows")):
+        def imdbs(rows: Any) -> set[str]:
+            return {((row.get(kind) or {}).get("ids") or {}).get("imdb") for row in rows or []}
+        scored, saved = imdbs(histories.get(name)), imdbs(histories.get("watchlist"))
+        rows = [{"rated_at": e.get("rated_at"), "rating": e["rating"], "type": kind,
+                 kind: {"title": e.get("title"), "ids": {k: e[k] for k in ("imdb", "tmdb") if e.get(k)}}}
+                for e in entries if e["type"] == kind and e["imdb"] not in scored
+                and not (e["rating"] < 5 and e["imdb"] in saved)]
+        out[name] = [*(histories.get(name) or []), *rows]
+        used += len(rows)
+    return out, used
+
+
 def load_keep(path: Path, username: str) -> list[dict]:
     """Films that stay in the Suggested row until watched or listed (config/trakt-keep.json)."""
     try:
@@ -1154,6 +1185,8 @@ def main(argv: list[str] | None = None) -> int:
                         help="Treat bulk-marked watch dates as undated in the taste profile")
     parser.add_argument("--not-mine", type=Path,
                         help="JSON of titles someone else watched on the account, per Trakt username")
+    parser.add_argument("--starting-scores", type=Path,
+                        help="JSON of scores that stand until the viewer gives one, per Trakt username")
     parser.add_argument("--keep", type=Path,
                         help="JSON of films to keep in the Suggested row, per Trakt username")
     parser.add_argument("--validate-only", action="store_true")
@@ -1222,6 +1255,9 @@ def main(argv: list[str] | None = None) -> int:
         if library is not None:
             histories, library_counts = use_nuvio_library(histories, library)
             snapshot_note += ", nuvio library " + " ".join(f"{k} {v}" for k, v in sorted(library_counts.items()))
+        if args.starting_scores:
+            histories, used = add_starting_scores(histories, load_starting_scores(args.starting_scores, username))
+            snapshot_note += f", starting scores {used}"
         if args.undate_marked:
             histories, undated = undate_marked(histories)
             snapshot_note += f", undated marks: films {undated['films']}, shows {undated['shows']}"

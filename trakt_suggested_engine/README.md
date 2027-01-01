@@ -191,8 +191,8 @@ like the Not Interested list.
   creators the way Not Interested adds a dislike. Genres are never touched.
 - **Evidence order (Ste's profile):** watched counts most (films 1.0, 2.5
   rewatched, whatever the rating; series by viewing pattern, see "Taste without
-  rating"), then the watchlist, then titles rated but not watched (0.4 loved,
-  0.3 liked, 0.2 otherwise). A title on the Loved list outranks them all.
+  rating"), then the watchlist. A score of his outranks them all (see "Scores in
+  place of the two lists").
 - **New & Upcoming:** for watchlisted shows the viewer hasn't started, a season
   premiere joins the row: dated within `upcoming_horizon_days`, or out in the
   last `out_now_days`. Mid-season episodes are left out, since an unstarted show
@@ -262,15 +262,21 @@ nothing.
 
 ## Scores in place of the two lists (Ste, since 1 January 2027)
 
-Ste scores titles in Nuvio, which saves to Trakt, rather than adding to the Loved
-and Not Interested lists. Both lists are still read, so nothing had to be re-scored.
+Ste scores titles in Nuvio (five stars in halves, saved to Trakt as 1-10). The Trakt lists
+Loved and Not Interested are no longer read: their titles are starting scores of 10 and 1 in
+`config/trakt-starting-scores.json`, and a score of his replaces the one there. Where this
+README says "Loved" or "Not Interested", read a score of 9-10 or 1-4.
 
-- **9 or 10** (`rating_loved_minimum`): a watched show joins the Loved list. A watched film
-  counts as strongly (2.0, not fading) in the taste profile but doesn't seed or vote: in
-  the first preview one favourite's lookalikes took over the film row.
-- **1 to 4** (`rating_disliked_maximum`): the title joins Not Interested, watched or not, so it
-  leaves every row, New & Upcoming included, and seeds nothing. The Loved list wins.
-- **5 to 8**: the viewing decides, as before.
+- **Every score counts** (`SCORE_EVIDENCE`): 10 to 5 count 2.0, 1.75, 1.5, 1.0, 0.5 and 0.25,
+  watched or not, without fading, in place of the viewing. Unscored titles go by viewing.
+- **9 or 10** (`rating_loved_minimum`, `rating_loved_kinds`): also seeds and votes. A film that
+  only these seeds found needs two votes, whatever its critics score.
+- **1 to 4** (`rating_disliked_maximum`): joins Not Interested, so it leaves every row,
+  New & Upcoming included, and seeds nothing.
+- **Any score** takes the title out of Suggested, as he has seen it. From 5 up its new episodes
+  still reach New & Upcoming.
+- **Tried and rejected:** film scores that shape taste but never seed. The row fell to 54 films
+  and filled with Harry Potter.
 
 ## Series taste from the Loved list (Ste, since 27 October 2026)
 
@@ -310,7 +316,7 @@ change below is a `SteProfile` attribute.
 
 - **Core genres** (`film_required_genres`): crime, thriller, mystery, action or war (80, 53, 9648, 28, 10752). Horror, fantasy, science fiction, animation and family stay excluded from the core.
 - **Loved seeds and votes** (`loved_seed_kinds`): Loved films seed and vote for films exactly as Loved shows do for series.
-- **One vote with 80% critics** (`rt_single_vote_kinds`, `rt_single_vote_minimum` 80): a film that only Loved seeds found may stay with one Loved vote when its critics score (Tomatometer, or Metacritic when Rotten Tomatoes has none) is 80% or more. Without a score it stays out. Without MDBList the two-vote rule stands.
+- **One vote with 80% critics** (`rt_single_vote_kinds`, `rt_single_vote_minimum` 80; series only since 1 January 2027): a film that only Loved seeds found may stay with one Loved vote when its critics score (Tomatometer, or Metacritic when Rotten Tomatoes has none) is 80% or more. Without a score it stays out. Without MDBList the two-vote rule stands.
 - **Acclaimed other genres** (`acclaimed_kinds`, `acclaimed_excluded_genres` 16/10751/27, `acclaimed_minimum` 80, `acclaimed_candidates` 40):
   - **The rule:** a film of any other genre, except animation, family or horror, joins only when both its Tomatometer and Popcornmeter are 80% or more.
   - **Its pool:** films from the history and Loved seeds and Trakt related, plus the profile discovery queries rerun with only those three genres excluded. The core queries exclude science fiction and fantasy at TMDB.
