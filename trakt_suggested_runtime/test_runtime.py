@@ -16,7 +16,7 @@ import urllib.error
 from trakt_suggested_runtime.publisher import (
     CATALOGUES, INPUT_FILES, SNAPSHOT_FILES, JsonHttpClient, JsonResponse, MdbListClient, MissingSource, RefreshError,
     SourceError, SourceFailures, TmdbClient, TraktClient, atomic_json, capped_sources,
-    load_trakt_snapshot, merge_histories, drop_not_mine, load_not_mine, load_keep, undate_marked,
+    load_nuvio_library, load_trakt_snapshot, merge_histories, use_nuvio_library, drop_not_mine, load_not_mine, load_keep, undate_marked,
     generate_and_publish, listed_titles, load_history_snapshots, main, manifest,
     pagination_offsets, publish_result, read_page, validate_output,
     write_catalog_pages,
@@ -919,6 +919,34 @@ class TraktSnapshotContracts(unittest.TestCase):
         self.assertEqual(merged["loved"], [{"x": 1}])
         self.assertEqual(merged["watchlist"], [])
         self.assertIn("watched_movies", capped_sources(public))
+
+    def test_nuvio_library_takes_the_watchlists_place(self):
+        def item(content_id, status, kind="series"):
+            return {"content_id": content_id, "content_type": kind, "name": content_id, "status": status,
+                    "added_at": 1792665948422}
+        histories = {"watched_shows": [{"show": {"ids": {"imdb": "tt1", "tmdb": 1}}}], "watched_movies": [],
+                     "watchlist": [{"type": "show", "show": {"ids": {"imdb": "tt99"}}}], "dismissed": None}
+        out, counts = use_nuvio_library(histories, [
+            item("tt1", "completed"), item("tt2", "completed"), item("tt3", "plantowatch"), item("tmdb:4", "watching"),
+            item("tt5", "dropped", "movie"), item("kitsu:6", "plantowatch")])
+        # Completed is left to the history only where Trakt has plays; removed watchlist titles do not linger.
+        self.assertEqual([r["show"]["ids"] for r in out["watchlist"]], [{"imdb": "tt2"}, {"imdb": "tt3"}, {"tmdb": 4}])
+        self.assertEqual([r["movie"]["ids"] for r in out["dismissed"]], [{"imdb": "tt5"}])
+        self.assertEqual(counts, {"completed": 1, "saved": 3, "dropped": 1, "skipped": 1})
+
+    def test_stale_empty_or_broken_nuvio_library_stops_the_refresh(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "nuvio_library.json"
+            good = {"checked_at": "2026-12-11T20:45:00Z", "count": 1, "items": [{"content_id": "tt1"}]}
+            atomic_json(path, good)
+            self.assertEqual(len(load_nuvio_library(path, self.NOW)), 1)
+            for change in ({"checked_at": "2026-12-09T12:00:00Z"}, {"count": 0, "items": []}, {"count": 2}):
+                atomic_json(path, dict(good, **change))
+                with self.assertRaises(RefreshError):
+                    load_nuvio_library(path, self.NOW)
+            path.unlink()
+            with self.assertRaises(RefreshError):
+                load_nuvio_library(path, self.NOW)
 
     def test_other_peoples_viewing_leaves_the_profile_and_the_rows(self):
         kid = {"title": "Kid", "ids": {"trakt": 9, "imdb": "tt9", "tmdb": 99}}

@@ -196,7 +196,7 @@ like the Not Interested list.
 - **New & Upcoming:** for watchlisted shows the viewer hasn't started, a season
   premiere joins the row: dated within `upcoming_horizon_days`, or out in the
   last `out_now_days`. Mid-season episodes are left out, since an unstarted show
-  starts at its beginning. Descriptions start "On your watchlist".
+  starts at its beginning. Descriptions start "In your library".
 
 ## Taste without rating (Ste, since 27 October 2026)
 

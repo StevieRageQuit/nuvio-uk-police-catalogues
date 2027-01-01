@@ -1801,7 +1801,7 @@ def generate_catalogues(
                 # A later season is the reminder; someone who hasn't started begins at the start.
                 start = " · start at S1 E1" if (episode.get("season_number") or 1) > 1 else ""
                 card.update(poster=poster, upcoming_episode=dict(episode, watchlist=True), upcoming_short=short,
-                            upcoming_line="On your watchlist · " + line + start)
+                            upcoming_line="In your library · " + line + start)
                 upcoming_cards[card["id"]] = card
                 watchlist_premieres += 1
             # A show on New & Upcoming has its news there; Suggested keeps its

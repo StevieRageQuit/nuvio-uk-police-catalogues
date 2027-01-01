@@ -709,6 +709,59 @@ def load_trakt_snapshot(folder: Path, now: datetime, max_age_hours: float = 48) 
     return result
 
 
+def load_nuvio_library(path: Path, now: datetime, max_age_hours: float = 48) -> list[dict]:
+    """The tablet's copy of the Nuvio library; a missing, broken, empty or stale one fails the refresh."""
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8-sig"))
+    except (OSError, ValueError) as error:
+        raise RefreshError("The Nuvio library copy is missing or invalid") from error
+    items = raw.get("items") if isinstance(raw, dict) else None
+    checked = utc_datetime(str(raw.get("checked_at", ""))) if isinstance(raw, dict) else None
+    if (checked is None or not isinstance(items, list) or not items or raw.get("count") != len(items)
+            or any(not isinstance(item, dict) for item in items)):
+        raise RefreshError("The Nuvio library copy is missing or invalid")
+    age_hours = (now - checked).total_seconds() / 3600
+    if age_hours > max_age_hours:
+        raise RefreshError(f"The Nuvio library copy is stale ({age_hours:.0f} h old); the tablet export has stopped")
+    return items
+
+
+def use_nuvio_library(histories: Mapping[str, Any], items: list[dict]) -> tuple[dict[str, Any], dict[str, int]]:
+    """Put the Nuvio library in place of the Trakt watchlist (Ste, 1 January 2027).
+
+    Dropped titles join the Not Interested input. Completed ones are left to the
+    watched history, unless Trakt has no plays of them: those stay listed, or
+    they would come back as suggestions. Every other status counts as saved.
+    """
+    watched = set()
+    for name, kind in (("watched_movies", "movie"), ("watched_shows", "show")):
+        for row in histories.get(name) or []:
+            ids = (row.get(kind) or {}).get("ids") or {}
+            watched |= {(kind, source, str(ids[source])) for source in ("imdb", "tmdb") if ids.get(source)}
+    saved, dropped, counts = [], [], Counter()
+    for item in items:
+        kind = {"movie": "movie", "series": "show"}.get(item.get("content_type"))
+        content_id = str(item.get("content_id") or "")
+        match = re.fullmatch(r"(tt[0-9]+)|tmdb:(?:(?:movie|tv|series):)?([0-9]+)", content_id)
+        if not kind or not match:
+            counts["skipped"] += 1
+            continue
+        source, value = ("imdb", match[1]) if match[1] else ("tmdb", int(match[2]))
+        status = str(item.get("status") or "").lower()
+        added = item.get("added_at")
+        row = {"type": kind, kind: {"title": item.get("name"), "ids": {source: value}},
+               "listed_at": datetime.fromtimestamp(added / 1000, timezone.utc).isoformat()
+               if isinstance(added, (int, float)) and added > 0 else None}
+        if status == "dropped":
+            dropped.append(row)
+        elif status == "completed" and (kind, source, str(value)) in watched:
+            counts["completed"] += 1
+        else:
+            saved.append(row)
+    counts.update(saved=len(saved), dropped=len(dropped))
+    return dict(histories, watchlist=saved, dismissed=list(histories.get("dismissed") or []) + dropped), dict(counts)
+
+
 def _media_key(row: Mapping, kinds: tuple[str, ...]) -> tuple | None:
     kind = row.get("type") if row.get("type") in kinds else next((k for k in kinds if isinstance(row.get(k), dict)), None)
     media = row.get(kind) if kind else None
@@ -1095,6 +1148,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--trakt-snapshot-dir", type=Path,
                         help="Folder of the tablet's full Trakt export, merged over the capped public reads")
     parser.add_argument("--trakt-snapshot-max-age-hours", type=float, default=48)
+    parser.add_argument("--nuvio-library", type=Path,
+                        help="The tablet's copy of the Nuvio library, used instead of the Trakt watchlist")
     parser.add_argument("--undate-marked", action="store_true",
                         help="Treat bulk-marked watch dates as undated in the taste profile")
     parser.add_argument("--not-mine", type=Path,
@@ -1121,7 +1176,7 @@ def main(argv: list[str] | None = None) -> int:
             raise RefreshError("Required API configuration is missing")
         public_root = public_tree_root(args.output)
         for private_path in (args.cache_dir, args.history_dir, args.private_diagnostics, args.mdblist_cache,
-                             args.tmdb_list_cache, args.trakt_snapshot_dir):
+                             args.tmdb_list_cache, args.trakt_snapshot_dir, args.nuvio_library):
             if private_path and (private_path.resolve() == public_root or
                                  public_root in private_path.resolve().parents):
                 raise RefreshError("Private files cannot be stored in public output")
@@ -1151,6 +1206,8 @@ def main(argv: list[str] | None = None) -> int:
         # Read the export first: a stale or broken one stops the run before any Trakt or TMDB call.
         snapshot = (load_trakt_snapshot(args.trakt_snapshot_dir, run_started, args.trakt_snapshot_max_age_hours)
                     if args.trakt_snapshot_dir else None)
+        library = (load_nuvio_library(args.nuvio_library, run_started, args.trakt_snapshot_max_age_hours)
+                   if args.nuvio_library else None)
         histories = (load_history_snapshots(args.history_dir) if args.history_dir
                      else trakt.histories(username, dismiss_list, loved_list=loved_list))
         capped = capped_sources(histories)
@@ -1162,6 +1219,9 @@ def main(argv: list[str] | None = None) -> int:
                              f"{snapshot['_age_hours']:.1f} h")
         else:
             snapshot_note = "not used"
+        if library is not None:
+            histories, library_counts = use_nuvio_library(histories, library)
+            snapshot_note += ", nuvio library " + " ".join(f"{k} {v}" for k, v in sorted(library_counts.items()))
         if args.undate_marked:
             histories, undated = undate_marked(histories)
             snapshot_note += f", undated marks: films {undated['films']}, shows {undated['shows']}"

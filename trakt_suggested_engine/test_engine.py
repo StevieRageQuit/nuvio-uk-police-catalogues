@@ -798,7 +798,7 @@ class WatchlistContracts(unittest.TestCase):
         metas = self.run_engine(watchlist)["catalogues"]["upcoming"]["payload"]["metas"]
         self.assertEqual([m["id"] for m in metas], ["tt300"])
         self.assertEqual(metas[0]["releaseInfo"], "Wed 28 Oct · S1 E1")
-        self.assertTrue(metas[0]["description"].startswith("On your watchlist · S1 E1 · Pilot · Wed 28 Oct\n\n"))
+        self.assertTrue(metas[0]["description"].startswith("In your library · S1 E1 · Pilot · Wed 28 Oct\n\n"))
         # Mid-season: someone who hasn't started a show starts at its beginning.
         self.new_show(next_episode_to_air=dict(premiere, episode_number=5))
         self.assertEqual(self.ids(self.run_engine(watchlist), "upcoming"), [])
@@ -809,7 +809,7 @@ class WatchlistContracts(unittest.TestCase):
                                   last_episode_to_air={"season_number": 1, "episode_number": 8, "air_date": aired})
         metas = self.run_engine(watchlist)["catalogues"]["upcoming"]["payload"]["metas"]
         self.assertEqual([(m["id"], m["releaseInfo"]) for m in metas], [("tt300", "Out now · S1 E1–8")])
-        self.assertTrue(metas[0]["description"].startswith("On your watchlist · S1 E1–8 · out Fri 16 Oct\n\n"))
+        self.assertTrue(metas[0]["description"].startswith("In your library · S1 E1–8 · out Fri 16 Oct\n\n"))
 
     def test_a_watchlisted_premiere_stays_out_now_for_30_days(self):
         for days, listed in ((25, True), (31, False)):
@@ -824,7 +824,7 @@ class WatchlistContracts(unittest.TestCase):
                     "season_number": 4, "episode_number": 1, "name": "Episode 1"}
         metas = self.run_engine(self.new_show(next_episode_to_air=premiere))["catalogues"]["upcoming"]["payload"]["metas"]
         self.assertEqual(metas[0]["releaseInfo"], "Wed 28 Oct · S4 E1")
-        self.assertTrue(metas[0]["description"].startswith("On your watchlist · S4 E1 · Wed 28 Oct · start at S1 E1\n\n"))
+        self.assertTrue(metas[0]["description"].startswith("In your library · S4 E1 · Wed 28 Oct · start at S1 E1\n\n"))
 
     def test_started_shows_keep_their_usual_upcoming_card(self):
         detail = self.api.details[("tv", 10)]
