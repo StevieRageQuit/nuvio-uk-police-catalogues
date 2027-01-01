@@ -222,20 +222,6 @@
       "imdb_id": "tt0477348"
     },
     {
-      "id": "tt3513548",
-      "type": "movie",
-      "name": "Richard Jewell",
-      "poster": "https://image.tmdb.org/t/p/w500/5Lgkm8jt4roAFPZQ52fKMhVmDaZ.jpg",
-      "posterShape": "poster",
-      "description": "Richard Jewell thinks quick, works fast, and saves hundreds, perhaps thousands, of lives after a domestic terrorist plants several pipe bombs and they explode during a concert, only to be falsely suspected of the crime by sloppy FBI work and sensational media coverage.",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt3513548"
-    },
-    {
       "id": "tt33764258",
       "type": "movie",
       "name": "The Odyssey",
@@ -280,18 +266,33 @@
       "imdb_id": "tt38058097"
     },
     {
-      "id": "tt10794054",
+      "id": "tt8946378",
       "type": "movie",
-      "name": "The Weight",
-      "poster": "https://image.tmdb.org/t/p/w500/8i5iZV50CoEtmDCFM7RSxCkpE8h.jpg",
+      "name": "Knives Out",
+      "poster": "https://image.tmdb.org/t/p/w500/pThyQovXQrw2m0s9x82twj48Jq4.jpg",
       "posterShape": "poster",
-      "description": "When Samuel is torn from his daughter and sent to a brutal prison, Warden Clancy offers him a high-stakes proposition: smuggle gold out of a remote mine with a dangerous crew of prisoners and he’ll win his freedom.",
+      "description": "When renowned crime novelist Harlan Thrombey is found dead at his estate just after his 85th birthday, the inquisitive and debonair Detective Benoit Blanc is mysteriously enlisted to investigate. From Harlan's dysfunctional family to his devoted staff, Blanc sifts through a web of red herrings and self-serving lies to uncover the truth behind Harlan's untimely death.",
       "genres": [
-        "Drama",
-        "Thriller"
+        "Comedy",
+        "Crime",
+        "Mystery"
       ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt10794054"
+      "releaseInfo": "2019",
+      "imdb_id": "tt8946378"
+    },
+    {
+      "id": "tt31434639",
+      "type": "movie",
+      "name": "Warfare",
+      "poster": "https://image.tmdb.org/t/p/w500/l39TlELomwysfsr37vrvCV6rmaQ.jpg",
+      "posterShape": "poster",
+      "description": "A platoon of Navy SEALs embarks on a dangerous mission in Ramadi, Iraq, with the chaos and brotherhood of war retold through their memories of the event.",
+      "genres": [
+        "War",
+        "Action"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt31434639"
     }
   ]
 }

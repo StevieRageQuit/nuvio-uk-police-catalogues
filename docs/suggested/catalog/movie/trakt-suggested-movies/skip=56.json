@@ -1,63 +1,47 @@
 {
   "metas": [
     {
-      "id": "tt1341338",
+      "id": "tt2906216",
       "type": "movie",
-      "name": "Good Luck, Have Fun, Don't Die",
-      "poster": "https://image.tmdb.org/t/p/w500/rWcfOdY7TU6lTdazWj0ebDZnAfO.jpg",
+      "name": "Dungeons & Dragons: Honor Among Thieves",
+      "poster": "https://image.tmdb.org/t/p/w500/v7UF7ypAqjsFZFdjksjQ7IUpXdn.jpg",
       "posterShape": "poster",
-      "description": "A 'Man from the Future' arrives at an LA diner where he must recruit the precise combination of disgruntled patrons to join him on a one-night quest to save the world from the terminal threat of a rogue artificial intelligence.",
+      "description": "A charming thief and a band of unlikely adventurers undertake an epic heist to retrieve a lost relic, but things go dangerously awry when they run afoul of the wrong people.",
       "genres": [
-        "Science Fiction",
-        "Action",
         "Adventure",
+        "Fantasy",
         "Comedy"
       ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt1341338"
+      "releaseInfo": "2023",
+      "imdb_id": "tt2906216"
     },
     {
-      "id": "tt14905854",
+      "id": "tt13609648",
       "type": "movie",
-      "name": "Hamnet",
-      "poster": "https://image.tmdb.org/t/p/w500/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
+      "name": "Sense and Sensibility",
+      "poster": "https://image.tmdb.org/t/p/w500/ySkfsMQxSVokn5zYavQByFDrzsy.jpg",
       "posterShape": "poster",
-      "description": "The powerful story of love and loss that inspired the creation of Shakespeare's timeless masterpiece, Hamlet.",
+      "description": "A charming, witty, and deeply relatable story of love and sisterhood.",
       "genres": [
         "Drama",
         "Romance"
       ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt14905854"
+      "releaseInfo": "2026",
+      "imdb_id": "tt13609648"
     },
     {
-      "id": "tt11995650",
+      "id": "tt37304295",
       "type": "movie",
-      "name": "I Play Rocky",
-      "poster": "https://image.tmdb.org/t/p/w500/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
+      "name": "Fatherland",
+      "poster": "https://image.tmdb.org/t/p/w500/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
       "posterShape": "poster",
-      "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "description": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
       "genres": [
         "Drama",
         "History"
       ],
       "releaseInfo": "2026",
-      "imdb_id": "tt11995650"
-    },
-    {
-      "id": "tt14173636",
-      "type": "movie",
-      "name": "The Invite",
-      "poster": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
-      "posterShape": "poster",
-      "description": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt14173636"
+      "imdb_id": "tt37304295"
     }
   ]
 }

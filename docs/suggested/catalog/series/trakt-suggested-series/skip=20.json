@@ -251,35 +251,6 @@
       "imdb_id": "tt10155688"
     },
     {
-      "id": "tt6964748",
-      "type": "series",
-      "name": "Alex Rider",
-      "poster": "https://image.tmdb.org/t/p/w500/7VkzkvA0XckUClWrlkt4fnmTrkL.jpg",
-      "posterShape": "poster",
-      "description": "Alex Rider is an ordinary teenager enlisted to work on behalf of MI6, where he uses skills he didn't know he had to become an extraordinary spy.",
-      "genres": [
-        "Drama",
-        "Action & Adventure"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt6964748"
-    },
-    {
-      "id": "tt2953250",
-      "type": "series",
-      "name": "Shining Girls",
-      "poster": "https://image.tmdb.org/t/p/w500/qmN97JxhZHgCThRqgzaiSF7C2mj.jpg",
-      "posterShape": "poster",
-      "description": "Years after a brutal attack left her in a constantly shifting reality, Kirby Mazrachi learns that a recent murder is linked to her assault. She teams with veteran reporter Dan Velazquez to understand her ever-changing present—and confront her past.",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Crime"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt2953250"
-    },
-    {
       "id": "tt37063558",
       "type": "series",
       "name": "R.J. Decker",
@@ -292,6 +263,34 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt37063558"
+    },
+    {
+      "id": "tt10327830",
+      "type": "series",
+      "name": "For Life",
+      "poster": "https://image.tmdb.org/t/p/w500/2WeCMpWSrOOJNXoruq5bq8qmKEx.jpg",
+      "posterShape": "poster",
+      "description": "A prisoner becomes a lawyer, litigating cases for other inmates while fighting to overturn his own life sentence for a crime he didn’t commit.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2020",
+      "imdb_id": "tt10327830"
+    },
+    {
+      "id": "tt6932244",
+      "type": "series",
+      "name": "Hanna",
+      "poster": "https://image.tmdb.org/t/p/w500/iYUtjx1EN4SVTgxd2TB4cZTGSQb.jpg",
+      "posterShape": "poster",
+      "description": "Follow the journey of an extraordinary young girl as she evades the relentless pursuit of an off-book CIA agent and tries to unearth the truth behind who she is.",
+      "genres": [
+        "Action & Adventure",
+        "Drama"
+      ],
+      "releaseInfo": "2019",
+      "imdb_id": "tt6932244"
     }
   ]
 }

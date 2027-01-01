@@ -1,49 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt10327830",
-      "type": "series",
-      "name": "For Life",
-      "poster": "https://image.tmdb.org/t/p/w500/2WeCMpWSrOOJNXoruq5bq8qmKEx.jpg",
-      "posterShape": "poster",
-      "description": "A prisoner becomes a lawyer, litigating cases for other inmates while fighting to overturn his own life sentence for a crime he didn’t commit.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt10327830"
-    },
-    {
-      "id": "tt5348176",
-      "type": "series",
-      "name": "Barry",
-      "poster": "https://image.tmdb.org/t/p/w500/j1XpwD11f0BAEI7pX6UdMhUVX2F.jpg",
-      "posterShape": "poster",
-      "description": "A hit man from the Midwest moves to Los Angeles and gets caught up in the city's theatre arts scene.",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2018",
-      "imdb_id": "tt5348176"
-    },
-    {
-      "id": "tt6932244",
-      "type": "series",
-      "name": "Hanna",
-      "poster": "https://image.tmdb.org/t/p/w500/iYUtjx1EN4SVTgxd2TB4cZTGSQb.jpg",
-      "posterShape": "poster",
-      "description": "Follow the journey of an extraordinary young girl as she evades the relentless pursuit of an off-book CIA agent and tries to unearth the truth behind who she is.",
-      "genres": [
-        "Action & Adventure",
-        "Drama"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt6932244"
-    },
-    {
       "id": "tt5743796",
       "type": "series",
       "name": "Warrior",
@@ -131,6 +88,21 @@
       "imdb_id": "tt35707374"
     },
     {
+      "id": "tt6257970",
+      "type": "series",
+      "name": "The End of the F***ing World",
+      "poster": "https://image.tmdb.org/t/p/w500/f1OV9xEJCZVYcYSDRr5xOD8NJw3.jpg",
+      "posterShape": "poster",
+      "description": "James is 17 and is pretty sure he is a psychopath. Alyssa, also 17, is the cool and moody new girl at school. The pair make a connection and she persuades him to embark on a darkly comedic road trip in search of her real father.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2017",
+      "imdb_id": "tt6257970"
+    },
+    {
       "id": "tt9698480",
       "type": "series",
       "name": "The Stranger",
@@ -188,51 +160,6 @@
       "imdb_id": "tt27331527"
     },
     {
-      "id": "tt2640044",
-      "type": "series",
-      "name": "Masters of the Air",
-      "poster": "https://image.tmdb.org/t/p/w500/rSAmgcoA74371rplbqM27yVsd3y.jpg",
-      "posterShape": "poster",
-      "description": "During World War II, airmen risk their lives with the 100th Bomb Group, a brotherhood forged by courage, loss, and triumph.",
-      "genres": [
-        "Drama",
-        "War & Politics"
-      ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt2640044"
-    },
-    {
-      "id": "tt27846061",
-      "type": "series",
-      "name": "Ludwig",
-      "poster": "https://image.tmdb.org/t/p/w500/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
-      "posterShape": "poster",
-      "description": "John Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his brother's identity in a quest to discover his whereabouts.",
-      "genres": [
-        "Mystery",
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt27846061"
-    },
-    {
-      "id": "tt0106028",
-      "type": "series",
-      "name": "Homicide: Life on the Street",
-      "poster": "https://image.tmdb.org/t/p/w500/nb5310xlFjx5r9TnpKoaOTQsAlP.jpg",
-      "posterShape": "poster",
-      "description": "An American police procedural chronicling the work of a fictional version of the Baltimore Police Department's Homicide Unit.",
-      "genres": [
-        "Mystery",
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "1993",
-      "imdb_id": "tt0106028"
-    },
-    {
       "id": "tt0374463",
       "type": "series",
       "name": "The Pacific",
@@ -246,21 +173,6 @@
       ],
       "releaseInfo": "2010",
       "imdb_id": "tt0374463"
-    },
-    {
-      "id": "tt0364845",
-      "type": "series",
-      "name": "NCIS",
-      "poster": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
-      "posterShape": "poster",
-      "description": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Action & Adventure"
-      ],
-      "releaseInfo": "2003",
-      "imdb_id": "tt0364845"
     },
     {
       "id": "tt4179452",
@@ -278,18 +190,105 @@
       "imdb_id": "tt4179452"
     },
     {
-      "id": "tt0460690",
+      "id": "tt17491088",
       "type": "series",
-      "name": "The Unit",
-      "poster": "https://image.tmdb.org/t/p/w500/ftwhXqizcVRo4pgqFnTysR9tAIM.jpg",
+      "name": "The Diplomat",
+      "poster": "https://image.tmdb.org/t/p/w500/cUy0ZYme43lop08nOtbQLWL0dX.jpg",
       "posterShape": "poster",
-      "description": "A covert team of special forces operatives risk their lives on undercover missions around the globe, while their wives maintain the homefront, protecting their husbands' secrets.",
+      "description": "Amid an international crisis, a US diplomat contends with her high-profile job as ambassador to the UK and her strained marriage to a political star.",
       "genres": [
+        "Drama",
+        "War & Politics"
+      ],
+      "releaseInfo": "2023",
+      "imdb_id": "tt17491088"
+    },
+    {
+      "id": "tt8068860",
+      "type": "series",
+      "name": "Servant",
+      "poster": "https://image.tmdb.org/t/p/w500/plsSSobmPSSz4hm8vYMXeIVkJJP.jpg",
+      "posterShape": "poster",
+      "description": "A Philadelphia couple are in mourning after an unspeakable tragedy creates a rift in their marriage and opens the door for a mysterious force to enter their home.",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2019",
+      "imdb_id": "tt8068860"
+    },
+    {
+      "id": "tt0160904",
+      "type": "series",
+      "name": "Spooks",
+      "poster": "https://image.tmdb.org/t/p/w500/5kODxCYihuM49oQWke6GfHdsRT6.jpg",
+      "posterShape": "poster",
+      "description": "Tense drama series about the different challenges faced by the British Security Service as they work against the clock to safeguard the nation. The title is a popular colloquialism for spies, and the series follows the work of a group of MI5 officers based at the service's Thames House headquarters, in a highly secure suite of offices known as The Grid.",
+      "genres": [
+        "Drama",
         "Action & Adventure",
+        "Crime"
+      ],
+      "releaseInfo": "2002",
+      "imdb_id": "tt0160904"
+    },
+    {
+      "id": "tt16098700",
+      "type": "series",
+      "name": "Fire Country",
+      "poster": "https://image.tmdb.org/t/p/w500/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
+      "posterShape": "poster",
+      "description": "Seeking redemption and a shortened prison sentence, young convict Bode Donovan joins a firefighting program that returns him to his small Northern California hometown, where he and other inmates work alongside elite firefighters to extinguish massive blazes across the region.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt16098700"
+    },
+    {
+      "id": "tt0118437",
+      "type": "series",
+      "name": "The Practice",
+      "poster": "https://image.tmdb.org/t/p/w500/7OKZSUIWhjFP0F2s478zTrAYwDB.jpg",
+      "posterShape": "poster",
+      "description": "A provocative legal drama focused on young associates at a bare-bones Boston firm and their scrappy boss, Bobby Donnell. The show's forte is its storylines about “people who walk a moral tightrope.”",
+      "genres": [
         "Drama"
       ],
-      "releaseInfo": "2006",
-      "imdb_id": "tt0460690"
+      "releaseInfo": "1997",
+      "imdb_id": "tt0118437"
+    },
+    {
+      "id": "tt1600194",
+      "type": "series",
+      "name": "Hawaii Five-0",
+      "poster": "https://image.tmdb.org/t/p/w500/sIdCKlmM2nU4akIvFQaAIiU8YES.jpg",
+      "posterShape": "poster",
+      "description": "Steve McGarrett returns home to Oahu, in order to find his father's killer. The governor offers him the chance to run his own task force (Five-0). Steve's team is joined by Chin Ho Kelly, Danny \"Danno\" Williams, and Kono Kalakaua.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Action & Adventure"
+      ],
+      "releaseInfo": "2010",
+      "imdb_id": "tt1600194"
+    },
+    {
+      "id": "tt29780951",
+      "type": "series",
+      "name": "Wild Cards",
+      "poster": "https://image.tmdb.org/t/p/w500/lIhkV9LNwViVD2bylPTFQvDD21e.jpg",
+      "posterShape": "poster",
+      "description": "A spirited con woman and a demoted by-the-book detective are given the chance to redeem themselves. The catch? They have to find a way to work together each using their unique skills to solve crimes.",
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Mystery",
+        "Crime"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt29780951"
     }
   ]
 }
