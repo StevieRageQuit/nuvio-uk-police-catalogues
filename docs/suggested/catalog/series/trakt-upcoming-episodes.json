@@ -6,7 +6,7 @@
       "name": "Frisco King",
       "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
       "posterShape": "poster",
-      "description": "On your watchlist · S1 E1–3 · out Fri 18 Dec 2026\n\nNew Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "description": "In your library · S1 E1–3 · out Fri 18 Dec 2026\n\nNew Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
       "genres": [
         "Crime",
         "Drama",
@@ -87,6 +87,20 @@
       ],
       "releaseInfo": "Wed 6 Jan · S9 E1",
       "imdb_id": "tt7587890"
+    },
+    {
+      "id": "tt11712058",
+      "type": "series",
+      "name": "Mayor of Kingstown",
+      "poster": "https://image.tmdb.org/t/p/w500/6rWIip9MZELAA0SKii5WqsBDCYW.jpg",
+      "posterShape": "poster",
+      "description": "In your library · S5 E1 · Fri 15 Jan · start at S1 E1\n\nIn a small Michigan town where the business of incarceration is the only thriving industry, the McClusky family are the power brokers between the police, criminals, inmates, prison guards and politicians in a city completely dependent on prisons and the prisoners they contain.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "Fri 15 Jan · S5 E1",
+      "imdb_id": "tt11712058"
     },
     {
       "id": "tt13833978",
