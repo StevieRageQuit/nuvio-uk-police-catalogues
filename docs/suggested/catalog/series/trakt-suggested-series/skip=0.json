@@ -15,6 +15,21 @@
       "imdb_id": "tt13444408"
     },
     {
+      "id": "tt1701920",
+      "type": "series",
+      "name": "The Shadow Line",
+      "poster": "https://image.tmdb.org/t/p/w500/dxpOOl38VgzCtC8tlKkgLsug52T.jpg",
+      "posterShape": "poster",
+      "description": "A murder is investigated by both sides of the line, cops and criminals, using opposing methods. But the real line is the morality within each person and how far they will go before they cross it.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2011",
+      "imdb_id": "tt1701920"
+    },
+    {
       "id": "tt3956604",
       "type": "series",
       "name": "The Driver",
@@ -268,20 +283,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt30460310"
-    },
-    {
-      "id": "tt0306414",
-      "type": "series",
-      "name": "The Wire",
-      "poster": "https://image.tmdb.org/t/p/w500/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
-      "posterShape": "poster",
-      "description": "Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2002",
-      "imdb_id": "tt0306414"
     }
   ]
 }

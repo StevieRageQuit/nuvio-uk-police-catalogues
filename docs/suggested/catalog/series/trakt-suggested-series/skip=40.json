@@ -1,6 +1,50 @@
 {
   "metas": [
     {
+      "id": "tt10155688",
+      "type": "series",
+      "name": "Mare of Easttown",
+      "poster": "https://image.tmdb.org/t/p/w500/78aK4Msbr22A5PGa6PZV0pAvdwf.jpg",
+      "posterShape": "poster",
+      "description": "A detective in a small Pennsylvania town investigates a local murder while trying to keep her life from falling apart.",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt10155688"
+    },
+    {
+      "id": "tt37063558",
+      "type": "series",
+      "name": "R.J. Decker",
+      "poster": "https://image.tmdb.org/t/p/w500/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
+      "posterShape": "poster",
+      "description": "Ex-con photographer RJ Decker becomes a PI in South Florida, solving strange cases with help from his journalist ex, her cop wife, and an enigmatic woman from his past who may help or destroy him.",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt37063558"
+    },
+    {
+      "id": "tt0374463",
+      "type": "series",
+      "name": "The Pacific",
+      "poster": "https://image.tmdb.org/t/p/w500/x9Y1IMFdY8Ma222KcQadFEau0EB.jpg",
+      "posterShape": "poster",
+      "description": "Track the intertwined real-life stories of three U.S. Marines – Robert Leckie, John Basilone, and Eugene Sledge – across the vast canvas of the Pacific Theater during World War II. A companion piece to the 2001 miniseries Band of Brothers.",
+      "genres": [
+        "Drama",
+        "Action & Adventure",
+        "War & Politics"
+      ],
+      "releaseInfo": "2010",
+      "imdb_id": "tt0374463"
+    },
+    {
       "id": "tt10327830",
       "type": "series",
       "name": "For Life",
@@ -116,21 +160,6 @@
       "imdb_id": "tt35707374"
     },
     {
-      "id": "tt6257970",
-      "type": "series",
-      "name": "The End of the F***ing World",
-      "poster": "https://image.tmdb.org/t/p/w500/f1OV9xEJCZVYcYSDRr5xOD8NJw3.jpg",
-      "posterShape": "poster",
-      "description": "James is 17 and is pretty sure he is a psychopath. Alyssa, also 17, is the cool and moody new girl at school. The pair make a connection and she persuades him to embark on a darkly comedic road trip in search of her real father.",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt6257970"
-    },
-    {
       "id": "tt9698480",
       "type": "series",
       "name": "The Stranger",
@@ -157,6 +186,21 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt8014982"
+    },
+    {
+      "id": "tt1833285",
+      "type": "series",
+      "name": "Boss",
+      "poster": "https://image.tmdb.org/t/p/w500/foV4LJFlFaxLBqSd6Dih9HVupkj.jpg",
+      "posterShape": "poster",
+      "description": "Mayor Tom Kane sits like a spider at the center of Chicago's web of power; a web built on a covenant with the people. They want to be led, they want disputes settled, jobs dispensed, and loyalties rewarded. If he achieves all this through deception and immorality, so be it. As long as he gets the job done, they look the other way. Yet despite being the most effective mayor in recent history, a degenerative brain disorder is ripping everything away from him. He can't trust his memory, his closest allies, or even himself.",
+      "genres": [
+        "Drama",
+        "War & Politics",
+        "Crime"
+      ],
+      "releaseInfo": "2011",
+      "imdb_id": "tt1833285"
     },
     {
       "id": "tt0773262",
@@ -186,21 +230,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt27331527"
-    },
-    {
-      "id": "tt0374463",
-      "type": "series",
-      "name": "The Pacific",
-      "poster": "https://image.tmdb.org/t/p/w500/x9Y1IMFdY8Ma222KcQadFEau0EB.jpg",
-      "posterShape": "poster",
-      "description": "Track the intertwined real-life stories of three U.S. Marines – Robert Leckie, John Basilone, and Eugene Sledge – across the vast canvas of the Pacific Theater during World War II. A companion piece to the 2001 miniseries Band of Brothers.",
-      "genres": [
-        "Drama",
-        "Action & Adventure",
-        "War & Politics"
-      ],
-      "releaseInfo": "2010",
-      "imdb_id": "tt0374463"
     },
     {
       "id": "tt0092312",
@@ -259,35 +288,6 @@
       ],
       "releaseInfo": "2019",
       "imdb_id": "tt8068860"
-    },
-    {
-      "id": "tt0160904",
-      "type": "series",
-      "name": "Spooks",
-      "poster": "https://image.tmdb.org/t/p/w500/5kODxCYihuM49oQWke6GfHdsRT6.jpg",
-      "posterShape": "poster",
-      "description": "Tense drama series about the different challenges faced by the British Security Service as they work against the clock to safeguard the nation. The title is a popular colloquialism for spies, and the series follows the work of a group of MI5 officers based at the service's Thames House headquarters, in a highly secure suite of offices known as The Grid.",
-      "genres": [
-        "Drama",
-        "Action & Adventure",
-        "Crime"
-      ],
-      "releaseInfo": "2002",
-      "imdb_id": "tt0160904"
-    },
-    {
-      "id": "tt16098700",
-      "type": "series",
-      "name": "Fire Country",
-      "poster": "https://image.tmdb.org/t/p/w500/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
-      "posterShape": "poster",
-      "description": "Seeking redemption and a shortened prison sentence, young convict Bode Donovan joins a firefighting program that returns him to his small Northern California hometown, where he and other inmates work alongside elite firefighters to extinguish massive blazes across the region.",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt16098700"
     }
   ]
 }
