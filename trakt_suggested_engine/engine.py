@@ -163,9 +163,6 @@ def dismissed_ids(items: Iterable[Mapping], kind: str) -> tuple[set[str], set[in
     return imdb, tmdb
 
 
-# A Not Interested title counts as a mild dislike, as strong as a title dropped
-# early in Watchly's evidence weighting.
-DISMISS_EVIDENCE = -0.2
 # A watchlisted title counts as a mild like: half a completed watch. It does not
 # fade, because a title stays on the watchlist only while it is still wanted.
 WATCHLIST_EVIDENCE = 0.5
@@ -174,8 +171,11 @@ WATCHLIST_EVIDENCE = 0.5
 LOVED_EVIDENCE = 2.0
 # What a score of his says about taste (Ste, 1 January 2027): Nuvio's five stars in
 # halves, saved as 1-10. It does not fade and outranks what the viewing suggests.
-# Lower scores join Not Interested (rating_disliked_maximum).
+# Lower scores hide the title everywhere (rating_disliked_maximum).
 SCORE_EVIDENCE = {5: .25, 6: .5, 7: 1., 8: 1.5, 9: 1.75, 10: LOVED_EVIDENCE}
+# What a low score says about similar titles. Not fancying one film is not disliking
+# its kind, so 4, like a title only dropped or dismissed, just hides it.
+LOW_SCORE_EVIDENCE = {1: -.4, 2: -.2, 3: -.1}
 
 # Series evidence from how much of a show was watched (Ste, 27 October 2026).
 # Trakt's show "plays" count every episode play, so they cannot tell a show
@@ -407,7 +407,7 @@ def viewing_pattern(state: Mapping, aired_seasons: Mapping[int, int] | None, now
 
 
 def dismissed_titles(items: Iterable[Mapping], kind: str) -> list[tuple[dict, Any]]:
-    """(ids, listed_at) per Not Interested entry of one kind, for the taste profile."""
+    """(ids, listed_at) per listed title of one kind, for the taste profile."""
     titles = []
     for item in items:
         if isinstance(item, Mapping):
@@ -417,12 +417,12 @@ def dismissed_titles(items: Iterable[Mapping], kind: str) -> list[tuple[dict, An
     return titles
 
 
-def apply_dismissal_signal(scores: Mapping, details: Sequence[tuple[Mapping, Any]],
-                           now: datetime, evidence: float = DISMISS_EVIDENCE,
+def apply_dismissal_signal(scores: Mapping, details: Sequence[tuple],
+                           now: datetime, evidence: float = LOW_SCORE_EVIDENCE[2],
                            decays: bool = True) -> tuple[dict, dict]:
-    """Add listed titles to the profile: Not Interested as a mild dislike by default.
+    """Add listed titles to the profile, as a mild dislike by default.
 
-    Each title adds `evidence` (decayed from when it was listed as a watch
+    Each (detail, listed_at) adds `evidence`, or its own third value (decayed from when it was listed as a watch
     decays, unless decays is False) to its keywords, top three cast and
     directors/creators only, mirroring Watchly's profile factors. Genres,
     countries and eras are never touched, so one listed crime show does not
@@ -431,10 +431,10 @@ def apply_dismissal_signal(scores: Mapping, details: Sequence[tuple[Mapping, Any
     """
     adjusted = {category: dict(values) for category, values in scores.items()}
     base = evidence
-    for detail, listed_at in details:
+    for detail, listed_at, *own in details:
         when = _aware(listed_at)
         decay = (max(.1, math.exp(-max(0, (now - when).days) / 30.)) if when else .5) if decays else 1.
-        evidence = base * decay
+        evidence = (own[0] if own else base) * decay
         def add(category, key, factor):
             if key:
                 values = adjusted.setdefault(category, {})
@@ -948,6 +948,11 @@ class SteProfile:
     loved_seed_kinds = frozenset({"series", "movie"})
     loved_vote_weight = .10
     loved_vote_cap = 3
+    # The reverse for scores of 1-3: a title on that one's TMDB or Trakt similar list
+    # loses this much per low score, low_vote_cap at most and never more than half of
+    # what his favourites add to it.
+    low_vote_weights = {1: .09, 2: .06, 3: .03}
+    low_vote_cap = .30
     # His own scores (Ste, 1 January 2027; None = off). A title rated this high joins the
     # Loved list (rating_loved_kinds), one rated this low the Not Interested list, watched
     # or not. Every score in between counts by SCORE_EVIDENCE.
@@ -1048,7 +1053,7 @@ class SteProfile:
         REWATCH_BONUS and binge_bonus unless dropped). The watchlist adds
         WATCHLIST_EVIDENCE elsewhere. Decay is Watchly's. A score of his replaces
         all that with SCORE_EVIDENCE, watched or not, and does not fade. One he rated
-        low counts nothing here: it joins the Not Interested list, which counts
+        low counts nothing here: it is dismissed, and LOW_SCORE_EVIDENCE counts
         against it. A title on a Loved list counts LOVED_EVIDENCE unless scored 5 or more.
         """
         if self.disliked(item):
@@ -1217,8 +1222,9 @@ def generate_catalogues(
     episodes,full. Caller-provided caches may serve metadata; watched payloads
     must be refreshed for every published generation.
     dismissed holds titles to hide (dropped, or other people's). They
-    are hidden exactly like watched ones, and count as a mild dislike of their
-    keywords, cast and creators (never genres) in the taste profile.
+    are hidden exactly like watched ones and say nothing about taste, unless he
+    scored them 1-3: those count against their keywords, cast and creators (never
+    genres) and push down the titles similar to them.
     watchlist holds the items of the viewer's Trakt watchlist. Those titles are
     left out of the suggestions (the viewer already has them) without counting
     as a dislike, and season premieres of watchlisted shows the viewer hasn't
@@ -1280,10 +1286,13 @@ def generate_catalogues(
                                and not dismissed_ids([r], kind)[0] & listed)]
     if taste.rating_disliked_maximum is not None:
         for kind, rows in (("movie", rated_movies), ("series", rated_shows)):
-            settled = dismissed_ids([*dismissed, *loved], kind)[0]
-            dismissed = [*dismissed, *(r for r in rows if r.get("rating") is not None
-                                       and w._num(r["rating"]) <= taste.rating_disliked_maximum
-                                       and not dismissed_ids([r], kind)[0] & settled)]
+            settled = dismissed_ids(loved, kind)[0]
+            low = [r for r in rows if r.get("rating") is not None
+                   and w._num(r["rating"]) <= taste.rating_disliked_maximum
+                   and not dismissed_ids([r], kind)[0] & settled]
+            # His score says more than a title only being dismissed.
+            scored = dismissed_ids(low, kind)[0]
+            dismissed = [*(d for d in dismissed if not dismissed_ids([d], kind)[0] & scored), *low]
     if not watched_movies or not watched_shows:
         raise GenerationError("Both movie and series watched histories are required; retain existing catalogues")
     history = w.history_from_trakt(watched_movies, watched_shows, rated_movies, rated_shows)
@@ -1356,13 +1365,16 @@ def generate_catalogues(
         if coverage < config.minimum_profile_coverage:
             raise GenerationError("Insufficient " + kind + " metadata profile coverage", result["diagnostics"])
         dislike_details = []
-        for ids, listed_at in dismissed_titles(dismissed, kind):
-            tid = w._int(ids.get("tmdb")) or (w._int(runner._call("resolve", ids["imdb"], media)) if ids.get("imdb") else None)
-            detail = runner._details(tid, media) if tid else {}
-            if detail:
-                dislike_details.append((detail, listed_at))
+        low_scored = []      # (TMDB ID, IMDb ID, name, score) of titles he scored 1-3
+        for item in dismissed:
+            score = round(w._num(item.get("rating"))) if isinstance(item, Mapping) else 0
+            for ids, listed_at in dismissed_titles([item], kind) if score in LOW_SCORE_EVIDENCE else ():
+                tid = w._int(ids.get("tmdb")) or (w._int(runner._call("resolve", ids["imdb"], media)) if ids.get("imdb") else None)
+                detail = runner._details(tid, media) if tid else {}
+                if detail:
+                    dislike_details.append((detail, listed_at, LOW_SCORE_EVIDENCE[score]))
+                    low_scored.append((tid, ids.get("imdb"), detail.get("title") or detail.get("name") or str(tid), score))
         if dislike_details:
-            # A title stays on Not Interested only while it is still not wanted.
             profile, normalised = apply_dismissal_signal(profile, dislike_details, moment,
                                                          decays=not taste.lasting_not_interested)
         like_details = []
@@ -1485,6 +1497,14 @@ def generate_catalogues(
                         loved_votes[w._int(raw["id"])].add(loved_name[tid])
                         loved_sources[w._int(raw["id"])].append(
                             {"loved": loved_name[tid], "via": "tmdb", "page": page, "rank": rank})
+        # Candidate TMDB ID -> {low-scored title whose similar lists include it: what it costs}.
+        # These lists never add candidates.
+        low_votes: dict[int, dict] = defaultdict(dict)
+        for (tid, _, name, score), rows in runner._map(
+                lambda s: (s, w._rows(runner._call("recommendations", s[0], media, 1))), low_scored):
+            for raw in rows:
+                if w._int(raw.get("id")):
+                    low_votes[w._int(raw["id"])][name] = taste.low_vote_weights[score]
         # Extra pages for metadata-selected themed seeds (Ste: organised crime)
         # prevent a generic popular discovery pool from drowning out that preference.
         if themed_kind:
@@ -1518,6 +1538,12 @@ def generate_catalogues(
                         if seed["imdb_id"] in loved_name:
                             loved_votes[tid].add(loved_name[seed["imdb_id"]])
                             loved_sources[tid].append({"loved": loved_name[seed["imdb_id"]], "via": "trakt", "rank": rank})
+            for (_, _, name, score), rows in runner._map(
+                    lambda s: (s, trakt_related({"imdb_id": s[1]})), [s for s in low_scored if s[1]]):
+                for row in rows:
+                    tid = w._int((row.get("ids") or {}).get("tmdb"))
+                    if tid:
+                        low_votes[tid][name] = taste.low_vote_weights[score]
             hidden = watched_tmdb | dismissed_tmdb | listed_tmdb | loved_tmdb
             fresh_ids = sorted(tid for tid in related_found if tid not in candidates and tid not in hidden)
             known = [candidates[tid] for tid in sorted(related_found) if tid in candidates]
@@ -1660,7 +1686,10 @@ def generate_catalogues(
             card["suggested_score"] += config.freshness_weight * card["freshness"]
             # Loved votes: a bounded bonus per Loved show that points to the title.
             card["loved_votes"] = sorted(loved_votes.get(card.get("tmdb_id"), ()))
-            card["suggested_score"] += taste.loved_vote_weight * min(len(card["loved_votes"]), taste.loved_vote_cap)
+            lift = taste.loved_vote_weight * min(len(card["loved_votes"]), taste.loved_vote_cap)
+            card["low_votes"] = dict(low_votes.get(card.get("tmdb_id"), {}))
+            push = min(sum(card["low_votes"].values()), taste.low_vote_cap, lift / 2 if lift else math.inf)
+            card["suggested_score"] += lift - push
         # Rotten Tomatoes for the best cards and those the row would show only:
         # lookups are rationed, and a card far below the row cannot climb into
         # it on this bonus alone.
@@ -1937,7 +1966,8 @@ def generate_catalogues(
                                    "positions": [{"id": c["id"], "position": i + 1, "for_you_rank": c["for_you_rank"]}
                                                  for i, c in enumerate(ordered) if "for_you_rank" in c]},
                        "not_interested": {"suppressed_count": len(dismissed_hits),
-                                          "disliked_profile_titles": len(dislike_details)},
+                                          "disliked_profile_titles": len(dislike_details),
+                                          "pushed_down": {c["title"]: sorted(c["low_votes"]) for c in cards if c.get("low_votes")}},
                        "language_check": {"suppressed_count": len(language_hits)},
                        "watchlist": {"suppressed_count": len(watchlist_hits),
                                      "liked_profile_titles": len(like_details)},

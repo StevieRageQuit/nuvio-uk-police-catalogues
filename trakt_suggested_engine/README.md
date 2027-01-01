@@ -98,7 +98,7 @@ the basis. This generator deliberately makes the following custom adaptations:
   three points as watched ones: the TMDB candidate pool, the IMDb card check
   and returning-season picks. Movie entries hide films; show, season and
   episode entries hide the whole series.
-- Not Interested titles also count as a mild dislike in the taste profile:
+- Until 1 January 2027 Not Interested titles also counted as a mild dislike in the taste profile (now only scores of 1-3 do):
   each adds -0.2 evidence (the weight of a title dropped early), fading from
   its `listed_at` date as a watch fades (in Ste's profile it does not fade,
   since 27 October 2026), to its keywords, top three cast and
@@ -263,7 +263,7 @@ nothing.
 ## Scores in place of the two lists (Ste, since 1 January 2027)
 
 Ste scores titles in Nuvio (five stars in halves, saved to Trakt as 1-10). His Trakt lists
-Loved and Not Interested were deleted that day: their titles are starting scores of 10 and 1 in
+Loved and Not Interested were deleted that day: their titles are starting scores of 10 and 4 in
 `config/trakt-starting-scores.json`, and a score of his replaces the one there. Where this
 README says "Loved" or "Not Interested", read a score of 9-10 or 1-4.
 
@@ -271,8 +271,15 @@ README says "Loved" or "Not Interested", read a score of 9-10 or 1-4.
   watched or not, without fading, in place of the viewing. Unscored titles go by viewing.
 - **9 or 10** (`rating_loved_minimum`, `rating_loved_kinds`): also seeds and votes. A film that
   only these seeds found needs two votes, whatever its critics score.
-- **1 to 4** (`rating_disliked_maximum`): joins Not Interested, so it leaves every row,
-  New & Upcoming included, and seeds nothing.
+- **1 to 4** (`rating_disliked_maximum`): hidden from every row, New & Upcoming included,
+  and seeds nothing.
+- **4, or only dropped or dismissed:** hides and no more. Not fancying one title (too old,
+  seen it) is not disliking its kind, so the old Not Interested titles sit at 4.
+- **3, 2 and 1** also count against similar titles: -0.1, -0.2 and -0.4 on their keywords, top
+  cast and directors or creators (`LOW_SCORE_EVIDENCE`), and 0.03, 0.06 and 0.09 off any
+  candidate on their TMDB or Trakt similar lists (`low_vote_weights`, `low_vote_cap` 0.30).
+  That never takes back more than half of what his favourites add, and adds no candidates.
+  Twice the strength was tried: 1½ stars for L.A. Confidential cost Kiss Kiss Bang Bang 8 places.
 - **Any score** takes the title out of Suggested, as he has seen it. From 5 up its new episodes
   still reach New & Upcoming.
 - **Tried and rejected:** film scores that shape taste but never seed. The row fell to 54 films

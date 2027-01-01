@@ -403,15 +403,20 @@ class EndToEndContracts(unittest.TestCase):
         self.inputs[0].append({"movie": listed[0]["movie"], "plays": 1, "last_watched_at": "2026-10-17T00:00:00Z"})
         self.assertNotIn("tt500", row(keep_films=keep), "Watched films leave")
 
-    def test_not_interested_is_a_mild_dislike_of_similar_titles_only(self):
-        # A dismissed film, never a candidate: police keyword (2), its own cast.
+    def test_only_a_low_score_counts_against_similar_titles(self):
+        # A low-scored film, never a candidate: police keyword (2), its own cast.
         self.api.details[("movie", 900)] = dict(self.api.detail(900), credits={"cast": [{"id": 777}], "crew": []})
         self.api.for_you_only.add(("movie", 900))
         def scores(result):
             return {c["id"]: c["profile_score"] for c in result["diagnostics"]["media"]["movie"]["selected_cards"]}
         before = scores(self.run_engine())
-        result = self.run_engine(dismissed=[{"type": "movie", "listed_at": "2026-10-18T05:00:00.000Z",
-                                             "movie": {"ids": {"tmdb": 900, "imdb": "tt900"}}}])
+        film = {"ids": {"tmdb": 900, "imdb": "tt900"}, "title": "Movie 900"}
+        listed = {"type": "movie", "listed_at": "2026-10-18T05:00:00.000Z", "movie": film}
+        self.assertEqual(scores(self.run_engine(dismissed=[listed])), before, "Dropped hides it and no more")
+        self.inputs[2].append({"movie": film, "rating": 4, "rated_at": "2026-10-18T05:00:00.000Z"})
+        self.assertEqual(scores(self.run_engine()), before, "So does 4")
+        self.inputs[2][-1]["rating"] = 2
+        result = self.run_engine(dismissed=[listed])
         after = scores(result)
         self.assertEqual(result["diagnostics"]["media"]["movie"]["not_interested"]["disliked_profile_titles"], 1)
         self.assertEqual(result["diagnostics"]["media"]["series"]["not_interested"]["disliked_profile_titles"], 0)
@@ -1144,6 +1149,21 @@ class SeriesTasteContracts(unittest.TestCase):
         four, none = scores((600, 606, 607, 608), .05), scores((600, 606, 607, 608), 0.)
         self.assertEqual(four["Movie 203"]["loved_votes"], 4)
         self.assertAlmostEqual(four["Movie 203"]["score"] - none["Movie 203"]["score"], .15, places=3)
+
+    def test_a_low_score_pushes_similar_titles_down_but_never_beats_a_favourite(self):
+        for number in (600, 606):
+            self.show_detail(number, [80], [(80 + number, "theme " + str(number))])
+        row = {"show": self.loved(606)[0]["show"], "rated_at": "2026-10-17T00:00:00Z"}
+        def score(rating, weights, loved=()):
+            self.inputs[3] = [dict(row, rating=rating)]
+            with patch.object(type(PROFILES["ste"]), "low_vote_weights", weights):
+                diagnostics = self.run_engine(loved=self.loved(*loved))["diagnostics"]["media"]["series"]
+            return {c["title"]: c["score"] for c in diagnostics["loved_seeds"]["card_scores"]}["Movie 203"]
+        weights, off = {1: .09, 2: .06, 3: .03}, {1: 0., 2: 0., 3: 0.}
+        for rating, push in ((1, .09), (2, .06), (3, .03), (4, 0.)):
+            self.assertAlmostEqual(score(rating, off) - score(rating, weights), push, places=3)
+        # However strong, it takes back at most half of a favourite's 0.10.
+        self.assertAlmostEqual(score(1, off, (600,)) - score(1, {1: .5}, (600,)), .05, places=3)
 
     def test_a_low_score_hides_like_not_interested_unless_loved(self):
         before = self.run_engine()

@@ -839,7 +839,7 @@ def drop_not_mine(histories: Mapping[str, Any], imdb_ids: set[str]) -> tuple[dic
     """Leave other people's viewing out of the taste profile, and hide it from the suggestions.
 
     The titles leave watched, ratings, history and watchlist, and are dismissed,
-    which keeps them out of the rows (and adds a mild dislike).
+    which keeps them out of the rows and says nothing about taste.
     """
     def media(row: Mapping) -> tuple[str | None, Mapping]:
         for kind in ("movie", "show"):

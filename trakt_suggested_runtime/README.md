@@ -25,7 +25,7 @@ Environment variables:
 ## Starting scores
 
 `--starting-scores config/trakt-starting-scores.json` holds the titles of Ste's two
-old lists as scores of 10 and 1. Each stands until he scores the title, and a low one
+old lists as scores of 10 and 4 (hidden only). Each stands until he scores the title, and a low one
 is ignored once he saves the title in Nuvio. A missing or broken file fails the refresh.
 The lists themselves were deleted from Trakt on 1 January 2027, so this file is the only copy.
 
