@@ -1,79 +1,78 @@
 {
   "metas": [
     {
-      "id": "tt31349844",
+      "id": "tt8579674",
       "type": "movie",
-      "name": "Runner",
-      "poster": "https://image.tmdb.org/t/p/w500/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg",
+      "name": "1917",
+      "poster": "https://image.tmdb.org/t/p/w500/iZf0KyrE25z1sage4SYFLCCrMi9.jpg",
       "posterShape": "poster",
-      "description": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
+      "description": "At the height of the First World War, two young British soldiers must cross enemy territory and deliver a message that will stop a deadly attack on hundreds of soldiers.",
       "genres": [
-        "Action",
-        "Comedy",
-        "Thriller"
+        "War",
+        "Drama",
+        "History"
       ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt31349844"
+      "releaseInfo": "2019",
+      "imdb_id": "tt8579674"
     },
     {
-      "id": "tt2119532",
+      "id": "tt1341338",
       "type": "movie",
-      "name": "Hacksaw Ridge",
-      "poster": "https://image.tmdb.org/t/p/w500/fnOMP6mjmOmZwmlC1n0K7ivrzt1.jpg",
+      "name": "Good Luck, Have Fun, Don't Die",
+      "poster": "https://image.tmdb.org/t/p/w500/rWcfOdY7TU6lTdazWj0ebDZnAfO.jpg",
       "posterShape": "poster",
-      "description": "WWII American Army Medic Desmond T. Doss, who served during the Battle of Okinawa, refuses to kill people and becomes the first Conscientious Objector in American history to receive the Congressional Medal of Honor.",
+      "description": "A 'Man from the Future' arrives at an LA diner where he must recruit the precise combination of disgruntled patrons to join him on a one-night quest to save the world from the terminal threat of a rogue artificial intelligence.",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt1341338"
+    },
+    {
+      "id": "tt14905854",
+      "type": "movie",
+      "name": "Hamnet",
+      "poster": "https://image.tmdb.org/t/p/w500/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
+      "posterShape": "poster",
+      "description": "The powerful story of love and loss that inspired the creation of Shakespeare's timeless masterpiece, Hamlet.",
       "genres": [
         "Drama",
-        "History",
-        "War"
+        "Romance"
       ],
-      "releaseInfo": "2016",
-      "imdb_id": "tt2119532"
+      "releaseInfo": "2025",
+      "imdb_id": "tt14905854"
     },
     {
-      "id": "tt33296751",
+      "id": "tt11995650",
       "type": "movie",
-      "name": "Tuner",
-      "poster": "https://image.tmdb.org/t/p/w500/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
+      "name": "I Play Rocky",
+      "poster": "https://image.tmdb.org/t/p/w500/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
       "posterShape": "poster",
-      "description": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down.",
+      "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "genres": [
-        "Crime",
-        "Romance",
-        "Music"
+        "Drama",
+        "History"
       ],
       "releaseInfo": "2026",
-      "imdb_id": "tt33296751"
+      "imdb_id": "tt11995650"
     },
     {
-      "id": "tt6499752",
+      "id": "tt14173636",
       "type": "movie",
-      "name": "Upgrade",
-      "poster": "https://image.tmdb.org/t/p/w500/ivSTLNOWNhMKBxBR9NaFHkeleEH.jpg",
+      "name": "The Invite",
+      "poster": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
       "posterShape": "poster",
-      "description": "A brutal mugging leaves Grey Trace paralyzed in the hospital and his beloved wife dead. A billionaire inventor soon offers Trace a cure — an artificial intelligence implant called STEM that will enhance his body. Now able to walk, Grey finds that he also has superhuman strength and agility — skills he uses to seek revenge against the thugs who destroyed his life.",
+      "description": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
       "genres": [
-        "Action",
-        "Thriller",
-        "Science Fiction"
+        "Comedy",
+        "Drama",
+        "Romance"
       ],
-      "releaseInfo": "2018",
-      "imdb_id": "tt6499752"
-    },
-    {
-      "id": "tt0945513",
-      "type": "movie",
-      "name": "Source Code",
-      "poster": "https://image.tmdb.org/t/p/w500/nTr0lvAzeQmUjgSgDEHTJpnrxTz.jpg",
-      "posterShape": "poster",
-      "description": "When decorated soldier Captain Colter Stevens wakes up in the body of an unknown man, he discovers he's part of a mission to find the bomber of a Chicago commuter train.",
-      "genres": [
-        "Thriller",
-        "Science Fiction",
-        "Mystery"
-      ],
-      "releaseInfo": "2011",
-      "imdb_id": "tt0945513"
+      "releaseInfo": "2026",
+      "imdb_id": "tt14173636"
     }
   ]
 }
