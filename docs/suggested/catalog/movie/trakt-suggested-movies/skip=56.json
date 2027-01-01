@@ -1,49 +1,49 @@
 {
   "metas": [
     {
-      "id": "tt1392190",
+      "id": "tt31378509",
       "type": "movie",
-      "name": "Mad Max: Fury Road",
-      "poster": "https://image.tmdb.org/t/p/w500/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
+      "name": "Dune: Part Three",
+      "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "posterShape": "poster",
-      "description": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life. Within this world exist two rebels on the run who just might be able to restore order.",
+      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Action"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt31378509"
+    },
+    {
+      "id": "tt33296751",
+      "type": "movie",
+      "name": "Tuner",
+      "poster": "https://image.tmdb.org/t/p/w500/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
+      "posterShape": "poster",
+      "description": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down.",
+      "genres": [
+        "Crime",
+        "Romance",
+        "Music"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt33296751"
+    },
+    {
+      "id": "tt6499752",
+      "type": "movie",
+      "name": "Upgrade",
+      "poster": "https://image.tmdb.org/t/p/w500/ivSTLNOWNhMKBxBR9NaFHkeleEH.jpg",
+      "posterShape": "poster",
+      "description": "A brutal mugging leaves Grey Trace paralyzed in the hospital and his beloved wife dead. A billionaire inventor soon offers Trace a cure — an artificial intelligence implant called STEM that will enhance his body. Now able to walk, Grey finds that he also has superhuman strength and agility — skills he uses to seek revenge against the thugs who destroyed his life.",
       "genres": [
         "Action",
-        "Adventure",
+        "Thriller",
         "Science Fiction"
       ],
-      "releaseInfo": "2015",
-      "imdb_id": "tt1392190"
-    },
-    {
-      "id": "tt8579674",
-      "type": "movie",
-      "name": "1917",
-      "poster": "https://image.tmdb.org/t/p/w500/iZf0KyrE25z1sage4SYFLCCrMi9.jpg",
-      "posterShape": "poster",
-      "description": "At the height of the First World War, two young British soldiers must cross enemy territory and deliver a message that will stop a deadly attack on hundreds of soldiers.",
-      "genres": [
-        "War",
-        "Drama",
-        "History"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt8579674"
-    },
-    {
-      "id": "tt0945513",
-      "type": "movie",
-      "name": "Source Code",
-      "poster": "https://image.tmdb.org/t/p/w500/nTr0lvAzeQmUjgSgDEHTJpnrxTz.jpg",
-      "posterShape": "poster",
-      "description": "When decorated soldier Captain Colter Stevens wakes up in the body of an unknown man, he discovers he's part of a mission to find the bomber of a Chicago commuter train.",
-      "genres": [
-        "Thriller",
-        "Science Fiction",
-        "Mystery"
-      ],
-      "releaseInfo": "2011",
-      "imdb_id": "tt0945513"
+      "releaseInfo": "2018",
+      "imdb_id": "tt6499752"
     },
     {
       "id": "tt12731980",

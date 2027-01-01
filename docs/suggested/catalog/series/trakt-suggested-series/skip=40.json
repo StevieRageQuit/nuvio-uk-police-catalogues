@@ -1,91 +1,18 @@
 {
   "metas": [
     {
-      "id": "tt7491982",
+      "id": "tt6964748",
       "type": "series",
-      "name": "FBI",
-      "poster": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
+      "name": "Alex Rider",
+      "poster": "https://image.tmdb.org/t/p/w500/7VkzkvA0XckUClWrlkt4fnmTrkL.jpg",
       "posterShape": "poster",
-      "description": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe.",
-      "genres": [
-        "Crime",
-        "Action & Adventure",
-        "Drama"
-      ],
-      "releaseInfo": "2018",
-      "imdb_id": "tt7491982"
-    },
-    {
-      "id": "tt2953250",
-      "type": "series",
-      "name": "Shining Girls",
-      "poster": "https://image.tmdb.org/t/p/w500/qmN97JxhZHgCThRqgzaiSF7C2mj.jpg",
-      "posterShape": "poster",
-      "description": "Years after a brutal attack left her in a constantly shifting reality, Kirby Mazrachi learns that a recent murder is linked to her assault. She teams with veteran reporter Dan Velazquez to understand her ever-changing present—and confront her past.",
+      "description": "Alex Rider is an ordinary teenager enlisted to work on behalf of MI6, where he uses skills he didn't know he had to become an extraordinary spy.",
       "genres": [
         "Drama",
-        "Mystery",
-        "Crime"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt2953250"
-    },
-    {
-      "id": "tt2017109",
-      "type": "series",
-      "name": "Banshee",
-      "poster": "https://image.tmdb.org/t/p/w500/5nXFiz8Rn8eezVjSTZBd7HmnF1G.jpg",
-      "posterShape": "poster",
-      "description": "Banshee is an American drama television series set in a small town in Pennsylvania Amish country and features an enigmatic ex-con posing as a murdered sheriff who imposes his own brand of justice while also cooking up plans that serve his own interests.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2013",
-      "imdb_id": "tt2017109"
-    },
-    {
-      "id": "tt37063558",
-      "type": "series",
-      "name": "R.J. Decker",
-      "poster": "https://image.tmdb.org/t/p/w500/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
-      "posterShape": "poster",
-      "description": "Ex-con photographer RJ Decker becomes a PI in South Florida, solving strange cases with help from his journalist ex, her cop wife, and an enigmatic woman from his past who may help or destroy him.",
-      "genres": [
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt37063558"
-    },
-    {
-      "id": "tt30796986",
-      "type": "series",
-      "name": "NCIS: Origins",
-      "poster": "https://image.tmdb.org/t/p/w500/rntvbFEFReEHTkFwbSHhsLwilpO.jpg",
-      "posterShape": "poster",
-      "description": "In 1991, years prior to the events of NCIS, Leroy Jethro Gibbs starts his career as a newly minted special agent at the fledgling NCIS Camp Pendleton office, where he forges his place on a gritty, ragtag team led by NCIS legend Mike Franks.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt30796986"
-    },
-    {
-      "id": "tt8550800",
-      "type": "series",
-      "name": "The Outsider",
-      "poster": "https://image.tmdb.org/t/p/w500/aMiPwPQjQI1EZN3xP2V0sSU37dc.jpg",
-      "posterShape": "poster",
-      "description": "When an insidious supernatural force edges its way into a seemingly straightforward investigation into the gruesome murder of a young boy, it leads a seasoned cop and an unorthodox investigator to question everything they believe in.",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Crime"
+        "Action & Adventure"
       ],
       "releaseInfo": "2020",
-      "imdb_id": "tt8550800"
+      "imdb_id": "tt6964748"
     },
     {
       "id": "tt5853176",
@@ -115,75 +42,62 @@
       "imdb_id": "tt6866266"
     },
     {
-      "id": "tt10327830",
+      "id": "tt2953250",
       "type": "series",
-      "name": "For Life",
-      "poster": "https://image.tmdb.org/t/p/w500/2WeCMpWSrOOJNXoruq5bq8qmKEx.jpg",
+      "name": "Shining Girls",
+      "poster": "https://image.tmdb.org/t/p/w500/qmN97JxhZHgCThRqgzaiSF7C2mj.jpg",
       "posterShape": "poster",
-      "description": "A prisoner becomes a lawyer, litigating cases for other inmates while fighting to overturn his own life sentence for a crime he didn’t commit.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt10327830"
-    },
-    {
-      "id": "tt32268630",
-      "type": "series",
-      "name": "Sheriff Country",
-      "poster": "https://image.tmdb.org/t/p/w500/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg",
-      "posterShape": "poster",
-      "description": "Mickey Fox investigates criminal activity and patrols the streets of small-town Edgewater while contending with her ex-con father and a mysterious incident involving her wayward daughter.",
+      "description": "Years after a brutal attack left her in a constantly shifting reality, Kirby Mazrachi learns that a recent murder is linked to her assault. She teams with veteran reporter Dan Velazquez to understand her ever-changing present—and confront her past.",
       "genres": [
         "Drama",
+        "Mystery",
         "Crime"
       ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt32268630"
+      "releaseInfo": "2022",
+      "imdb_id": "tt2953250"
     },
     {
-      "id": "tt5193358",
+      "id": "tt8550800",
       "type": "series",
-      "name": "Wanted",
-      "poster": "https://image.tmdb.org/t/p/w500/fPQehJH5k3hKHbWSe11ulmaUW3V.jpg",
+      "name": "The Outsider",
+      "poster": "https://image.tmdb.org/t/p/w500/aMiPwPQjQI1EZN3xP2V0sSU37dc.jpg",
       "posterShape": "poster",
-      "description": "Two complete strangers, Lola and Chelsea, intervene in a fatal carjacking while waiting at a suburban bus stop, and are subsequently thrust into a chase from authorities across Australia with a vehicle filled with cash. The strangers must rely solely on each other while on the run.",
+      "description": "When an insidious supernatural force edges its way into a seemingly straightforward investigation into the gruesome murder of a young boy, it leads a seasoned cop and an unorthodox investigator to question everything they believe in.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Crime"
+      ],
+      "releaseInfo": "2020",
+      "imdb_id": "tt8550800"
+    },
+    {
+      "id": "tt30796986",
+      "type": "series",
+      "name": "NCIS: Origins",
+      "poster": "https://image.tmdb.org/t/p/w500/rntvbFEFReEHTkFwbSHhsLwilpO.jpg",
+      "posterShape": "poster",
+      "description": "In 1991, years prior to the events of NCIS, Leroy Jethro Gibbs starts his career as a newly minted special agent at the fledgling NCIS Camp Pendleton office, where he forges his place on a gritty, ragtag team led by NCIS legend Mike Franks.",
       "genres": [
         "Crime",
         "Drama"
       ],
-      "releaseInfo": "2016",
-      "imdb_id": "tt5193358"
+      "releaseInfo": "2024",
+      "imdb_id": "tt30796986"
     },
     {
-      "id": "tt6037988",
+      "id": "tt37063558",
       "type": "series",
-      "name": "Last Seen",
-      "poster": "https://image.tmdb.org/t/p/w500/vozJZjHv0Yyv4PjoOxF5tVMUGFI.jpg",
+      "name": "R.J. Decker",
+      "poster": "https://image.tmdb.org/t/p/w500/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
       "posterShape": "poster",
-      "description": "When emergency dispatcher Ian Ridley receives a frantic call from a teenager he believes could be his long-missing daughter, he stops at nothing to find her.",
+      "description": "Ex-con photographer RJ Decker becomes a PI in South Florida, solving strange cases with help from his journalist ex, her cop wife, and an enigmatic woman from his past who may help or destroy him.",
       "genres": [
         "Crime",
-        "Drama",
         "Mystery"
       ],
       "releaseInfo": "2026",
-      "imdb_id": "tt6037988"
-    },
-    {
-      "id": "tt3340712",
-      "type": "series",
-      "name": "19-2",
-      "poster": "https://image.tmdb.org/t/p/w500/3UVgpebTCmlW8URV1Y7KlN1mWJl.jpg",
-      "posterShape": "poster",
-      "description": "The day-to-day life of two unwilling partners of the Montreal Police Department, Officers Nick Barron and Ben Chartier. These two beat cops patrol the urban sprawl of downtown's 19th district, in cruiser No. 2. 19-2 is about the tensions and bonds that develop between two incompatible men of very different temperaments and life experiences. Over time, Nick and Ben's mistrust and antagonism for each other give way to moments of mutual respect and a wavering chance at a true partnership.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2014",
-      "imdb_id": "tt3340712"
+      "imdb_id": "tt37063558"
     },
     {
       "id": "tt5348176",
@@ -201,6 +115,20 @@
       "imdb_id": "tt5348176"
     },
     {
+      "id": "tt10327830",
+      "type": "series",
+      "name": "For Life",
+      "poster": "https://image.tmdb.org/t/p/w500/2WeCMpWSrOOJNXoruq5bq8qmKEx.jpg",
+      "posterShape": "poster",
+      "description": "A prisoner becomes a lawyer, litigating cases for other inmates while fighting to overturn his own life sentence for a crime he didn’t commit.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2020",
+      "imdb_id": "tt10327830"
+    },
+    {
       "id": "tt6932244",
       "type": "series",
       "name": "Hanna",
@@ -213,20 +141,6 @@
       ],
       "releaseInfo": "2019",
       "imdb_id": "tt6932244"
-    },
-    {
-      "id": "tt9698480",
-      "type": "series",
-      "name": "The Stranger",
-      "poster": "https://image.tmdb.org/t/p/w500/qKtjZ6f8ip6M7pYiDcVs0QXUAly.jpg",
-      "posterShape": "poster",
-      "description": "When a stranger makes a shocking claim about his wife, Adam Price's life upends as he becomes entangled in a web of secrets.",
-      "genres": [
-        "Mystery",
-        "Crime"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt9698480"
     },
     {
       "id": "tt1592154",
@@ -258,6 +172,48 @@
       "imdb_id": "tt7335184"
     },
     {
+      "id": "tt5193358",
+      "type": "series",
+      "name": "Wanted",
+      "poster": "https://image.tmdb.org/t/p/w500/fPQehJH5k3hKHbWSe11ulmaUW3V.jpg",
+      "posterShape": "poster",
+      "description": "Two complete strangers, Lola and Chelsea, intervene in a fatal carjacking while waiting at a suburban bus stop, and are subsequently thrust into a chase from authorities across Australia with a vehicle filled with cash. The strangers must rely solely on each other while on the run.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2016",
+      "imdb_id": "tt5193358"
+    },
+    {
+      "id": "tt3340712",
+      "type": "series",
+      "name": "19-2",
+      "poster": "https://image.tmdb.org/t/p/w500/3UVgpebTCmlW8URV1Y7KlN1mWJl.jpg",
+      "posterShape": "poster",
+      "description": "The day-to-day life of two unwilling partners of the Montreal Police Department, Officers Nick Barron and Ben Chartier. These two beat cops patrol the urban sprawl of downtown's 19th district, in cruiser No. 2. 19-2 is about the tensions and bonds that develop between two incompatible men of very different temperaments and life experiences. Over time, Nick and Ben's mistrust and antagonism for each other give way to moments of mutual respect and a wavering chance at a true partnership.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2014",
+      "imdb_id": "tt3340712"
+    },
+    {
+      "id": "tt32268630",
+      "type": "series",
+      "name": "Sheriff Country",
+      "poster": "https://image.tmdb.org/t/p/w500/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg",
+      "posterShape": "poster",
+      "description": "Mickey Fox investigates criminal activity and patrols the streets of small-town Edgewater while contending with her ex-con father and a mysterious incident involving her wayward daughter.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt32268630"
+    },
+    {
       "id": "tt6794990",
       "type": "series",
       "name": "Absentia",
@@ -273,6 +229,21 @@
       "imdb_id": "tt6794990"
     },
     {
+      "id": "tt6037988",
+      "type": "series",
+      "name": "Last Seen",
+      "poster": "https://image.tmdb.org/t/p/w500/vozJZjHv0Yyv4PjoOxF5tVMUGFI.jpg",
+      "posterShape": "poster",
+      "description": "When emergency dispatcher Ian Ridley receives a frantic call from a teenager he believes could be his long-missing daughter, he stops at nothing to find her.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt6037988"
+    },
+    {
       "id": "tt31512256",
       "type": "series",
       "name": "NCIS: Tony & Ziva",
@@ -286,6 +257,35 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt31512256"
+    },
+    {
+      "id": "tt9054904",
+      "type": "series",
+      "name": "Why Women Kill",
+      "poster": "https://image.tmdb.org/t/p/w500/fI3E1G5N8oimMeyYn5UzWRT2cST.jpg",
+      "posterShape": "poster",
+      "description": "Three women living in three different decades: a housewife in the '60s, a socialite in the '80s and a lawyer in 2018, deal with infidelity in their marriages.",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2019",
+      "imdb_id": "tt9054904"
+    },
+    {
+      "id": "tt14269590",
+      "type": "series",
+      "name": "Poker Face",
+      "poster": "https://image.tmdb.org/t/p/w500/8Xm5dyMQC9whMJKnGdFugUAW73C.jpg",
+      "posterShape": "poster",
+      "description": "Follow Charlie Cale, a woman with an extraordinary ability to tell when someone is lying, as she hits the road and, at every stop, encounters a new cast of characters and crimes she can't help but solve.",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2023",
+      "imdb_id": "tt14269590"
     }
   ]
 }
