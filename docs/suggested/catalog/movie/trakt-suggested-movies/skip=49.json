@@ -131,20 +131,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt13609648"
-    },
-    {
-      "id": "tt37304295",
-      "type": "movie",
-      "name": "Fatherland",
-      "poster": "https://image.tmdb.org/t/p/w500/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
-      "posterShape": "poster",
-      "description": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt37304295"
     }
   ]
 }
