@@ -1,19 +1,18 @@
 {
   "metas": [
     {
-      "id": "tt6048922",
+      "id": "tt36408401",
       "type": "movie",
-      "name": "Greyhound",
-      "poster": "https://image.tmdb.org/t/p/w500/AsdB9A2XGalCZVjlyG9tRf03IfW.jpg",
+      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "posterShape": "poster",
-      "description": "A first-time captain leads a convoy of allied ships carrying thousands of soldiers across the treacherous waters of the \"Black Pit\" to the front lines of WWII. With no air cover protection for 5 days, the captain and his convoy must battle the surrounding enemy Nazi U-boats in order to give the allies a chance to win the war.",
+      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "genres": [
-        "War",
-        "Action",
-        "Drama"
+        "Comedy",
+        "Crime"
       ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt6048922"
+      "releaseInfo": "2026",
+      "imdb_id": "tt36408401"
     }
   ]
 }

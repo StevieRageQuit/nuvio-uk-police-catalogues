@@ -91,6 +91,21 @@
       "imdb_id": "tt7131622"
     },
     {
+      "id": "tt2872718",
+      "type": "movie",
+      "name": "Nightcrawler",
+      "poster": "https://image.tmdb.org/t/p/w500/j9HrX8f7GbZQm1BrBiR40uFQZSb.jpg",
+      "posterShape": "poster",
+      "description": "When Lou Bloom, desperate for work, muscles into the world of L.A. crime journalism, he blurs the line between observer and participant to become the star of his own story. Aiding him in his effort is Nina, a TV-news veteran.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "releaseInfo": "2014",
+      "imdb_id": "tt2872718"
+    },
+    {
       "id": "tt0315733",
       "type": "movie",
       "name": "21 Grams",
@@ -179,6 +194,35 @@
       "imdb_id": "tt6320628"
     },
     {
+      "id": "tt12263384",
+      "type": "movie",
+      "name": "Extraction 2",
+      "poster": "https://image.tmdb.org/t/p/w500/7gKI9hpEMcZUQpNgKrkDzJpbnNS.jpg",
+      "posterShape": "poster",
+      "description": "Back from the brink of death, highly skilled commando Tyler Rake takes on another dangerous mission: saving the imprisoned family of a ruthless gangster.",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
+      "releaseInfo": "2023",
+      "imdb_id": "tt12263384"
+    },
+    {
+      "id": "tt1798684",
+      "type": "movie",
+      "name": "Southpaw",
+      "poster": "https://image.tmdb.org/t/p/w500/kSQ49Fi3NVTqGGXILmxV2T2pdkG.jpg",
+      "posterShape": "poster",
+      "description": "Billy \"The Great\" Hope, the reigning junior middleweight boxing champion, has an impressive career, a loving wife and daughter, and a lavish lifestyle. However, when tragedy strikes, Billy hits rock bottom, losing his family, his house and his manager. He soon finds an unlikely savior in Tick Willis, a former fighter who trains the city's toughest amateur boxers. With his future on the line, Hope fights to reclaim the trust of those he loves the most.",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "releaseInfo": "2015",
+      "imdb_id": "tt1798684"
+    },
+    {
       "id": "tt3501632",
       "type": "movie",
       "name": "Thor: Ragnarok",
@@ -193,21 +237,6 @@
       ],
       "releaseInfo": "2017",
       "imdb_id": "tt3501632"
-    },
-    {
-      "id": "tt12263384",
-      "type": "movie",
-      "name": "Extraction 2",
-      "poster": "https://image.tmdb.org/t/p/w500/7gKI9hpEMcZUQpNgKrkDzJpbnNS.jpg",
-      "posterShape": "poster",
-      "description": "Back from the brink of death, highly skilled commando Tyler Rake takes on another dangerous mission: saving the imprisoned family of a ruthless gangster.",
-      "genres": [
-        "Action",
-        "Thriller",
-        "Crime"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt12263384"
     },
     {
       "id": "tt1130884",
@@ -266,35 +295,6 @@
       ],
       "releaseInfo": "2023",
       "imdb_id": "tt11145118"
-    },
-    {
-      "id": "tt3513548",
-      "type": "movie",
-      "name": "Richard Jewell",
-      "poster": "https://image.tmdb.org/t/p/w500/5Lgkm8jt4roAFPZQ52fKMhVmDaZ.jpg",
-      "posterShape": "poster",
-      "description": "Richard Jewell thinks quick, works fast, and saves hundreds, perhaps thousands, of lives after a domestic terrorist plants several pipe bombs and they explode during a concert, only to be falsely suspected of the crime by sloppy FBI work and sensational media coverage.",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt3513548"
-    },
-    {
-      "id": "tt15398776",
-      "type": "movie",
-      "name": "Oppenheimer",
-      "poster": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
-      "posterShape": "poster",
-      "description": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
-      "genres": [
-        "Drama",
-        "History",
-        "War"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt15398776"
     }
   ]
 }

@@ -6,7 +6,7 @@
       "name": "Frisco King",
       "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
       "posterShape": "poster",
-      "description": "On your watchlist · S1 E1–3 · out Fri 18 Dec\n\nNew Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "description": "On your watchlist · S1 E1–3 · out Fri 18 Dec 2026\n\nNew Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
       "genres": [
         "Crime",
         "Drama",
@@ -16,27 +16,12 @@
       "imdb_id": "tt37196475"
     },
     {
-      "id": "tt37433759",
-      "type": "series",
-      "name": "Trinity",
-      "poster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "posterShape": "poster",
-      "description": "On your watchlist · S1 E1–7 · out Tue 1 Dec\n\nA heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
-      "genres": [
-        "War & Politics",
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "Out now · S1 E1–7",
-      "imdb_id": "tt37433759"
-    },
-    {
       "id": "tt13138834",
       "type": "series",
       "name": "Time",
       "poster": "https://image.tmdb.org/t/p/w500/ozngyBGF4uuxIrs1ZpE8rbPus8S.jpg",
       "posterShape": "poster",
-      "description": "S3 E1–3 · out Sun 18 Oct\n\nGuilt, violence and impossible choices – what does it take to survive?",
+      "description": "S3 E1–3 · out Sun 18 Oct 2026\n\nGuilt, violence and impossible choices – what does it take to survive?",
       "genres": [
         "Drama",
         "Crime"
@@ -94,7 +79,7 @@
       "name": "The Rookie",
       "poster": "https://image.tmdb.org/t/p/w500/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
       "posterShape": "poster",
-      "description": "S9 E1 · Once Upon a Time · Wed 6 Jan 2027\n\nStarting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
+      "description": "S9 E1 · Once Upon a Time · Wed 6 Jan\n\nStarting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
       "genres": [
         "Crime",
         "Drama",
@@ -109,7 +94,7 @@
       "name": "The Lincoln Lawyer",
       "poster": "https://image.tmdb.org/t/p/w500/4jSaIqEU8CPBBNn4iVCK6wzPjSx.jpg",
       "posterShape": "poster",
-      "description": "S5 E1 · Thu 11 Feb 2027\n\nHotshot LA defense attorney Mickey Haller will do whatever it takes to win as he navigates the criminal justice system from his trademark Lincoln.",
+      "description": "S5 E1 · Thu 11 Feb\n\nHotshot LA defense attorney Mickey Haller will do whatever it takes to win as he navigates the criminal justice system from his trademark Lincoln.",
       "genres": [
         "Drama",
         "Crime"
