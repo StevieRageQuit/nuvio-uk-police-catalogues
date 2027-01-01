@@ -48,10 +48,7 @@ INPUT_FILES = {
     "rated_shows": "trakt-ratings-shows.json",
     "watched_episode_history": "trakt-episode-history.json",
 }
-OPTIONAL_INPUT_FILES = {"dismissed": "trakt-not-interested.json", "watchlist": "trakt-watchlist.json",
-                        "loved": "trakt-loved.json"}
-DEFAULT_DISMISS_LIST = "not-interested"
-DEFAULT_LOVED_LIST = "loved"
+OPTIONAL_INPUT_FILES = {"watchlist": "trakt-watchlist.json"}
 META_FIELDS = frozenset({
     "id", "type", "name", "poster", "posterShape", "description", "releaseInfo",
     "genres", "background", "imdbRating", "runtime", "logo", "imdb_id",
@@ -461,15 +458,6 @@ class TraktClient:
         self.missing.found(path)
         return seasons
 
-    def dismissed(self, username: str, slug: str, params: Mapping | None = None) -> list[dict] | None:
-        """Items of the user's public "Not Interested" list; None while it is absent or private."""
-        path = ("/users/" + urllib.parse.quote(username, safe="") +
-                "/lists/" + urllib.parse.quote(slug, safe="") + "/items")
-        try:
-            return self.paginated(path, params, missing_ok=True)
-        except MissingSource:
-            return None
-
     def watchlist(self, username: str, params: Mapping | None = None) -> list[dict] | None:
         """Items of the user's public watchlist; None while it is private."""
         try:
@@ -487,9 +475,7 @@ class TraktClient:
         except MissingSource:
             return None
 
-    def histories(self, username: str, dismiss_list: str | None = None,
-                  now: datetime | None = None, loved_list: str | None = DEFAULT_LOVED_LIST,
-                  ) -> dict[str, list[dict] | None]:
+    def histories(self, username: str, now: datetime | None = None) -> dict[str, list[dict] | None]:
         user = urllib.parse.quote(username, safe="")
         base = "/users/" + user
         # A dated end gives each run's history pages their own URLs. On 19 Oct
@@ -507,15 +493,8 @@ class TraktClient:
             "rated_shows": lambda: self.paginated(base + "/ratings/shows", fresh),
             "watched_episode_history": lambda: self.paginated(base + "/history/shows", {"end_at": until, **fresh}),
         }
-        if dismiss_list:
-            # A missing list is None; any other error fails the refresh, so an
-            # outage can never bring dismissed titles back.
-            jobs["dismissed"] = lambda: self.dismissed(username, dismiss_list, fresh)
-        # Like the Not Interested list: private is None, an outage fails the refresh.
+        # A private watchlist is None; any other error fails the refresh.
         jobs["watchlist"] = lambda: self.watchlist(username, fresh)
-        # The "Loved" list the same way: absent or private is None.
-        if loved_list:
-            jobs["loved"] = lambda: self.dismissed(username, loved_list, fresh)
         with ThreadPoolExecutor(max_workers=3) as pool:
             futures = {key: pool.submit(job) for key, job in jobs.items()}
             # Every required future must succeed. Never interpret an outage as [].
@@ -628,7 +607,7 @@ class MdbListClient:
 
 
 def listed_titles(items: Any, limit: int = 12) -> str:
-    """" (A, B, ...)" naming what the public Not Interested list holds, for the run notice."""
+    """" (A, B, ...)" naming the hidden titles, for the run notice."""
     if not isinstance(items, list) or not items:
         return ""
     names = []
@@ -729,7 +708,7 @@ def load_nuvio_library(path: Path, now: datetime, max_age_hours: float = 48) -> 
 def use_nuvio_library(histories: Mapping[str, Any], items: list[dict]) -> tuple[dict[str, Any], dict[str, int]]:
     """Put the Nuvio library in place of the Trakt watchlist (Ste, 1 January 2027).
 
-    Dropped titles join the Not Interested input. Completed ones are left to the
+    Dropped titles are hidden (dismissed). Completed ones are left to the
     watched history, unless Trakt has no plays of them: those stay listed, or
     they would come back as suggestions. Every other status counts as saved.
     """
@@ -859,8 +838,8 @@ def load_keep(path: Path, username: str) -> list[dict]:
 def drop_not_mine(histories: Mapping[str, Any], imdb_ids: set[str]) -> tuple[dict[str, Any], int]:
     """Leave other people's viewing out of the taste profile, and hide it from the suggestions.
 
-    The titles leave watched, ratings, history and watchlist, and join the Not Interested
-    input, which keeps them out of the rows (and adds the mild dislike that list carries).
+    The titles leave watched, ratings, history and watchlist, and are dismissed,
+    which keeps them out of the rows (and adds a mild dislike).
     """
     def media(row: Mapping) -> tuple[str | None, Mapping]:
         for kind in ("movie", "show"):
@@ -1113,20 +1092,15 @@ def generate_and_publish(
     for name in INPUT_FILES:
         if name not in histories or not isinstance(histories[name], list):
             raise SourceError("A required history list is missing")
-    # The Not Interested list is optional: None (absent or private) dismisses nothing.
+    # Dismissed titles are optional: None hides nothing.
     extra = {"dismissed": histories["dismissed"]} if histories.get("dismissed") is not None else {}
     if extra and not isinstance(extra["dismissed"], list):
-        raise SourceError("The Not Interested list is invalid")
+        raise SourceError("The dismissed titles are invalid")
     # The watchlist is optional the same way: None (private) applies no watchlist rules.
     if histories.get("watchlist") is not None:
         if not isinstance(histories["watchlist"], list):
             raise SourceError("The watchlist is invalid")
         extra["watchlist"] = histories["watchlist"]
-    # And the Loved list: None (absent or private) loves nothing.
-    if histories.get("loved") is not None:
-        if not isinstance(histories["loved"], list):
-            raise SourceError("The Loved list is invalid")
-        extra["loved"] = histories["loved"]
     if trakt_lookup is not None:
         extra["trakt_lookup"] = trakt_lookup
     if rt_lookup is not None:
@@ -1224,10 +1198,8 @@ def main(argv: list[str] | None = None) -> int:
             {"Accept-Encoding": "gzip", **({"Authorization": "Bearer " + tmdb_token} if tmdb_token else {})},
             "tmdb", failures, extra_query={} if tmdb_token else {"api_key": tmdb_key}, deadline=deadline,
         ), args.cache_dir, args.cache_ttl_hours, list_cache_dir=args.tmdb_list_cache)
-        dismiss_list = os.environ.get("TRAKT_DISMISS_LIST", DEFAULT_DISMISS_LIST).strip()
         # Unset means the engine's default profile ("ste").
         profile = os.environ.get("TRAKT_SUGGESTED_PROFILE", "").strip() or None
-        loved_list = os.environ.get("TRAKT_LOVED_LIST", DEFAULT_LOVED_LIST).strip()
         # Rotten Tomatoes through MDBList, only when its key is set. Its failures
         # stay in their own log: they never stop a refresh.
         mdblist_key = os.environ.get("MDBLIST_API_KEY", "").strip()
@@ -1242,7 +1214,7 @@ def main(argv: list[str] | None = None) -> int:
         library = (load_nuvio_library(args.nuvio_library, run_started, args.trakt_snapshot_max_age_hours)
                    if args.nuvio_library else None)
         histories = (load_history_snapshots(args.history_dir) if args.history_dir
-                     else trakt.histories(username, dismiss_list, loved_list=loved_list))
+                     else trakt.histories(username))
         capped = capped_sources(histories)
         if snapshot is not None:
             histories = merge_histories(histories, snapshot)
@@ -1285,25 +1257,17 @@ def main(argv: list[str] | None = None) -> int:
         rotten_tomatoes = ({**dict(sorted(mdblist.outcomes.items())), "errors": rt_failures.labels()}
                            if mdblist else "not used")
         dismissed = histories.get("dismissed")
-        not_interested = (len(dismissed) if isinstance(dismissed, list) else
-                          "no public list named " + dismiss_list if dismiss_list and not args.history_dir
-                          else "not used")
-        loved = histories.get("loved")
-        loved_count = (len(loved) if isinstance(loved, list) else
-                       "no public list named " + loved_list if loved_list and not args.history_dir
-                       else "not used")
+        hidden = len(dismissed or [])
         tmdb_lists = dict(tmdb.list_outcomes) if args.tmdb_list_cache else "not kept"
         gone = {"tmdb": len(tmdb.missing.titles), "trakt": len(trakt.missing.titles)}
         print(json.dumps({"published": True, "counts": counts, "trakt_snapshot": snapshot_note,
-                          "not_interested": not_interested,
-                          "loved": loved_count, "rotten_tomatoes": rotten_tomatoes, "tmdb_lists": tmdb_lists,
+                          "hidden": hidden, "rotten_tomatoes": rotten_tomatoes, "tmdb_lists": tmdb_lists,
                           "titles_gone": gone}))
         if in_actions:
             print("::notice title=Trakt Suggested published::series " + str(counts.get("series")) +
                   ", movie " + str(counts.get("movie")) + ", upcoming " + str(counts.get("upcoming")) +
                   ", trakt snapshot " + snapshot_note +
-                  ", not interested " + str(not_interested) + listed_titles(dismissed) +
-                  ", loved " + str(loved_count) + ", rotten tomatoes " +
+                  ", hidden " + str(hidden) + listed_titles(dismissed) + ", rotten tomatoes " +
                   (", ".join(k + " " + str(v) for k, v in rotten_tomatoes.items() if k != "errors")
                    + (" (" + ", ".join(rotten_tomatoes["errors"]) + ")" if rotten_tomatoes["errors"] else "")
                    if isinstance(rotten_tomatoes, dict) else rotten_tomatoes) +

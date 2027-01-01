@@ -26,9 +26,9 @@ result = generate_catalogues(
     trakt_fetch=trakt_fetch,    # callable(path, params=None) -> decoded JSON
     now=datetime.now(timezone.utc),
     config=EngineConfig(),
-    dismissed=not_interested,   # optional: items of the "Not Interested" Trakt list
+    dismissed=not_interested,   # optional: titles to hide
     watchlist=watchlist,        # optional: items of the Trakt watchlist
-    loved=loved,                # optional: items of the "Loved" Trakt list
+    loved=loved,                # optional: strongest likes, besides scores of 9-10
     trakt_lookup=trakt_lookup,  # optional: callable(path, params=None), see below
 )
 
@@ -262,8 +262,8 @@ nothing.
 
 ## Scores in place of the two lists (Ste, since 1 January 2027)
 
-Ste scores titles in Nuvio (five stars in halves, saved to Trakt as 1-10). The Trakt lists
-Loved and Not Interested are no longer read: their titles are starting scores of 10 and 1 in
+Ste scores titles in Nuvio (five stars in halves, saved to Trakt as 1-10). His Trakt lists
+Loved and Not Interested were deleted that day: their titles are starting scores of 10 and 1 in
 `config/trakt-starting-scores.json`, and a score of his replaces the one there. Where this
 README says "Loved" or "Not Interested", read a score of 9-10 or 1-4.
 

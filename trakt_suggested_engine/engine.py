@@ -1216,15 +1216,15 @@ def generate_catalogues(
     trakt_fetch is read-only and receives /shows/{id}/seasons with extended=
     episodes,full. Caller-provided caches may serve metadata; watched payloads
     must be refreshed for every published generation.
-    dismissed holds the items of the "Not Interested" Trakt list. Those titles
+    dismissed holds titles to hide (dropped, or other people's). They
     are hidden exactly like watched ones, and count as a mild dislike of their
     keywords, cast and creators (never genres) in the taste profile.
     watchlist holds the items of the viewer's Trakt watchlist. Those titles are
     left out of the suggestions (the viewer already has them) without counting
     as a dislike, and season premieres of watchlisted shows the viewer hasn't
     started join the upcoming row.
-    loved holds the items of the viewer's "Loved" Trakt list: the strongest
-    like, which does not fade; unwatched ones are left out of the suggestions.
+    loved holds the strongest likes, besides scores of 9 and 10. They
+    do not fade; unwatched ones are left out of the suggestions.
     trakt_lookup is read-only and receives /shows|movies/{imdb}/related and
     /ratings paths: Trakt's related titles join the candidates, and a title
     Trakt's community scores below the profile's minimum is left out.
@@ -1234,7 +1234,7 @@ def generate_catalogues(
     candidates gain a bounded bonus for high scores.
     keep_films holds {"imdb", "position"} rows: films the viewer asked to keep. One
     the finished film row lacks is put back at its position (default: the end)
-    until it is watched, or on the Not Interested, watchlist or Loved list.
+    until it is watched, scored, saved or dismissed.
 
     Raises GenerationError for missing/insufficient input profile or output.
     Never catch that error by publishing {"metas": []}; retain the old files.

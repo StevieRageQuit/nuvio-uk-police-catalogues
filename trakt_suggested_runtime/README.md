@@ -14,10 +14,6 @@ Environment variables:
 - `TRAKT_CLIENT_ID`: read API application key, provided as an Actions secret.
 - `TMDB_ACCESS_TOKEN`: TMDB bearer credential, as used by the existing police
   updater; alternatively `TMDB_API_KEY` is supported.
-- `TRAKT_DISMISS_LIST` (optional): slug of the public Trakt list whose titles are
-  never suggested. Default `not-interested`; an empty value turns it off.
-- `TRAKT_LOVED_LIST` (optional): slug of the public Trakt list read as the
-  strongest like. Default `loved`; an empty value turns it off.
 - `MDBLIST_API_KEY` (optional): Ste's MDBList key, an Actions secret, passed to
   his refresh only. Unset means no Rotten Tomatoes lookups. `--mdblist-cache`
   names the answer file kept between runs. It is private and may not sit in
@@ -31,38 +27,7 @@ Environment variables:
 `--starting-scores config/trakt-starting-scores.json` holds the titles of Ste's two
 old lists as scores of 10 and 1. Each stands until he scores the title, and a low one
 is ignored once he saves the title in Nuvio. A missing or broken file fails the refresh.
-His refresh sets `TRAKT_DISMISS_LIST` and `TRAKT_LOVED_LIST` empty, so the two list
-sections below describe options it no longer uses.
-
-## Not Interested list
-
-To dismiss a title, add it to a **public** Trakt list named "Not Interested"
-(slug `not-interested`). In Nuvio: long-press **+** on the title's details page,
-tick the list, Save. It disappears from every row at the next refresh.
-Remove it from the list to let it back in.
-
-The runtime reads the whole list, `/users/{user}/lists/{slug}/items`, fully
-paginated. If the list does not exist or is not public (401, 403 or 404 on the
-first page), nothing is dismissed and the refresh carries on. The run log then
-shows `"not_interested": "no public list named not-interested"`, or the item
-count when the list was read. Any other error, including a missing later page,
-fails the refresh like every other source. Each run's GitHub notice
-lists the titles it found on the list. An outage therefore keeps the
-previous catalogues rather than bringing dismissed titles back.
-
-## Loved list
-
-To mark a title as loved without rating it, add it to a **public** Trakt list
-named "Loved" (slug `loved`), created on trakt.tv while signed in as the viewer
-whose rows it should shape. Add titles on trakt.tv, or in Nuvio by long-pressing
-**+** on the details page and ticking the list. It is read like the Not
-Interested list, `/users/{user}/lists/loved/items`, fully paginated. A missing
-or private list counts as empty, and any other error fails the refresh. The run
-log and notice end with `"loved"`: the item count, or "no public list named
-loved". The engine counts each title as the strongest like (see
-`trakt_suggested_engine/README.md`, "Taste without rating"). Every Loved series
-also seeds series candidates and gives a vote to each title its
-recommendations include ("Series taste from the Loved list").
+The lists themselves were deleted from Trakt on 1 January 2027, so this file is the only copy.
 
 The same refresh reads Trakt's related titles and community scores through
 `TraktClient.title_lookup`. It allows only `/shows|movies/{id}/related` and
@@ -112,7 +77,7 @@ snapshots, fully paginated movie/show ratings, and fully paginated episode
 history. A failed list or failed later page is never treated as an empty result.
 Pagination headers are checked for changing totals and missing records. Trakt's CDN
 keeps requests made without a login for up to an hour (`s-maxage=3600`), so every
-account read (watched, ratings, history, Not Interested) carries a per-run `_`
+account read (watched, ratings, history, watchlist) carries a per-run `_`
 parameter and is always fresh. Episode
 history is read up to a fixed `end_at` instant, so each run requests its own page
 URLs and Trakt cannot mix pages cached at different times. A list whose totals
@@ -178,7 +143,7 @@ in the repository or include it in a commit. Per row, it reports For You counts
 title's final position. The public pages never carry `for_you_rank`, `freshness`
 or source labels. `--history-dir PATH` is an explicit
 manual/offline option accepting the five filenames declared in `INPUT_FILES`,
-plus an optional `trakt-not-interested.json`.
+plus an optional `trakt-watchlist.json`.
 The scheduled workflow never uses snapshots. Cache, history and diagnostics paths
 under the Pages `docs/` tree are rejected.
 
@@ -194,7 +159,7 @@ job has a 30-minute timeout and the reader a 25-minute network deadline.
 
 Its concurrency group is shared with the police updater to prevent two updater
 jobs pushing the same branch simultaneously. It stages **only `docs/suggested/`**.
-It only reads Trakt, including the Not Interested list. It neither changes Trakt watch state nor operates playback, Nuvio appearance,
+It only reads Trakt. It neither changes Trakt watch state nor operates playback, Nuvio appearance,
 other add-ons or the police catalogue rules.
 
 Run focused contracts with:

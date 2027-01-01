@@ -230,7 +230,7 @@ class PublicationContracts(unittest.TestCase):
             self.assertIn(b"tt300", public)
             self.assertIn(b"for_you_rank", diagnostics.read_bytes())
 
-    def test_not_interested_items_reach_the_engine_only_when_the_list_exists(self):
+    def test_dismissed_titles_reach_the_engine_only_when_present(self):
         seen = []
         def generator(*args, **kwargs):
             seen.append(kwargs.get("dismissed", "absent"))
@@ -244,20 +244,18 @@ class PublicationContracts(unittest.TestCase):
                                      failures=SourceFailures(), generator=generator)
         self.assertEqual(seen, [items, "absent"])
 
-    def test_loved_list_and_trakt_lookup_reach_the_engine_only_when_present(self):
+    def test_trakt_lookup_reaches_the_engine_only_when_present(self):
         seen = []
         def generator(*args, **kwargs):
-            seen.append((kwargs.get("loved", "absent"), kwargs.get("trakt_lookup", "absent")))
+            seen.append(kwargs.get("trakt_lookup", "absent"))
             return generated()
-        items = [{"type": "show", "show": {"ids": {"imdb": "tt2741602"}}}]
         lookup = lambda path, params: None
         with tempfile.TemporaryDirectory() as directory:
-            for value, trakt_lookup in ((items, lookup), (None, None)):
+            for trakt_lookup in (lookup, None):
                 histories = {key: [] for key in INPUT_FILES}
-                histories["loved"] = value
                 generate_and_publish(histories, None, None, Path(directory) / "suggested",
                                      failures=SourceFailures(), generator=generator, trakt_lookup=trakt_lookup)
-        self.assertEqual(seen, [(items, lookup), ("absent", "absent")])
+        self.assertEqual(seen, [lookup, "absent"])
 
     def test_title_lookup_reads_only_summary_related_and_ratings(self):
         http = FixtureHTTP([JsonResponse([{"ids": {"tmdb": 1}}], {}), JsonResponse({"rating": 8.1, "votes": 10}, {}),
@@ -310,7 +308,7 @@ class PublicationContracts(unittest.TestCase):
                     self.assertEqual(main(["--output", str(Path(directory) / "suggested")]), 0)
         self.assertEqual(calls, [None, "ste", None])
 
-    def test_real_engine_hides_not_interested_titles(self):
+    def test_real_engine_hides_dismissed_titles(self):
         from trakt_suggested_engine.test_engine import NOW, fixture_inputs, for_you_fixture_api
         histories = dict(zip(INPUT_FILES, fixture_inputs()))
         histories["dismissed"] = [{"type": "movie", "movie": {"ids": {"imdb": "tt300", "tmdb": 300}}}]
@@ -384,15 +382,15 @@ class TraktSourceContracts(unittest.TestCase):
                 return JsonResponse([], {})
         http = RecordingHTTP()
         when = datetime(2026, 10, 19, 12, 1, 30, tzinfo=timezone.utc)
-        TraktClient(http).histories("example", "not-interested", now=when)
+        TraktClient(http).histories("example", now=when)
         history = [params for path, params in http.calls if path.endswith("/history/shows")]
         self.assertEqual(history, [{"end_at": "2026-10-19T12:01:30.000Z", "_": "1792411290", "limit": 100, "page": 1}])
         others = [params for path, params in http.calls if not path.endswith("/history/shows")]
         self.assertTrue(others and all("end_at" not in params for params in others))
         # Every account read carries the per-run parameter past Trakt's CDN cache.
-        self.assertEqual(len(http.calls), 8)
+        self.assertEqual(len(http.calls), 6)
         self.assertIn("/users/example/watchlist", [path for path, _ in http.calls])
-        self.assertIn("/users/example/lists/loved/items", [path for path, _ in http.calls])
+        self.assertFalse([path for path, _ in http.calls if "/lists/" in path])
         self.assertTrue(all(params.get("_") == "1792411290" for _, params in http.calls))
 
     def test_run_notice_names_the_listed_titles(self):
@@ -423,23 +421,23 @@ class TraktSourceContracts(unittest.TestCase):
             for filename in INPUT_FILES.values():
                 atomic_json(folder / filename, {"status": 200, "data": []})
             self.assertEqual(set(load_history_snapshots(folder)), set(INPUT_FILES))
-            atomic_json(folder / "trakt-not-interested.json", [{"type": "show", "show": {"ids": {"tmdb": 1}}}])
-            self.assertEqual(len(load_history_snapshots(folder)["dismissed"]), 1)
+            atomic_json(folder / "trakt-watchlist.json", [{"type": "show", "show": {"ids": {"tmdb": 1}}}])
+            self.assertEqual(len(load_history_snapshots(folder)["watchlist"]), 1)
             atomic_json(folder / INPUT_FILES["rated_movies"], {"status": 503, "data": []})
             with self.assertRaises(SourceError):
                 load_history_snapshots(folder)
 
-    def test_missing_or_private_not_interested_list_dismisses_nothing(self):
+    def test_missing_or_private_watchlist_counts_as_absent(self):
         for code in (401, 403, 404):
             failures = SourceFailures()
             def opener(request, **kwargs):
                 raise urllib.error.HTTPError(request.full_url, code, "missing", {}, None)
             http = JsonHttpClient("https://api.trakt.tv", {}, "trakt", failures, opener=opener)
             with self.subTest(code=code):
-                self.assertIsNone(TraktClient(http).dismissed("example", "not-interested"))
+                self.assertIsNone(TraktClient(http).watchlist("example"))
                 failures.require_success()
 
-    def test_not_interested_list_is_read_in_full_and_outages_still_fail(self):
+    def test_watchlist_is_read_in_full_and_outages_still_fail(self):
         def client(responses, urls):
             def opener(request, **kwargs):
                 urls.append(request.full_url)
@@ -454,15 +452,15 @@ class TraktSourceContracts(unittest.TestCase):
         urls = []
         trakt, failures = client([FakeResponse([item], {"x-pagination-page-count": "1",
                                                         "x-pagination-item-count": "1"})], urls)
-        self.assertEqual(trakt.dismissed("some user", "not-interested"), [item])
-        self.assertTrue(urls[0].startswith("https://api.trakt.tv/users/some%20user/lists/not-interested/items?"))
+        self.assertEqual(trakt.watchlist("some user"), [item])
+        self.assertTrue(urls[0].startswith("https://api.trakt.tv/users/some%20user/watchlist?"))
         failures.require_success()
         missing_later_page = [FakeResponse([item], {"x-pagination-page-count": "2", "x-pagination-item-count": "2"}),
                               urllib.error.HTTPError("https://api.trakt.tv", 404, "gone", {}, None)]
         for responses in (missing_later_page, [urllib.error.HTTPError("https://api.trakt.tv", 503, "down", {}, None)]):
             trakt, failures = client(responses, [])
             with self.subTest(responses=responses), self.assertRaises(SourceError):
-                trakt.dismissed("example", "not-interested")
+                trakt.watchlist("example")
             with self.assertRaises(SourceError):
                 failures.require_success()
 
@@ -572,7 +570,7 @@ class CacheAndTransportContracts(unittest.TestCase):
             self.assertIn("RefreshError", output.getvalue())
 
     def test_aborted_refresh_reports_only_controlled_labels(self):
-        def histories(trakt, username, dismiss_list=None, loved_list=None):
+        def histories(trakt, username):
             trakt.http.failures.record("trakt", "incomplete_pagination")
             raise SourceError("https://api.trakt.tv/users/PRIVATE-USER?key=PRIVATE-SECRET")
         env = {"TRAKT_USERNAME": "PRIVATE-USER", "TRAKT_CLIENT_ID": "PRIVATE-SECRET",
