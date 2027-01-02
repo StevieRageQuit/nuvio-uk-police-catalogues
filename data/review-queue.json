@@ -9,8 +9,8 @@
       "firstAir": "2026-12-30",
       "lastAir": "2026-12-30",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
-      "observations": 4,
+      "lastSeen": "2027-01-02",
+      "observations": 5,
       "status": "pending",
       "eligibleForAuto": true,
       "needsArtwork": false,
@@ -29,8 +29,8 @@
       "firstAir": "2026-01-01",
       "lastAir": "2026-03-05",
       "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01",
-      "observations": 2,
+      "lastSeen": "2027-01-02",
+      "observations": 3,
       "status": "pending",
       "eligibleForAuto": false,
       "needsArtwork": false,
@@ -48,8 +48,8 @@
       "firstAir": "2023-07-26",
       "lastAir": "2026-08-05",
       "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01",
-      "observations": 2,
+      "lastSeen": "2027-01-02",
+      "observations": 3,
       "status": "pending",
       "eligibleForAuto": false,
       "needsArtwork": false,
@@ -82,17 +82,6 @@
       "tvdb": null,
       "overview": "Learn about some of the most unsuspecting murderers in the country and their horrific crimes, giving chilling insights into when some people become a deadly threat to their neighbours.",
       "url": "https://www.tvmaze.com/shows/95589/murder-next-door"
-    },
-    {
-      "tvmazeId": 95336,
-      "name": "The Golden State Killer: Unmasking a Monster",
-      "network": "Sky Crime",
-      "premiered": "2026-10-27",
-      "lastAired": "2026-11-03",
-      "imdb": null,
-      "tvdb": null,
-      "overview": "Re-examining the crimes of Joseph DeAngelo, aka the Golden State Killer, asking whether his reign of terror began years earlier and looking at how many victims may remain unidentified. ",
-      "url": "https://www.tvmaze.com/shows/95336/the-golden-state-killer-unmasking-a-monster"
     }
   ]
 }
