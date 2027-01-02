@@ -161,20 +161,6 @@
       "imdb_id": "tt35707374"
     },
     {
-      "id": "tt21906554",
-      "type": "series",
-      "name": "The Hunting Party",
-      "poster": "https://image.tmdb.org/t/p/w500/mjJMOLr966Q78YUPu0pVA0ydBIP.jpg",
-      "posterShape": "poster",
-      "description": "A small team of investigators are assembled to track down and capture the most dangerous killers our country has ever seen, all of whom have just escaped from a top-secret prison that's not supposed to exist.",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt21906554"
-    },
-    {
       "id": "tt14269590",
       "type": "series",
       "name": "Poker Face",
@@ -187,6 +173,20 @@
       ],
       "releaseInfo": "2023",
       "imdb_id": "tt14269590"
+    },
+    {
+      "id": "tt21906554",
+      "type": "series",
+      "name": "The Hunting Party",
+      "poster": "https://image.tmdb.org/t/p/w500/mjJMOLr966Q78YUPu0pVA0ydBIP.jpg",
+      "posterShape": "poster",
+      "description": "A small team of investigators are assembled to track down and capture the most dangerous killers our country has ever seen, all of whom have just escaped from a top-secret prison that's not supposed to exist.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt21906554"
     },
     {
       "id": "tt1833285",
