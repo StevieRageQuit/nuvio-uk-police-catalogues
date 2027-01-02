@@ -73,20 +73,6 @@
       "imdb_id": "tt0374463"
     },
     {
-      "id": "tt32268630",
-      "type": "series",
-      "name": "Sheriff Country",
-      "poster": "https://image.tmdb.org/t/p/w500/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg",
-      "posterShape": "poster",
-      "description": "Mickey Fox investigates criminal activity and patrols the streets of small-town Edgewater while contending with her ex-con father and a mysterious incident involving her wayward daughter.",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt32268630"
-    },
-    {
       "id": "tt5743796",
       "type": "series",
       "name": "Warrior",
@@ -101,6 +87,20 @@
       ],
       "releaseInfo": "2019",
       "imdb_id": "tt5743796"
+    },
+    {
+      "id": "tt32268630",
+      "type": "series",
+      "name": "Sheriff Country",
+      "poster": "https://image.tmdb.org/t/p/w500/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg",
+      "posterShape": "poster",
+      "description": "Mickey Fox investigates criminal activity and patrols the streets of small-town Edgewater while contending with her ex-con father and a mysterious incident involving her wayward daughter.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt32268630"
     },
     {
       "id": "tt6932244",
