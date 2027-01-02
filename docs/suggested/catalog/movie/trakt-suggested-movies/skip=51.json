@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt31378509",
+      "type": "movie",
+      "name": "Dune: Part Three",
+      "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "posterShape": "poster",
+      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Action"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt31378509"
+    },
+    {
       "id": "tt8579674",
       "type": "movie",
       "name": "1917",
@@ -117,21 +132,6 @@
       ],
       "releaseInfo": "2019",
       "imdb_id": "tt6924650"
-    },
-    {
-      "id": "tt14173636",
-      "type": "movie",
-      "name": "The Invite",
-      "poster": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
-      "posterShape": "poster",
-      "description": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt14173636"
     }
   ]
 }
