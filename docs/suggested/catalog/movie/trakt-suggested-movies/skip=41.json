@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt38686316",
+      "type": "movie",
+      "name": "Ghost Soldier",
+      "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "posterShape": "poster",
+      "description": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt38686316"
+    },
+    {
       "id": "tt8946378",
       "type": "movie",
       "name": "Knives Out",
@@ -266,21 +280,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt14173636"
-    },
-    {
-      "id": "tt2906216",
-      "type": "movie",
-      "name": "Dungeons & Dragons: Honor Among Thieves",
-      "poster": "https://image.tmdb.org/t/p/w500/v7UF7ypAqjsFZFdjksjQ7IUpXdn.jpg",
-      "posterShape": "poster",
-      "description": "A charming thief and a band of unlikely adventurers undertake an epic heist to retrieve a lost relic, but things go dangerously awry when they run afoul of the wrong people.",
-      "genres": [
-        "Adventure",
-        "Fantasy",
-        "Comedy"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt2906216"
     }
   ]
 }

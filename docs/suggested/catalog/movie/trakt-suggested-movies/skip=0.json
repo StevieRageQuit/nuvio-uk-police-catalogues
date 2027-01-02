@@ -225,6 +225,21 @@
       "imdb_id": "tt7526136"
     },
     {
+      "id": "tt3480822",
+      "type": "movie",
+      "name": "Black Widow",
+      "poster": "https://image.tmdb.org/t/p/w500/ytnhzdwtj0YfC5NVWrrPRGSGZb7.jpg",
+      "posterShape": "poster",
+      "description": "Natasha Romanoff, also known as Black Widow, confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises. Pursued by a force that will stop at nothing to bring her down, Natasha must deal with her history as a spy and the broken relationships left in her wake long before she became an Avenger.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt3480822"
+    },
+    {
       "id": "tt16311594",
       "type": "movie",
       "name": "F1",
@@ -280,19 +295,6 @@
       ],
       "releaseInfo": "2023",
       "imdb_id": "tt15398776"
-    },
-    {
-      "id": "tt38884617",
-      "type": "movie",
-      "name": "Give Me Some Sugah",
-      "poster": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-      "posterShape": "poster",
-      "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt38884617"
     }
   ]
 }

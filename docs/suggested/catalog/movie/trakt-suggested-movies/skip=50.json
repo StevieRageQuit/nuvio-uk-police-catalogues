@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt31378509",
+      "type": "movie",
+      "name": "Dune: Part Three",
+      "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "posterShape": "poster",
+      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Action"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt31378509"
+    },
+    {
       "id": "tt8579674",
       "type": "movie",
       "name": "1917",
@@ -132,21 +147,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt14173636"
-    },
-    {
-      "id": "tt2906216",
-      "type": "movie",
-      "name": "Dungeons & Dragons: Honor Among Thieves",
-      "poster": "https://image.tmdb.org/t/p/w500/v7UF7ypAqjsFZFdjksjQ7IUpXdn.jpg",
-      "posterShape": "poster",
-      "description": "A charming thief and a band of unlikely adventurers undertake an epic heist to retrieve a lost relic, but things go dangerously awry when they run afoul of the wrong people.",
-      "genres": [
-        "Adventure",
-        "Fantasy",
-        "Comedy"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt2906216"
     }
   ]
 }

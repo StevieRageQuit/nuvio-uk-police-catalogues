@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt8946378",
+      "type": "movie",
+      "name": "Knives Out",
+      "poster": "https://image.tmdb.org/t/p/w500/pThyQovXQrw2m0s9x82twj48Jq4.jpg",
+      "posterShape": "poster",
+      "description": "When renowned crime novelist Harlan Thrombey is found dead at his estate just after his 85th birthday, the inquisitive and debonair Detective Benoit Blanc is mysteriously enlisted to investigate. From Harlan's dysfunctional family to his devoted staff, Blanc sifts through a web of red herrings and self-serving lies to uncover the truth behind Harlan's untimely death.",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2019",
+      "imdb_id": "tt8946378"
+    },
+    {
       "id": "tt31434639",
       "type": "movie",
       "name": "Warfare",
@@ -251,21 +266,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt14173636"
-    },
-    {
-      "id": "tt2906216",
-      "type": "movie",
-      "name": "Dungeons & Dragons: Honor Among Thieves",
-      "poster": "https://image.tmdb.org/t/p/w500/v7UF7ypAqjsFZFdjksjQ7IUpXdn.jpg",
-      "posterShape": "poster",
-      "description": "A charming thief and a band of unlikely adventurers undertake an epic heist to retrieve a lost relic, but things go dangerously awry when they run afoul of the wrong people.",
-      "genres": [
-        "Adventure",
-        "Fantasy",
-        "Comedy"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt2906216"
     }
   ]
 }
