@@ -16,6 +16,20 @@
       "imdb_id": "tt10155688"
     },
     {
+      "id": "tt21906554",
+      "type": "series",
+      "name": "The Hunting Party",
+      "poster": "https://image.tmdb.org/t/p/w500/mjJMOLr966Q78YUPu0pVA0ydBIP.jpg",
+      "posterShape": "poster",
+      "description": "A small team of investigators are assembled to track down and capture the most dangerous killers our country has ever seen, all of whom have just escaped from a top-secret prison that's not supposed to exist.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt21906554"
+    },
+    {
       "id": "tt37063558",
       "type": "series",
       "name": "R.J. Decker",
@@ -175,20 +189,6 @@
       "imdb_id": "tt14269590"
     },
     {
-      "id": "tt21906554",
-      "type": "series",
-      "name": "The Hunting Party",
-      "poster": "https://image.tmdb.org/t/p/w500/mjJMOLr966Q78YUPu0pVA0ydBIP.jpg",
-      "posterShape": "poster",
-      "description": "A small team of investigators are assembled to track down and capture the most dangerous killers our country has ever seen, all of whom have just escaped from a top-secret prison that's not supposed to exist.",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt21906554"
-    },
-    {
       "id": "tt1833285",
       "type": "series",
       "name": "Boss",
@@ -247,6 +247,20 @@
       "imdb_id": "tt27331527"
     },
     {
+      "id": "tt29921437",
+      "type": "series",
+      "name": "Spartacus: House of Ashur",
+      "poster": "https://image.tmdb.org/t/p/w500/vNByuzy60v31nmUVPMA8oAtneUK.jpg",
+      "posterShape": "poster",
+      "description": "In a world where he survived the events of Spartacus, Ashur clawed his way to power, owning the same ludus that once owned him. Allying with a fierce gladiatrix, Ashur ignites a new kind of spectacle that offends the elite.",
+      "genres": [
+        "Drama",
+        "Action & Adventure"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt29921437"
+    },
+    {
       "id": "tt0092312",
       "type": "series",
       "name": "21 Jump Street",
@@ -275,20 +289,6 @@
       ],
       "releaseInfo": "2015",
       "imdb_id": "tt4179452"
-    },
-    {
-      "id": "tt8068860",
-      "type": "series",
-      "name": "Servant",
-      "poster": "https://image.tmdb.org/t/p/w500/plsSSobmPSSz4hm8vYMXeIVkJJP.jpg",
-      "posterShape": "poster",
-      "description": "A Philadelphia couple are in mourning after an unspeakable tragedy creates a rift in their marriage and opens the door for a mysterious force to enter their home.",
-      "genres": [
-        "Drama",
-        "Mystery"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt8068860"
     }
   ]
 }
