@@ -16,20 +16,6 @@
       "imdb_id": "tt0765010"
     },
     {
-      "id": "tt0168629",
-      "type": "movie",
-      "name": "Dancer in the Dark",
-      "poster": "https://image.tmdb.org/t/p/w500/pWzOfTJRZHPNO1VNrMnNFqRcJwg.jpg",
-      "posterShape": "poster",
-      "description": "Selma, a Czech immigrant on the verge of blindness, struggles to make ends meet for herself and her young son, who has inherited the same genetic disorder and will suffer the same fate without an expensive operation. When life becomes increasingly difficult, Selma learns to cope through her love of musicals, dreaming up little numbers to the rhythmic beats of her surroundings.",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "2000",
-      "imdb_id": "tt0168629"
-    },
-    {
       "id": "tt38058097",
       "type": "movie",
       "name": "Club Kid",
@@ -42,6 +28,20 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt38058097"
+    },
+    {
+      "id": "tt0168629",
+      "type": "movie",
+      "name": "Dancer in the Dark",
+      "poster": "https://image.tmdb.org/t/p/w500/pWzOfTJRZHPNO1VNrMnNFqRcJwg.jpg",
+      "posterShape": "poster",
+      "description": "Selma, a Czech immigrant on the verge of blindness, struggles to make ends meet for herself and her young son, who has inherited the same genetic disorder and will suffer the same fate without an expensive operation. When life becomes increasingly difficult, Selma learns to cope through her love of musicals, dreaming up little numbers to the rhythmic beats of her surroundings.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2000",
+      "imdb_id": "tt0168629"
     },
     {
       "id": "tt38686316",
