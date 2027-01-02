@@ -16,6 +16,20 @@
       "imdb_id": "tt11083552"
     },
     {
+      "id": "tt1790885",
+      "type": "movie",
+      "name": "Zero Dark Thirty",
+      "poster": "https://image.tmdb.org/t/p/w500/wNSdSSxowM3WIqmPJNg3RagYbwP.jpg",
+      "posterShape": "poster",
+      "description": "A chronicle of the decade-long hunt for al-Qaeda terrorist leader Osama bin Laden after the September 2001 attacks, and his death at the hands of the Navy S.E.A.L. Team 6 in May, 2011.",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "releaseInfo": "2012",
+      "imdb_id": "tt1790885"
+    },
+    {
       "id": "tt12263384",
       "type": "movie",
       "name": "Extraction 2",
@@ -74,22 +88,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt36042156"
-    },
-    {
-      "id": "tt3501632",
-      "type": "movie",
-      "name": "Thor: Ragnarok",
-      "poster": "https://image.tmdb.org/t/p/w500/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg",
-      "posterShape": "poster",
-      "description": "Thor is imprisoned on the other side of the universe and finds himself in a race against time to get back to Asgard to stop Ragnarok, the destruction of his home-world and the end of Asgardian civilization, at the hands of a powerful new threat, the ruthless Hela.",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt3501632"
     },
     {
       "id": "tt7131622",
@@ -227,6 +225,22 @@
       "imdb_id": "tt7526136"
     },
     {
+      "id": "tt3501632",
+      "type": "movie",
+      "name": "Thor: Ragnarok",
+      "poster": "https://image.tmdb.org/t/p/w500/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg",
+      "posterShape": "poster",
+      "description": "Thor is imprisoned on the other side of the universe and finds himself in a race against time to get back to Asgard to stop Ragnarok, the destruction of his home-world and the end of Asgardian civilization, at the hands of a powerful new threat, the ruthless Hela.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2017",
+      "imdb_id": "tt3501632"
+    },
+    {
       "id": "tt16311594",
       "type": "movie",
       "name": "F1",
@@ -282,19 +296,6 @@
       ],
       "releaseInfo": "2023",
       "imdb_id": "tt15398776"
-    },
-    {
-      "id": "tt38884617",
-      "type": "movie",
-      "name": "Give Me Some Sugah",
-      "poster": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-      "posterShape": "poster",
-      "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt38884617"
     }
   ]
 }

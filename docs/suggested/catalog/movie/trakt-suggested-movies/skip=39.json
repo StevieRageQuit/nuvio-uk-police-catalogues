@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt38058097",
+      "type": "movie",
+      "name": "Club Kid",
+      "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "posterShape": "poster",
+      "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt38058097"
+    },
+    {
       "id": "tt38686316",
       "type": "movie",
       "name": "Ghost Soldier",
@@ -280,21 +294,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt14173636"
-    },
-    {
-      "id": "tt2906216",
-      "type": "movie",
-      "name": "Dungeons & Dragons: Honor Among Thieves",
-      "poster": "https://image.tmdb.org/t/p/w500/v7UF7ypAqjsFZFdjksjQ7IUpXdn.jpg",
-      "posterShape": "poster",
-      "description": "A charming thief and a band of unlikely adventurers undertake an epic heist to retrieve a lost relic, but things go dangerously awry when they run afoul of the wrong people.",
-      "genres": [
-        "Adventure",
-        "Fantasy",
-        "Comedy"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt2906216"
     }
   ]
 }
