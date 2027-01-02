@@ -16,19 +16,6 @@
       "imdb_id": "tt3315342"
     },
     {
-      "id": "tt38884617",
-      "type": "movie",
-      "name": "Give Me Some Sugah",
-      "poster": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-      "posterShape": "poster",
-      "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt38884617"
-    },
-    {
       "id": "tt36482679",
       "type": "movie",
       "name": "The Only Living Pickpocket in New York",
@@ -59,6 +46,22 @@
       "imdb_id": "tt9603208"
     },
     {
+      "id": "tt3501632",
+      "type": "movie",
+      "name": "Thor: Ragnarok",
+      "poster": "https://image.tmdb.org/t/p/w500/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg",
+      "posterShape": "poster",
+      "description": "Thor is imprisoned on the other side of the universe and finds himself in a race against time to get back to Asgard to stop Ragnarok, the destruction of his home-world and the end of Asgardian civilization, at the hands of a powerful new threat, the ruthless Hela.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2017",
+      "imdb_id": "tt3501632"
+    },
+    {
       "id": "tt1212450",
       "type": "movie",
       "name": "Lawless",
@@ -72,6 +75,21 @@
       ],
       "releaseInfo": "2012",
       "imdb_id": "tt1212450"
+    },
+    {
+      "id": "tt3480822",
+      "type": "movie",
+      "name": "Black Widow",
+      "poster": "https://image.tmdb.org/t/p/w500/ytnhzdwtj0YfC5NVWrrPRGSGZb7.jpg",
+      "posterShape": "poster",
+      "description": "Natasha Romanoff, also known as Black Widow, confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises. Pursued by a force that will stop at nothing to bring her down, Natasha must deal with her history as a spy and the broken relationships left in her wake long before she became an Avenger.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt3480822"
     },
     {
       "id": "tt0477348",
@@ -247,21 +265,6 @@
       ],
       "releaseInfo": "2009",
       "imdb_id": "tt0765010"
-    },
-    {
-      "id": "tt3480822",
-      "type": "movie",
-      "name": "Black Widow",
-      "poster": "https://image.tmdb.org/t/p/w500/ytnhzdwtj0YfC5NVWrrPRGSGZb7.jpg",
-      "posterShape": "poster",
-      "description": "Natasha Romanoff, also known as Black Widow, confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises. Pursued by a force that will stop at nothing to bring her down, Natasha must deal with her history as a spy and the broken relationships left in her wake long before she became an Avenger.",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2021",
-      "imdb_id": "tt3480822"
     },
     {
       "id": "tt33764258",

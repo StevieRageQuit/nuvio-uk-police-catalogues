@@ -189,6 +189,21 @@
       "imdb_id": "tt14269590"
     },
     {
+      "id": "tt13354972",
+      "type": "series",
+      "name": "Interior Chinatown",
+      "poster": "https://image.tmdb.org/t/p/w500/7lyvgPGYNNBt9EPyBotS7U1i1Kp.jpg",
+      "posterShape": "poster",
+      "description": "Willis Wu, a background character trapped in a police procedural, tries to find his way into the larger story–and along the way discovers secrets about the strange world he inhabits and his family's buried history.",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Comedy"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt13354972"
+    },
+    {
       "id": "tt1833285",
       "type": "series",
       "name": "Boss",
@@ -274,21 +289,6 @@
       ],
       "releaseInfo": "1987",
       "imdb_id": "tt0092312"
-    },
-    {
-      "id": "tt4179452",
-      "type": "series",
-      "name": "The Last Kingdom",
-      "poster": "https://image.tmdb.org/t/p/w500/8eJf0hxgIhE6QSxbtuNCekTddy1.jpg",
-      "posterShape": "poster",
-      "description": "A show of heroic deeds and epic battles with a thematic depth that embraces politics, religion, warfare, courage, love, loyalty and our universal search for identity. Combining real historical figures and events with fictional characters, it is the story of how a people combined their strength under one of the most iconic kings of history in order to reclaim their land for themselves and build a place they call home.",
-      "genres": [
-        "Action & Adventure",
-        "Drama",
-        "War & Politics"
-      ],
-      "releaseInfo": "2015",
-      "imdb_id": "tt4179452"
     }
   ]
 }
