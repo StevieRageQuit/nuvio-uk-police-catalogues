@@ -30,6 +30,20 @@
       "imdb_id": "tt37063558"
     },
     {
+      "id": "tt10327830",
+      "type": "series",
+      "name": "For Life",
+      "poster": "https://image.tmdb.org/t/p/w500/2WeCMpWSrOOJNXoruq5bq8qmKEx.jpg",
+      "posterShape": "poster",
+      "description": "A prisoner becomes a lawyer, litigating cases for other inmates while fighting to overturn his own life sentence for a crime he didn’t commit.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2020",
+      "imdb_id": "tt10327830"
+    },
+    {
       "id": "tt0374463",
       "type": "series",
       "name": "The Pacific",
@@ -45,32 +59,18 @@
       "imdb_id": "tt0374463"
     },
     {
-      "id": "tt10327830",
+      "id": "tt32268630",
       "type": "series",
-      "name": "For Life",
-      "poster": "https://image.tmdb.org/t/p/w500/2WeCMpWSrOOJNXoruq5bq8qmKEx.jpg",
+      "name": "Sheriff Country",
+      "poster": "https://image.tmdb.org/t/p/w500/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg",
       "posterShape": "poster",
-      "description": "A prisoner becomes a lawyer, litigating cases for other inmates while fighting to overturn his own life sentence for a crime he didn’t commit.",
+      "description": "Mickey Fox investigates criminal activity and patrols the streets of small-town Edgewater while contending with her ex-con father and a mysterious incident involving her wayward daughter.",
       "genres": [
-        "Crime",
-        "Drama"
+        "Drama",
+        "Crime"
       ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt10327830"
-    },
-    {
-      "id": "tt6932244",
-      "type": "series",
-      "name": "Hanna",
-      "poster": "https://image.tmdb.org/t/p/w500/iYUtjx1EN4SVTgxd2TB4cZTGSQb.jpg",
-      "posterShape": "poster",
-      "description": "Follow the journey of an extraordinary young girl as she evades the relentless pursuit of an off-book CIA agent and tries to unearth the truth behind who she is.",
-      "genres": [
-        "Action & Adventure",
-        "Drama"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt6932244"
+      "releaseInfo": "2025",
+      "imdb_id": "tt32268630"
     },
     {
       "id": "tt5743796",
@@ -89,18 +89,18 @@
       "imdb_id": "tt5743796"
     },
     {
-      "id": "tt32268630",
+      "id": "tt6932244",
       "type": "series",
-      "name": "Sheriff Country",
-      "poster": "https://image.tmdb.org/t/p/w500/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg",
+      "name": "Hanna",
+      "poster": "https://image.tmdb.org/t/p/w500/iYUtjx1EN4SVTgxd2TB4cZTGSQb.jpg",
       "posterShape": "poster",
-      "description": "Mickey Fox investigates criminal activity and patrols the streets of small-town Edgewater while contending with her ex-con father and a mysterious incident involving her wayward daughter.",
+      "description": "Follow the journey of an extraordinary young girl as she evades the relentless pursuit of an off-book CIA agent and tries to unearth the truth behind who she is.",
       "genres": [
-        "Drama",
-        "Crime"
+        "Action & Adventure",
+        "Drama"
       ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt32268630"
+      "releaseInfo": "2019",
+      "imdb_id": "tt6932244"
     },
     {
       "id": "tt1592154",
@@ -115,6 +115,21 @@
       ],
       "releaseInfo": "2010",
       "imdb_id": "tt1592154"
+    },
+    {
+      "id": "tt6794990",
+      "type": "series",
+      "name": "Absentia",
+      "poster": "https://image.tmdb.org/t/p/w500/t3yVaAlmCLBwbqTrKGcWHwuCmkh.jpg",
+      "posterShape": "poster",
+      "description": "A missing FBI agent reappears six years after being declared dead.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2017",
+      "imdb_id": "tt6794990"
     },
     {
       "id": "tt6037988",
@@ -132,20 +147,6 @@
       "imdb_id": "tt6037988"
     },
     {
-      "id": "tt14269590",
-      "type": "series",
-      "name": "Poker Face",
-      "poster": "https://image.tmdb.org/t/p/w500/8Xm5dyMQC9whMJKnGdFugUAW73C.jpg",
-      "posterShape": "poster",
-      "description": "Follow Charlie Cale, a woman with an extraordinary ability to tell when someone is lying, as she hits the road and, at every stop, encounters a new cast of characters and crimes she can't help but solve.",
-      "genres": [
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt14269590"
-    },
-    {
       "id": "tt35707374",
       "type": "series",
       "name": "Memory of a Killer",
@@ -160,32 +161,32 @@
       "imdb_id": "tt35707374"
     },
     {
-      "id": "tt9698480",
+      "id": "tt21906554",
       "type": "series",
-      "name": "The Stranger",
-      "poster": "https://image.tmdb.org/t/p/w500/qKtjZ6f8ip6M7pYiDcVs0QXUAly.jpg",
+      "name": "The Hunting Party",
+      "poster": "https://image.tmdb.org/t/p/w500/mjJMOLr966Q78YUPu0pVA0ydBIP.jpg",
       "posterShape": "poster",
-      "description": "When a stranger makes a shocking claim about his wife, Adam Price's life upends as he becomes entangled in a web of secrets.",
+      "description": "A small team of investigators are assembled to track down and capture the most dangerous killers our country has ever seen, all of whom have just escaped from a top-secret prison that's not supposed to exist.",
       "genres": [
-        "Mystery",
+        "Drama",
         "Crime"
       ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt9698480"
+      "releaseInfo": "2025",
+      "imdb_id": "tt21906554"
     },
     {
-      "id": "tt8014982",
+      "id": "tt14269590",
       "type": "series",
-      "name": "The Body",
-      "poster": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
+      "name": "Poker Face",
+      "poster": "https://image.tmdb.org/t/p/w500/8Xm5dyMQC9whMJKnGdFugUAW73C.jpg",
       "posterShape": "poster",
-      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
+      "description": "Follow Charlie Cale, a woman with an extraordinary ability to tell when someone is lying, as she hits the road and, at every stop, encounters a new cast of characters and crimes she can't help but solve.",
       "genres": [
-        "Mystery",
-        "Drama"
+        "Crime",
+        "Mystery"
       ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt8014982"
+      "releaseInfo": "2023",
+      "imdb_id": "tt14269590"
     },
     {
       "id": "tt1833285",
@@ -201,6 +202,20 @@
       ],
       "releaseInfo": "2011",
       "imdb_id": "tt1833285"
+    },
+    {
+      "id": "tt9698480",
+      "type": "series",
+      "name": "The Stranger",
+      "poster": "https://image.tmdb.org/t/p/w500/qKtjZ6f8ip6M7pYiDcVs0QXUAly.jpg",
+      "posterShape": "poster",
+      "description": "When a stranger makes a shocking claim about his wife, Adam Price's life upends as he becomes entangled in a web of secrets.",
+      "genres": [
+        "Mystery",
+        "Crime"
+      ],
+      "releaseInfo": "2020",
+      "imdb_id": "tt9698480"
     },
     {
       "id": "tt0773262",
@@ -230,20 +245,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt27331527"
-    },
-    {
-      "id": "tt31614143",
-      "type": "series",
-      "name": "The Murder of JonBenét Ramsey",
-      "poster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-      "posterShape": "poster",
-      "description": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt31614143"
     },
     {
       "id": "tt0092312",
